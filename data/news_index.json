@@ -1,6 +1,28 @@
 {
-  "generatedAt": "2026-11-27T03:12:04Z",
+  "generatedAt": "2026-11-30T15:15:48Z",
   "entries": [
+    {
+      "id": "2026-11-30_morning",
+      "date": "2026-11-30",
+      "edition": "morning",
+      "title": "投资动态简报｜2026-11-30 早盘",
+      "summary": "上周五广泛反弹与今晨科技期货走强开启新一周；但OPEC+会议后的油价反弹以及周五就业报告，使通胀、贴现率和AI盈利兑现风险仍是主线。",
+      "generatedAt": "2026-11-30T08:54:59-05:00",
+      "path": "data/news/2026-11-30_morning.md",
+      "wordCount": 3063,
+      "sourceCount": 20
+    },
+    {
+      "id": "2026-11-26_morning",
+      "date": "2026-11-26",
+      "edition": "morning",
+      "title": "投资动态简报｜2026-11-26 早盘（感恩节休市）",
+      "summary": "美国现金股票与期权市场感恩节休市；昨夜的宏观组合是增长上修、PCE偏热和新增关税提案，风险资产的下一次真正价格发现是11月27日缩短交易时段。",
+      "generatedAt": "2026-11-26T22:12:06-05:00",
+      "path": "data/news/2026-11-26_morning.md",
+      "wordCount": 2825,
+      "sourceCount": 18
+    },
     {
       "id": "2026-11-25_close",
       "date": "2026-11-25",
@@ -1577,8 +1599,8 @@
   ],
   "coverage": {
     "start": "2026-07-23",
-    "end": "2026-11-25",
-    "dates": 84,
-    "reports": 143
+    "end": "2026-11-30",
+    "dates": 86,
+    "reports": 145
   }
 }
