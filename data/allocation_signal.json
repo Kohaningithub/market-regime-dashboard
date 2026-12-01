@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T18:43:14Z",
+  "generatedAt": "2026-12-01T04:12:28Z",
   "model": "allocation_signal",
   "method": {
     "summary": "Separate opportunity and risk, then map the market state to ADD / ADD_SMALL / HOLD / REDUCE.",
@@ -86,7 +86,7 @@
     }
   },
   "currentSignal": {
-    "opportunityScore": 54.79,
+    "opportunityScore": 49.76,
     "riskScore": 22.25,
     "action": "HOLD",
     "stance": "维持",
@@ -97,9 +97,9 @@
       "watch": "观察回撤是否加深、恐慌是否升温，以及信用压力是否扩散。"
     },
     "components": {
-      "drawdownOpportunity": 19.35,
-      "sentimentOpportunity": 15.76,
-      "volatilityOpportunity": 4.68,
+      "drawdownOpportunity": 17.72,
+      "sentimentOpportunity": 13.56,
+      "volatilityOpportunity": 3.47,
       "creditStabilityBonus": 15.0,
       "creditRisk": 0.0,
       "volatilityRisk": 22.25,
@@ -107,8 +107,8 @@
       "overheatRisk": 0.0,
       "dataPenalty": 0
     },
-    "asOf": "2026-11-27",
-    "generatedAt": "2026-11-29T18:42:01Z",
+    "asOf": "2026-11-30",
+    "generatedAt": "2026-12-01T04:12:27Z",
     "pressureScores": {
       "volatility": 1,
       "credit": 0,
@@ -116,20 +116,20 @@
     },
     "marketState": "normal",
     "keyInputs": {
-      "vix": 23.81,
-      "vixChange5d": -12.08,
-      "move": 95.3,
-      "spyDrawdown": -6.52,
-      "qqqDrawdown": -14.31,
-      "fearGreed": 25.0,
+      "vix": 21.96,
+      "vixChange5d": -4.66,
+      "move": 94.37,
+      "spyDrawdown": -5.93,
+      "qqqDrawdown": -13.36,
+      "fearGreed": 29.0,
       "aaiiBearish": 45.4,
-      "putCall": 0.58,
+      "putCall": 0.57,
       "creditScore": 0,
       "hyOas": 3.77,
       "igOas": 0.99,
       "nfci": -0.44,
-      "dxyChange20d": 1.93,
-      "kreRel20d": 2.0,
+      "dxyChange20d": 2.54,
+      "kreRel20d": -0.6,
       "spyRealizedVol20dTrailing": 32.4046
     }
   },
