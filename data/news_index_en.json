@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-01T02:33:22Z",
+  "generatedAt": "2026-12-01T14:19:48Z",
   "entries": [
+    {
+      "id": "2026-12-01_morning",
+      "date": "2026-12-01",
+      "edition": "morning",
+      "title": "Investment Dynamics Brief | 2026-12-01 Morning",
+      "summary": "Technology lifted Monday’s indexes and AI chips plus oil are higher pre-market; the session must now prove breadth, test Hormuz cost transmission, and absorb this week’s labor-data sequence.",
+      "generatedAt": "2026-12-01T08:41:48-05:00",
+      "path": "data/news-en/2026-12-01_morning.md",
+      "wordCount": 8164,
+      "sourceCount": 20
+    },
     {
       "id": "2026-11-30_close",
       "date": "2026-11-30",
@@ -1610,8 +1621,8 @@
   ],
   "coverage": {
     "start": "2026-07-23",
-    "end": "2026-11-30",
-    "dates": 86,
-    "reports": 146
+    "end": "2026-12-01",
+    "dates": 87,
+    "reports": 147
   }
 }
