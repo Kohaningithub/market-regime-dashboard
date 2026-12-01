@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-11-30T15:15:51Z",
+  "generatedAt": "2026-12-01T02:33:22Z",
   "entries": [
+    {
+      "id": "2026-11-30_close",
+      "date": "2026-11-30",
+      "edition": "close",
+      "title": "Closing brief: Technology extends its rebound, but the advance remains narrow",
+      "summary": "At the November 30 regular close, the S&P 500 gained 0.65%, Nasdaq 1.45%, and Dow 0.10%, while the Russell 2000 was nearly flat. Memory and AI-linked equities led, but small caps and retail did not confirm a broad risk-on turn; this brief separates the close from still-unproven AI-return, rate and policy narratives.",
+      "generatedAt": "2026-11-30T16:20:35-05:00",
+      "path": "data/news-en/2026-11-30_close.md",
+      "wordCount": 9085,
+      "sourceCount": 19
+    },
     {
       "id": "2026-11-30_morning",
       "date": "2026-11-30",
@@ -1601,6 +1612,6 @@
     "start": "2026-07-23",
     "end": "2026-11-30",
     "dates": 86,
-    "reports": 145
+    "reports": 146
   }
 }
