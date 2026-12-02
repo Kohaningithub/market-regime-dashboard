@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-01T14:19:48Z",
+  "generatedAt": "2026-12-02T02:59:38Z",
   "entries": [
+    {
+      "id": "2026-12-01_close",
+      "date": "2026-12-01",
+      "edition": "close",
+      "title": "Closing brief: AI rebound extends, while rates and breadth remain constraints",
+      "summary": "At the December 1 U.S. cash close, SPY gained 0.71% and QQQ about 1.42%. AI and chips led, but a higher long yield, oil and weakness in rate-sensitive housing argue against calling it an indiscriminate risk-on session.",
+      "generatedAt": "2026-12-01T16:21:00-05:00",
+      "path": "data/news-en/2026-12-01_close.md",
+      "wordCount": 6769,
+      "sourceCount": 17
+    },
     {
       "id": "2026-12-01_morning",
       "date": "2026-12-01",
@@ -1623,6 +1634,6 @@
     "start": "2026-07-23",
     "end": "2026-12-01",
     "dates": 87,
-    "reports": 147
+    "reports": 148
   }
 }
