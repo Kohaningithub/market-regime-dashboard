@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-02T02:59:38Z",
+  "generatedAt": "2026-12-02T14:22:55Z",
   "entries": [
+    {
+      "id": "2026-12-02_morning",
+      "date": "2026-12-02",
+      "edition": "morning",
+      "title": "Investment Dynamics Brief | December 2, 2026 Morning",
+      "summary": "After Tuesday's technology-led advance, Wednesday premarket trading shows higher oil and a Nasdaq futures pullback while Nvidia export-control scrutiny adds a non-earnings valuation variable to AI hardware.",
+      "generatedAt": "2026-12-02T08:45:00-05:00",
+      "path": "data/news-en/2026-12-02_morning.md",
+      "wordCount": 8806,
+      "sourceCount": 24
+    },
     {
       "id": "2026-12-01_close",
       "date": "2026-12-01",
@@ -1632,8 +1643,8 @@
   ],
   "coverage": {
     "start": "2026-07-23",
-    "end": "2026-12-01",
-    "dates": 87,
-    "reports": 148
+    "end": "2026-12-02",
+    "dates": 88,
+    "reports": 149
   }
 }

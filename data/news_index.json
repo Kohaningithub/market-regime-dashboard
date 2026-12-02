@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-02T02:59:35Z",
+  "generatedAt": "2026-12-02T14:22:53Z",
   "entries": [
+    {
+      "id": "2026-12-02_morning",
+      "date": "2026-12-02",
+      "edition": "morning",
+      "title": "投资动态简报｜2026-12-02 早盘",
+      "summary": "12月1日科技反弹与收益率上行并存；12月2日盘前，油价和道指期货走高而纳指期货走弱，英伟达出口管制审查成为AI交易的新增估值变量。",
+      "generatedAt": "2026-12-02T08:45:00-05:00",
+      "path": "data/news/2026-12-02_morning.md",
+      "wordCount": 3120,
+      "sourceCount": 24
+    },
     {
       "id": "2026-12-01_close",
       "date": "2026-12-01",
@@ -1632,8 +1643,8 @@
   ],
   "coverage": {
     "start": "2026-07-23",
-    "end": "2026-12-01",
-    "dates": 87,
-    "reports": 148
+    "end": "2026-12-02",
+    "dates": 88,
+    "reports": 149
   }
 }
