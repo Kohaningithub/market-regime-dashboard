@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-02T14:22:55Z",
+  "generatedAt": "2026-12-03T03:29:56Z",
   "entries": [
+    {
+      "id": "2026-12-02_close",
+      "date": "2026-12-02",
+      "edition": "close",
+      "title": "Closing Investment Brief: Dow breadth offsets AI-weight weakness",
+      "summary": "At the Dec. 2 U.S. cash close, SPY gained 0.03% and QQQ 0.13%, while the S&P 500 rose 0.21%, the Dow gained 0.82%, and the Nasdaq fell 0.25%. The tape shifted from Tuesday's chip-led rebound toward industrial, financial and idiosyncratic earnings leadership.",
+      "generatedAt": "2026-12-02T16:23:56-05:00",
+      "path": "data/news-en/2026-12-02_close.md",
+      "wordCount": 6088,
+      "sourceCount": 18
+    },
     {
       "id": "2026-12-02_morning",
       "date": "2026-12-02",
@@ -1645,6 +1656,6 @@
     "start": "2026-07-23",
     "end": "2026-12-02",
     "dates": 88,
-    "reports": 149
+    "reports": 150
   }
 }
