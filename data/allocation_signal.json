@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T04:12:28Z",
+  "generatedAt": "2026-12-03T16:04:39Z",
   "model": "allocation_signal",
   "method": {
     "summary": "Separate opportunity and risk, then map the market state to ADD / ADD_SMALL / HOLD / REDUCE.",
@@ -86,8 +86,8 @@
     }
   },
   "currentSignal": {
-    "opportunityScore": 49.76,
-    "riskScore": 22.25,
+    "opportunityScore": 26.41,
+    "riskScore": 31.35,
     "action": "HOLD",
     "stance": "维持",
     "reason": "缺少高胜率加仓窗口，也没有足够强的减仓信号。",
@@ -97,39 +97,39 @@
       "watch": "观察回撤是否加深、恐慌是否升温，以及信用压力是否扩散。"
     },
     "components": {
-      "drawdownOpportunity": 17.72,
-      "sentimentOpportunity": 13.56,
-      "volatilityOpportunity": 3.47,
-      "creditStabilityBonus": 15.0,
-      "creditRisk": 0.0,
-      "volatilityRisk": 22.25,
+      "drawdownOpportunity": 15.41,
+      "sentimentOpportunity": 0.0,
+      "volatilityOpportunity": 0.0,
+      "creditStabilityBonus": 11.0,
+      "creditRisk": 11.1,
+      "volatilityRisk": 20.25,
       "trendRisk": 0.0,
       "overheatRisk": 0.0,
       "dataPenalty": 0
     },
-    "asOf": "2026-11-30",
-    "generatedAt": "2026-12-01T04:12:27Z",
+    "asOf": "2026-12-03",
+    "generatedAt": "2026-12-03T16:04:38Z",
     "pressureScores": {
-      "volatility": 1,
-      "credit": 0,
-      "sentiment": 2
+      "volatility": 0,
+      "credit": 1,
+      "sentiment": 0
     },
     "marketState": "normal",
     "keyInputs": {
-      "vix": 21.96,
-      "vixChange5d": -4.66,
-      "move": 94.37,
-      "spyDrawdown": -5.93,
-      "qqqDrawdown": -13.36,
-      "fearGreed": 29.0,
-      "aaiiBearish": 45.4,
-      "putCall": 0.57,
-      "creditScore": 0,
+      "vix": 19.4,
+      "vixChange5d": -7.4,
+      "move": 91.91,
+      "spyDrawdown": -5.2,
+      "qqqDrawdown": -11.33,
+      "fearGreed": 47.0,
+      "aaiiBearish": 34.7,
+      "putCall": 0.55,
+      "creditScore": 1,
       "hyOas": 3.77,
       "igOas": 0.99,
       "nfci": -0.44,
-      "dxyChange20d": 2.54,
-      "kreRel20d": -0.6,
+      "dxyChange20d": 3.42,
+      "kreRel20d": -6.75,
       "spyRealizedVol20dTrailing": 32.4046
     }
   },
