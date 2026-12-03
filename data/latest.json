@@ -1,27 +1,27 @@
 {
-  "generatedAt": "2026-12-03T16:04:38Z",
+  "generatedAt": "2026-12-03T22:02:44Z",
   "asOf": "2026-12-03",
   "mode": "live",
   "values": {
-    "vix": 19.4,
-    "vixChange5d": -7.4,
-    "move": 91.91,
-    "spyDrawdown": -5.2,
-    "qqqDrawdown": -11.33,
-    "rspSpyRel60d": 5.53,
-    "hygRet20d": -1.57,
-    "jnkRet20d": -1.66,
+    "vix": 18.46,
+    "vixChange5d": -8.34,
+    "move": 92.72,
+    "spyDrawdown": -5.12,
+    "qqqDrawdown": -11.52,
+    "rspSpyRel60d": 5.82,
+    "hygRet20d": -1.54,
+    "jnkRet20d": -1.6,
     "hyOas": 3.77,
     "hyOasChange20d": 51.0,
     "igOas": 0.99,
     "igOasChange20d": 10.0,
-    "dxyChange20d": 3.42,
+    "dxyChange20d": 3.49,
     "tenYYield": 4.85,
     "tenYChange20d": -14.0,
     "realTenY": 2.73,
     "realTenYChange20d": 9.0,
     "nfci": -0.44,
-    "kreRel20d": -6.75,
+    "kreRel20d": -6.21,
     "aaiiBearish": 34.7,
     "putCall": 0.55,
     "fearGreed": 47.0
@@ -155,7 +155,7 @@
       "note": "Current daily equity put/call ratio; public Cboe history endpoint currently stops at 2019."
     },
     "fearGreed": {
-      "asOf": "2026-12-03T15:59:25+00:00",
+      "asOf": "2026-12-03T21:46:00+00:00",
       "source": "CNN Fear & Greed Index",
       "status": "ok"
     }
