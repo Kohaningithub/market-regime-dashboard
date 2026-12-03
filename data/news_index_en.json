@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-03T03:29:56Z",
+  "generatedAt": "2026-12-03T14:16:59Z",
   "entries": [
+    {
+      "id": "2026-12-03_morning",
+      "date": "2026-12-03",
+      "edition": "morning",
+      "title": "Investment Dynamics Brief | December 3, 2026 Morning",
+      "summary": "Wednesday’s cash market showed broad participation but a Nvidia-led technology drag; Thursday begins with lower U.S. index futures, stable-but-elevated oil and a public Senate hearing that keeps export-control uncertainty in the AI valuation debate.",
+      "generatedAt": "2026-12-03T08:39:51-05:00",
+      "path": "data/news-en/2026-12-03_morning.md",
+      "wordCount": 10775,
+      "sourceCount": 30
+    },
     {
       "id": "2026-12-02_close",
       "date": "2026-12-02",
@@ -1654,8 +1665,8 @@
   ],
   "coverage": {
     "start": "2026-07-23",
-    "end": "2026-12-02",
-    "dates": 88,
-    "reports": 150
+    "end": "2026-12-03",
+    "dates": 89,
+    "reports": 151
   }
 }
