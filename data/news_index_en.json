@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-03T14:16:59Z",
+  "generatedAt": "2026-12-04T01:31:09Z",
   "entries": [
+    {
+      "id": "2026-12-03_close",
+      "date": "2026-12-03",
+      "edition": "close",
+      "title": "Closing Investment Brief: Technology repair meets a narrow tape",
+      "summary": "At the Dec. 3 U.S. cash close, SPY gained 0.06% and QQQ 0.89%; the S&P 500 rose 0.06%, Nasdaq 0.34%, and Dow fell 0.20%. AI-regulatory risk, a crypto drawdown and labor data drove intraday volatility, but the close showed relative growth resilience rather than broad risk appetite.",
+      "generatedAt": "2026-12-03T16:28:00-05:00",
+      "path": "data/news-en/2026-12-03_close.md",
+      "wordCount": 5792,
+      "sourceCount": 18
+    },
     {
       "id": "2026-12-03_morning",
       "date": "2026-12-03",
@@ -1667,6 +1678,6 @@
     "start": "2026-07-23",
     "end": "2026-12-03",
     "dates": 89,
-    "reports": 151
+    "reports": 152
   }
 }
