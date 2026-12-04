@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-04T01:31:06Z",
+  "generatedAt": "2026-12-04T14:25:07Z",
   "entries": [
+    {
+      "id": "2026-12-04_morning",
+      "date": "2026-12-04",
+      "edition": "morning",
+      "title": "投资动态简报｜2026年12月4日早盘",
+      "summary": "11月非农意外降至-6,000且前两月下修，使盘前的AI硬件压力叠加为增长与政策传导测试；就业、油价和英伟达风险必须按各自时间戳解读。",
+      "generatedAt": "2026-12-04T08:39:01-05:00",
+      "path": "data/news/2026-12-04_morning.md",
+      "wordCount": 3227,
+      "sourceCount": 30
+    },
     {
       "id": "2026-12-03_close",
       "date": "2026-12-03",
@@ -1676,8 +1687,8 @@
   ],
   "coverage": {
     "start": "2026-07-23",
-    "end": "2026-12-03",
-    "dates": 89,
-    "reports": 152
+    "end": "2026-12-04",
+    "dates": 90,
+    "reports": 153
   }
 }

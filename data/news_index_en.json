@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-04T01:31:09Z",
+  "generatedAt": "2026-12-04T14:25:09Z",
   "entries": [
+    {
+      "id": "2026-12-04_morning",
+      "date": "2026-12-04",
+      "edition": "morning",
+      "title": "Investment Dynamics Brief | December 4, 2026 Morning",
+      "summary": "The November payroll miss and prior-month revisions turn the pre-open debate into a growth-and-policy transmission test: AI hardware is weak before the bell, while official employment data are softer than the pre-release consensus and oil is falling.",
+      "generatedAt": "2026-12-04T08:39:01-05:00",
+      "path": "data/news-en/2026-12-04_morning.md",
+      "wordCount": 10317,
+      "sourceCount": 30
+    },
     {
       "id": "2026-12-03_close",
       "date": "2026-12-03",
@@ -1676,8 +1687,8 @@
   ],
   "coverage": {
     "start": "2026-07-23",
-    "end": "2026-12-03",
-    "dates": 89,
-    "reports": 152
+    "end": "2026-12-04",
+    "dates": 90,
+    "reports": 153
   }
 }
