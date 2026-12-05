@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-03T22:03:54Z",
+  "generatedAt": "2026-12-05T02:40:36Z",
   "method": {
     "selected": "Score-bucket event study with bootstrap confidence bands, Spearman rank correlation, and 252-trading-day rolling stability checks",
     "reason": "The regime model is ordinal and threshold-based; this keeps the analysis interpretable and avoids overfitting a small, overlapping forward-return sample.",
     "primaryTarget": "SPY forward return, realized volatility, and max drawdown over 5/10/20/60 trading days"
   },
   "meta": {
-    "rows": 1254,
+    "rows": 1255,
     "startDate": "2021-12-06",
-    "endDate": "2026-12-03",
-    "latestScore": 1,
+    "endDate": "2026-12-04",
+    "latestScore": 3,
     "latestRegime": "normal",
     "latestCompleteness": 0.6,
     "avgCompleteness": 0.6,
@@ -145,12 +145,12 @@
       }
     },
     "3-4": {
-      "rows": 176,
-      "avgScore": 3.3977,
+      "rows": 177,
+      "avgScore": 3.3955,
       "avgCompleteness": 0.6,
       "horizons": {
         "5": {
-          "rows": 176,
+          "rows": 177,
           "usableRows": 174,
           "avgReturn": 0.2118,
           "medianReturn": 0.4235,
@@ -163,7 +163,7 @@
           "tailDrawdownP10": -10.3895
         },
         "10": {
-          "rows": 176,
+          "rows": 177,
           "usableRows": 174,
           "avgReturn": 0.3867,
           "medianReturn": 0.9998,
@@ -176,7 +176,7 @@
           "tailDrawdownP10": -10.3895
         },
         "20": {
-          "rows": 176,
+          "rows": 177,
           "usableRows": 172,
           "avgReturn": 0.5519,
           "medianReturn": 0.7753,
@@ -189,7 +189,7 @@
           "tailDrawdownP10": -10.3895
         },
         "60": {
-          "rows": 176,
+          "rows": 177,
           "usableRows": 161,
           "avgReturn": 3.34,
           "medianReturn": 4.6576,
@@ -266,12 +266,12 @@
   "regimeAnalysis": {
     "normal": {
       "label": "Normal",
-      "rows": 1177,
-      "avgScore": 1.7511,
+      "rows": 1178,
+      "avgScore": 1.7521,
       "avgCompleteness": 0.6,
       "horizons": {
         "5": {
-          "rows": 1177,
+          "rows": 1178,
           "usableRows": 1172,
           "avgReturn": 0.1756,
           "medianReturn": 0.3448,
@@ -284,7 +284,7 @@
           "tailDrawdownP10": -7.3616
         },
         "10": {
-          "rows": 1177,
+          "rows": 1178,
           "usableRows": 1169,
           "avgReturn": 0.3831,
           "medianReturn": 0.6651,
@@ -297,7 +297,7 @@
           "tailDrawdownP10": -7.3616
         },
         "20": {
-          "rows": 1177,
+          "rows": 1178,
           "usableRows": 1162,
           "avgReturn": 0.7067,
           "medianReturn": 1.2752,
@@ -310,7 +310,7 @@
           "tailDrawdownP10": -7.3616
         },
         "60": {
-          "rows": 1177,
+          "rows": 1178,
           "usableRows": 1122,
           "avgReturn": 2.9888,
           "medianReturn": 3.7713,
@@ -535,7 +535,7 @@
     },
     {
       "score": 3,
-      "rows": 106,
+      "rows": 107,
       "avgReturn20": 0.5819,
       "medianReturn20": 0.7641,
       "winRate20": 0.6117,
@@ -6742,6 +6742,12 @@
       "date": "2026-12-03",
       "return20": 0.0956,
       "vol20": 0.3513,
+      "completeness": 0.6
+    },
+    {
+      "date": "2026-12-04",
+      "return20": 0.0958,
+      "vol20": 0.3623,
       "completeness": 0.6
     }
   ],
@@ -23042,6 +23048,19 @@
       "volatilityScore": 0,
       "creditScore": 1,
       "sentimentScore": 0,
+      "regime": "normal",
+      "scoreInputCompleteness": 0.6,
+      "spyRet20dFwd": null,
+      "spyRealizedVol20dFwd": null,
+      "spyMaxDrawdown20dFwd": null
+    },
+    {
+      "date": "2026-12-04",
+      "spyClose": 728.08,
+      "scoreTotal": 3,
+      "volatilityScore": 1,
+      "creditScore": 1,
+      "sentimentScore": 1,
       "regime": "normal",
       "scoreInputCompleteness": 0.6,
       "spyRet20dFwd": null,

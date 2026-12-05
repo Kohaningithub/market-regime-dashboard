@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T21:38:51Z",
+  "generatedAt": "2026-12-05T02:40:38Z",
   "model": "allocation_signal",
   "method": {
     "summary": "Separate opportunity and risk, then map the market state to ADD / ADD_SMALL / HOLD / REDUCE.",
@@ -87,7 +87,7 @@
   },
   "currentSignal": {
     "opportunityScore": 33.54,
-    "riskScore": 31.9,
+    "riskScore": 32.67,
     "action": "HOLD",
     "stance": "维持",
     "reason": "缺少高胜率加仓窗口，也没有足够强的减仓信号。",
@@ -101,14 +101,14 @@
       "sentimentOpportunity": 0.0,
       "volatilityOpportunity": 3.29,
       "creditStabilityBonus": 11.0,
-      "creditRisk": 10.65,
-      "volatilityRisk": 21.25,
+      "creditRisk": 10.7,
+      "volatilityRisk": 21.97,
       "trendRisk": 0.0,
       "overheatRisk": 0.0,
       "dataPenalty": 0
     },
     "asOf": "2026-12-04",
-    "generatedAt": "2026-12-04T21:38:51Z",
+    "generatedAt": "2026-12-05T02:39:28Z",
     "pressureScores": {
       "volatility": 1,
       "credit": 1,
@@ -128,9 +128,9 @@
       "hyOas": 3.77,
       "igOas": 0.99,
       "nfci": -0.44,
-      "dxyChange20d": 3.33,
+      "dxyChange20d": 3.34,
       "kreRel20d": -7.04,
-      "spyRealizedVol20dTrailing": 31.5035
+      "spyRealizedVol20dTrailing": 32.1549
     }
   },
   "historicalActionSummary": {
@@ -157,10 +157,10 @@
       "avgMaxDrawdown20dFwd": -3.9756
     },
     "HOLD": {
-      "rows": 1063,
+      "rows": 1064,
       "usableRows": 1012,
       "avgOpportunityScore": 29.04,
-      "avgRiskScore": 12.84,
+      "avgRiskScore": 12.82,
       "avgSpyRet20dFwd": 0.827,
       "winRate20d": 0.6561,
       "avgSpyRet60dFwd": 2.9947,

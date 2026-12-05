@@ -1,78 +1,78 @@
 {
-  "generatedAt": "2026-12-03T22:03:53Z",
-  "startDate": "2021-12-04",
-  "endDate": "2026-12-03",
-  "rows": 1254,
+  "generatedAt": "2026-12-05T02:40:36Z",
+  "startDate": "2021-12-06",
+  "endDate": "2026-12-05",
+  "rows": 1255,
   "sourceStatus": [
     {
       "name": "vix",
       "status": "ok",
-      "detail": "Yahoo Finance ^VIX: 2020-09-30 to 2026-12-03"
+      "detail": "Yahoo Finance ^VIX: 2025-09-29 to 2026-12-04"
     },
     {
       "name": "move",
       "status": "ok",
-      "detail": "Yahoo Finance ^MOVE: 2020-09-30 to 2026-12-03"
+      "detail": "Yahoo Finance ^MOVE: 2025-09-29 to 2026-12-04"
     },
     {
       "name": "spy",
       "status": "ok",
-      "detail": "Yahoo Finance SPY: 2020-09-30 to 2026-12-03"
+      "detail": "Yahoo Finance SPY: 2025-09-29 to 2026-12-04"
     },
     {
       "name": "qqq",
       "status": "ok",
-      "detail": "Yahoo Finance QQQ: 2020-09-30 to 2026-12-03"
+      "detail": "Yahoo Finance QQQ: 2025-09-29 to 2026-12-04"
     },
     {
       "name": "hyg",
       "status": "ok",
-      "detail": "Yahoo Finance HYG: 2020-09-30 to 2026-12-03"
+      "detail": "Yahoo Finance HYG: 2025-09-29 to 2026-12-04"
     },
     {
       "name": "jnk",
       "status": "ok",
-      "detail": "Yahoo Finance JNK: 2020-09-30 to 2026-12-03"
+      "detail": "Yahoo Finance JNK: 2025-09-29 to 2026-12-04"
     },
     {
       "name": "kre",
       "status": "ok",
-      "detail": "Yahoo Finance KRE: 2020-09-30 to 2026-12-03"
+      "detail": "Yahoo Finance KRE: 2025-09-29 to 2026-12-04"
     },
     {
       "name": "rsp",
       "status": "ok",
-      "detail": "Yahoo Finance RSP: 2020-09-30 to 2026-12-03"
+      "detail": "Yahoo Finance RSP: 2025-09-29 to 2026-12-04"
     },
     {
       "name": "dxy",
       "status": "ok",
-      "detail": "Yahoo Finance DX-Y.NYB: 2020-09-30 to 2026-12-03"
+      "detail": "Yahoo Finance DX-Y.NYB: 2025-09-29 to 2026-12-04"
     },
     {
       "name": "hyOas",
       "status": "missing",
-      "detail": "FRED BAMLH0A0HYM2 unavailable. Fetch failed for https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2&cosd=2020-09-30&coed=2026-12-03: The read operation timed out"
+      "detail": "FRED BAMLH0A0HYM2 unavailable. Fetch failed for https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2&cosd=2025-09-29&coed=2026-12-05: The read operation timed out"
     },
     {
       "name": "igOas",
       "status": "missing",
-      "detail": "FRED BAMLC0A0CM unavailable. Fetch failed for https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLC0A0CM&cosd=2020-09-30&coed=2026-12-03: The read operation timed out"
+      "detail": "FRED BAMLC0A0CM unavailable. Fetch failed for https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLC0A0CM&cosd=2025-09-29&coed=2026-12-05: The read operation timed out"
     },
     {
       "name": "tenYYield",
       "status": "missing",
-      "detail": "FRED DGS10 unavailable. Fetch failed for https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2020-09-30&coed=2026-12-03: The read operation timed out"
+      "detail": "FRED DGS10 unavailable. Fetch failed for https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2025-09-29&coed=2026-12-05: The read operation timed out"
     },
     {
       "name": "realTenY",
       "status": "missing",
-      "detail": "FRED DFII10 unavailable. Fetch failed for https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10&cosd=2020-09-30&coed=2026-12-03: The read operation timed out"
+      "detail": "FRED DFII10 unavailable. Fetch failed for https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10&cosd=2025-09-29&coed=2026-12-05: The read operation timed out"
     },
     {
       "name": "nfci",
       "status": "missing",
-      "detail": "FRED NFCI unavailable. Fetch failed for https://fred.stlouisfed.org/graph/fredgraph.csv?id=NFCI&cosd=2020-09-30&coed=2026-12-03: The read operation timed out"
+      "detail": "FRED NFCI unavailable. Fetch failed for https://fred.stlouisfed.org/graph/fredgraph.csv?id=NFCI&cosd=2025-09-29&coed=2026-12-05: The read operation timed out"
     },
     {
       "name": "aaiiBearish",
@@ -154,7 +154,7 @@
       "avgMaxDrawdown20dFwd": -2.2163
     },
     "3-4": {
-      "rows": 176,
+      "rows": 177,
       "rowsWith20dForward": 172,
       "avgSpyRet20dFwd": 0.5519,
       "medianSpyRet20dFwd": 0.7753,
@@ -196,7 +196,7 @@
       "avgMaxDrawdown20dFwd": -2.4783
     },
     "normal": {
-      "rows": 1177,
+      "rows": 1178,
       "rowsWith20dForward": 1162,
       "avgSpyRet20dFwd": 0.7067,
       "medianSpyRet20dFwd": 1.2752,
@@ -228,7 +228,7 @@
       "avgMaxDrawdown20dFwd": -2.5557
     },
     "1": {
-      "rows": 141,
+      "rows": 142,
       "rowsWith20dForward": 140,
       "avgSpyRet20dFwd": 0.9868,
       "medianSpyRet20dFwd": 2.0649,
