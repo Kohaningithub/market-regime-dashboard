@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-04T14:25:09Z",
+  "generatedAt": "2026-12-05T03:25:47Z",
   "entries": [
+    {
+      "id": "2026-12-04_close",
+      "date": "2026-12-04",
+      "edition": "close",
+      "title": "Close Brief: AI repricing drives indexes lower as weak jobs ease yields",
+      "summary": "At the completed December 4 U.S. cash close, the S&P 500 fell 1.5%, the Nasdaq 2.4% and the Dow 0.8%. Large AI losses dominated index performance despite positive breadth, while November payrolls of -6,000 and lower Treasury yields supported rate-sensitive areas.",
+      "generatedAt": "2026-12-04T16:26:30-05:00",
+      "path": "data/news-en/2026-12-04_close.md",
+      "wordCount": 7032,
+      "sourceCount": 16
+    },
     {
       "id": "2026-12-04_morning",
       "date": "2026-12-04",
@@ -1689,6 +1700,6 @@
     "start": "2026-07-23",
     "end": "2026-12-04",
     "dates": 90,
-    "reports": 153
+    "reports": 154
   }
 }
