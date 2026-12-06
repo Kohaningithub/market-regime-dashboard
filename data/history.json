@@ -1,32 +1,7 @@
 {
-  "generatedAt": "2026-12-05T02:39:28Z",
+  "generatedAt": "2026-12-06T18:43:40Z",
   "historyStartedAt": "2026-06-18",
   "recentUpdates": [
-    {
-      "generatedAt": "2026-09-10T17:10:59Z",
-      "asOf": "2026-09-10",
-      "regime": "normal",
-      "regimeTitle": "Normal / Mild Pullback",
-      "scores": {
-        "volatility": 0,
-        "credit": 0,
-        "sentiment": 1
-      },
-      "spyClose": 759.38,
-      "spyDrawdown": -2.38,
-      "qqqDrawdown": -4.56,
-      "fearGreed": 36.0,
-      "rspSpyRel60d": -0.11,
-      "vix": 17.23,
-      "move": 76.74,
-      "hyOas": 2.71,
-      "igOas": 0.81,
-      "tenYYield": 4.8,
-      "realTenY": 2.43,
-      "scoreInputCompleteness": 1.0,
-      "estimatedCount": 0,
-      "valuationInScore": false
-    },
     {
       "generatedAt": "2026-09-10T22:45:24Z",
       "asOf": "2026-09-10",
@@ -2979,6 +2954,31 @@
     },
     {
       "generatedAt": "2026-12-05T02:39:28Z",
+      "asOf": "2026-12-04",
+      "regime": "normal",
+      "regimeTitle": "Normal / Mild Pullback",
+      "scores": {
+        "volatility": 1,
+        "credit": 1,
+        "sentiment": 0
+      },
+      "spyClose": 728.08,
+      "spyDrawdown": -6.55,
+      "qqqDrawdown": -13.85,
+      "fearGreed": 40.0,
+      "rspSpyRel60d": 7.45,
+      "vix": 21.67,
+      "move": 90.43,
+      "hyOas": 3.77,
+      "igOas": 0.99,
+      "tenYYield": 4.85,
+      "realTenY": 2.73,
+      "scoreInputCompleteness": 0.5909,
+      "estimatedCount": 9,
+      "valuationInScore": false
+    },
+    {
+      "generatedAt": "2026-12-06T18:43:40Z",
       "asOf": "2026-12-04",
       "regime": "normal",
       "regimeTitle": "Normal / Mild Pullback",
@@ -5494,7 +5494,7 @@
       "valuationInScore": false
     },
     {
-      "generatedAt": "2026-12-05T02:39:28Z",
+      "generatedAt": "2026-12-06T18:43:40Z",
       "asOf": "2026-12-04",
       "regime": "normal",
       "regimeTitle": "Normal / Mild Pullback",
@@ -5520,31 +5520,6 @@
     }
   ],
   "entries": [
-    {
-      "generatedAt": "2026-09-10T17:10:59Z",
-      "asOf": "2026-09-10",
-      "regime": "normal",
-      "regimeTitle": "Normal / Mild Pullback",
-      "scores": {
-        "volatility": 0,
-        "credit": 0,
-        "sentiment": 1
-      },
-      "spyClose": 759.38,
-      "spyDrawdown": -2.38,
-      "qqqDrawdown": -4.56,
-      "fearGreed": 36.0,
-      "rspSpyRel60d": -0.11,
-      "vix": 17.23,
-      "move": 76.74,
-      "hyOas": 2.71,
-      "igOas": 0.81,
-      "tenYYield": 4.8,
-      "realTenY": 2.43,
-      "scoreInputCompleteness": 1.0,
-      "estimatedCount": 0,
-      "valuationInScore": false
-    },
     {
       "generatedAt": "2026-09-10T22:45:24Z",
       "asOf": "2026-09-10",
@@ -8497,6 +8472,31 @@
     },
     {
       "generatedAt": "2026-12-05T02:39:28Z",
+      "asOf": "2026-12-04",
+      "regime": "normal",
+      "regimeTitle": "Normal / Mild Pullback",
+      "scores": {
+        "volatility": 1,
+        "credit": 1,
+        "sentiment": 0
+      },
+      "spyClose": 728.08,
+      "spyDrawdown": -6.55,
+      "qqqDrawdown": -13.85,
+      "fearGreed": 40.0,
+      "rspSpyRel60d": 7.45,
+      "vix": 21.67,
+      "move": 90.43,
+      "hyOas": 3.77,
+      "igOas": 0.99,
+      "tenYYield": 4.85,
+      "realTenY": 2.73,
+      "scoreInputCompleteness": 0.5909,
+      "estimatedCount": 9,
+      "valuationInScore": false
+    },
+    {
+      "generatedAt": "2026-12-06T18:43:40Z",
       "asOf": "2026-12-04",
       "regime": "normal",
       "regimeTitle": "Normal / Mild Pullback",

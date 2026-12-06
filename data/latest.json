@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T02:39:28Z",
+  "generatedAt": "2026-12-06T18:43:40Z",
   "asOf": "2026-12-04",
   "mode": "live",
   "values": {
@@ -15,7 +15,7 @@
     "hyOasChange20d": 51.0,
     "igOas": 0.99,
     "igOasChange20d": 10.0,
-    "dxyChange20d": 3.34,
+    "dxyChange20d": 3.3,
     "tenYYield": 4.85,
     "tenYChange20d": -14.0,
     "realTenY": 2.73,
@@ -23,7 +23,7 @@
     "nfci": -0.44,
     "kreRel20d": -7.04,
     "aaiiBearish": 34.7,
-    "putCall": 0.47,
+    "putCall": 0.64,
     "fearGreed": 40.0
   },
   "scores": {
@@ -83,25 +83,25 @@
       "asOf": "2026-11-26",
       "source": "FRED BAMLH0A0HYM2 / ICE BofA (stale fallback)",
       "status": "estimated",
-      "note": "FRED fetch failed; reused previously published value. Fetch failed for https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2&cosd=2026-07-08: The read operation timed out"
+      "note": "FRED fetch failed; reused previously published value. Fetch failed for https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2&cosd=2026-07-09: The read operation timed out"
     },
     "hyOasChange20d": {
       "asOf": "2026-11-26",
       "source": "FRED BAMLH0A0HYM2 / ICE BofA (stale fallback)",
       "status": "estimated",
-      "note": "FRED fetch failed; reused previously published value. Fetch failed for https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2&cosd=2026-07-08: The read operation timed out"
+      "note": "FRED fetch failed; reused previously published value. Fetch failed for https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2&cosd=2026-07-09: The read operation timed out"
     },
     "igOas": {
       "asOf": "2026-11-26",
       "source": "FRED BAMLC0A0CM / ICE BofA (stale fallback)",
       "status": "estimated",
-      "note": "FRED fetch failed; reused previously published value. Fetch failed for https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLC0A0CM&cosd=2026-07-08: The read operation timed out"
+      "note": "FRED fetch failed; reused previously published value. Fetch failed for https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLC0A0CM&cosd=2026-07-09: The read operation timed out"
     },
     "igOasChange20d": {
       "asOf": "2026-11-26",
       "source": "FRED BAMLC0A0CM / ICE BofA (stale fallback)",
       "status": "estimated",
-      "note": "FRED fetch failed; reused previously published value. Fetch failed for https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLC0A0CM&cosd=2026-07-08: The read operation timed out"
+      "note": "FRED fetch failed; reused previously published value. Fetch failed for https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLC0A0CM&cosd=2026-07-09: The read operation timed out"
     },
     "dxyChange20d": {
       "asOf": "2026-12-04",
@@ -112,31 +112,31 @@
       "asOf": "2026-11-25",
       "source": "FRED DGS10 (stale fallback)",
       "status": "estimated",
-      "note": "FRED fetch failed; reused previously published value. Fetch failed for https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2026-07-08: The read operation timed out"
+      "note": "FRED fetch failed; reused previously published value. Fetch failed for https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2026-07-09: The read operation timed out"
     },
     "tenYChange20d": {
       "asOf": "2026-11-25",
       "source": "FRED DGS10 (stale fallback)",
       "status": "estimated",
-      "note": "FRED fetch failed; reused previously published value. Fetch failed for https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2026-07-08: The read operation timed out"
+      "note": "FRED fetch failed; reused previously published value. Fetch failed for https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2026-07-09: The read operation timed out"
     },
     "realTenY": {
       "asOf": "2026-11-25",
       "source": "FRED DFII10 (stale fallback)",
       "status": "estimated",
-      "note": "FRED fetch failed; reused previously published value. Fetch failed for https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10&cosd=2026-07-08: The read operation timed out"
+      "note": "FRED fetch failed; reused previously published value. Fetch failed for https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10&cosd=2026-07-09: The read operation timed out"
     },
     "realTenYChange20d": {
       "asOf": "2026-11-25",
       "source": "FRED DFII10 (stale fallback)",
       "status": "estimated",
-      "note": "FRED fetch failed; reused previously published value. Fetch failed for https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10&cosd=2026-07-08: The read operation timed out"
+      "note": "FRED fetch failed; reused previously published value. Fetch failed for https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10&cosd=2026-07-09: The read operation timed out"
     },
     "nfci": {
       "asOf": "2026-11-20",
       "source": "FRED NFCI / Chicago Fed (stale fallback)",
       "status": "estimated",
-      "note": "FRED fetch failed; reused previously published value. Fetch failed for https://fred.stlouisfed.org/graph/fredgraph.csv?id=NFCI&cosd=2026-07-08: The read operation timed out"
+      "note": "FRED fetch failed; reused previously published value. Fetch failed for https://fred.stlouisfed.org/graph/fredgraph.csv?id=NFCI&cosd=2026-07-09: The read operation timed out"
     },
     "kreRel20d": {
       "asOf": "2026-12-04",
@@ -149,7 +149,7 @@
       "status": "ok"
     },
     "putCall": {
-      "asOf": "2026-12-05",
+      "asOf": "2026-12-06",
       "source": "Cboe Daily Market Statistics",
       "status": "ok",
       "note": "Current daily equity put/call ratio; public Cboe history endpoint currently stops at 2019."
@@ -161,15 +161,15 @@
     }
   },
   "notes": [
-    "hyOas: FRED fetch failed; reused previously published value. Fetch failed for https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2&cosd=2026-07-08: The read operation timed out",
-    "hyOasChange20d: FRED fetch failed; reused previously published value. Fetch failed for https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2&cosd=2026-07-08: The read operation timed out",
-    "igOas: FRED fetch failed; reused previously published value. Fetch failed for https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLC0A0CM&cosd=2026-07-08: The read operation timed out",
-    "igOasChange20d: FRED fetch failed; reused previously published value. Fetch failed for https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLC0A0CM&cosd=2026-07-08: The read operation timed out",
-    "tenYYield: FRED fetch failed; reused previously published value. Fetch failed for https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2026-07-08: The read operation timed out",
-    "tenYChange20d: FRED fetch failed; reused previously published value. Fetch failed for https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2026-07-08: The read operation timed out",
-    "realTenY: FRED fetch failed; reused previously published value. Fetch failed for https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10&cosd=2026-07-08: The read operation timed out",
-    "realTenYChange20d: FRED fetch failed; reused previously published value. Fetch failed for https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10&cosd=2026-07-08: The read operation timed out",
-    "nfci: FRED fetch failed; reused previously published value. Fetch failed for https://fred.stlouisfed.org/graph/fredgraph.csv?id=NFCI&cosd=2026-07-08: The read operation timed out",
+    "hyOas: FRED fetch failed; reused previously published value. Fetch failed for https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2&cosd=2026-07-09: The read operation timed out",
+    "hyOasChange20d: FRED fetch failed; reused previously published value. Fetch failed for https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2&cosd=2026-07-09: The read operation timed out",
+    "igOas: FRED fetch failed; reused previously published value. Fetch failed for https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLC0A0CM&cosd=2026-07-09: The read operation timed out",
+    "igOasChange20d: FRED fetch failed; reused previously published value. Fetch failed for https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLC0A0CM&cosd=2026-07-09: The read operation timed out",
+    "tenYYield: FRED fetch failed; reused previously published value. Fetch failed for https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2026-07-09: The read operation timed out",
+    "tenYChange20d: FRED fetch failed; reused previously published value. Fetch failed for https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2026-07-09: The read operation timed out",
+    "realTenY: FRED fetch failed; reused previously published value. Fetch failed for https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10&cosd=2026-07-09: The read operation timed out",
+    "realTenYChange20d: FRED fetch failed; reused previously published value. Fetch failed for https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10&cosd=2026-07-09: The read operation timed out",
+    "nfci: FRED fetch failed; reused previously published value. Fetch failed for https://fred.stlouisfed.org/graph/fredgraph.csv?id=NFCI&cosd=2026-07-09: The read operation timed out",
     "putCall: Current daily equity put/call ratio; public Cboe history endpoint currently stops at 2019.",
     "model: Valuation percentile is unavailable from a stable public no-key source and is excluded from live scoring."
   ],
