@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-07T14:19:43Z",
+  "generatedAt": "2026-12-07T22:25:15Z",
   "entries": [
+    {
+      "id": "2026-12-07_close",
+      "date": "2026-12-07",
+      "edition": "close",
+      "title": "Close Brief: AI and Tesla shock extend technology-led selloff",
+      "summary": "At the completed December 7 U.S. cash close, the S&P 500 fell 1.0%, the Nasdaq 1.5% and the Dow 0.7%. Nvidia's filing delay and Tesla's abandoned SpaceX talks drove a concentrated risk repricing while oil eased and yields were little changed.",
+      "generatedAt": "2026-12-07T16:24:34-05:00",
+      "path": "data/news-en/2026-12-07_close.md",
+      "wordCount": 7134,
+      "sourceCount": 14
+    },
     {
       "id": "2026-12-07_morning",
       "date": "2026-12-07",
@@ -1711,6 +1722,6 @@
     "start": "2026-07-23",
     "end": "2026-12-07",
     "dates": 91,
-    "reports": 155
+    "reports": 156
   }
 }
