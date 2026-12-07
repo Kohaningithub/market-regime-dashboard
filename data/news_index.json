@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-05T03:25:45Z",
+  "generatedAt": "2026-12-07T14:19:41Z",
   "entries": [
+    {
+      "id": "2026-12-07_morning",
+      "date": "2026-12-07",
+      "edition": "morning",
+      "title": "投资动态简报｜2026年12月7日早盘",
+      "summary": "周五AI主导的下跌、NVIDIA延迟10-Q及内控披露，使本周FOMC前的贴现率与盈利兑现风险重新叠加；隔夜交易扩大了报价窗口，却没有把早盘价格变成常规时段收盘。",
+      "generatedAt": "2026-12-07T08:48:18-05:00",
+      "path": "data/news/2026-12-07_morning.md",
+      "wordCount": 2894,
+      "sourceCount": 31
+    },
     {
       "id": "2026-12-04_close",
       "date": "2026-12-04",
@@ -1698,8 +1709,8 @@
   ],
   "coverage": {
     "start": "2026-07-23",
-    "end": "2026-12-04",
-    "dates": 90,
-    "reports": 154
+    "end": "2026-12-07",
+    "dates": 91,
+    "reports": 155
   }
 }
