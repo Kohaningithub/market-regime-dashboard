@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-08T14:20:29Z",
+  "generatedAt": "2026-12-08T22:17:07Z",
   "entries": [
+    {
+      "id": "2026-12-08_close",
+      "date": "2026-12-08",
+      "edition": "close",
+      "title": "投资动态简报｜2026年12月8日收盘",
+      "summary": "美股在AI重仓股连续两日承压后反弹，科技巨头带动三大指数上涨；但罗素2000走弱、英伟达和AMD仍跌，显示行情尚非全面修复。",
+      "generatedAt": "2026-12-08T16:22:43-05:00",
+      "path": "data/news/2026-12-08_close.md",
+      "wordCount": 2724,
+      "sourceCount": 38
+    },
     {
       "id": "2026-12-08_morning",
       "date": "2026-12-08",
@@ -1733,6 +1744,6 @@
     "start": "2026-07-23",
     "end": "2026-12-08",
     "dates": 92,
-    "reports": 157
+    "reports": 158
   }
 }

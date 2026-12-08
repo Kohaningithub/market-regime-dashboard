@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-08T14:20:31Z",
+  "generatedAt": "2026-12-08T22:17:09Z",
   "entries": [
+    {
+      "id": "2026-12-08_close",
+      "date": "2026-12-08",
+      "edition": "close",
+      "title": "Investment Dynamics Brief | December 8, 2026 Close",
+      "summary": "A technology-led rebound lifted the major U.S. averages after two AI-heavy down days, but weak small caps and continued pressure on NVIDIA, AMD and Tesla kept the advance narrow ahead of Wednesday's Fed decision.",
+      "generatedAt": "2026-12-08T16:22:43-05:00",
+      "path": "data/news-en/2026-12-08_close.md",
+      "wordCount": 8599,
+      "sourceCount": 38
+    },
     {
       "id": "2026-12-08_morning",
       "date": "2026-12-08",
@@ -1733,6 +1744,6 @@
     "start": "2026-07-23",
     "end": "2026-12-08",
     "dates": 92,
-    "reports": 157
+    "reports": 158
   }
 }
