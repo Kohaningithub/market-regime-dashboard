@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-07T22:25:15Z",
+  "generatedAt": "2026-12-08T14:20:31Z",
   "entries": [
+    {
+      "id": "2026-12-08_morning",
+      "date": "2026-12-08",
+      "edition": "morning",
+      "title": "Investment Dynamics Brief | December 8, 2026 Morning",
+      "summary": "AI-heavy equities are bouncing before the open after Monday's selloff, but the first day of the FOMC meeting, NVIDIA's delayed filing, and unconfirmed breadth make this a tentative repricing rather than a confirmed reversal.",
+      "generatedAt": "2026-12-08T08:42:30-05:00",
+      "path": "data/news-en/2026-12-08_morning.md",
+      "wordCount": 7797,
+      "sourceCount": 34
+    },
     {
       "id": "2026-12-07_close",
       "date": "2026-12-07",
@@ -1720,8 +1731,8 @@
   ],
   "coverage": {
     "start": "2026-07-23",
-    "end": "2026-12-07",
-    "dates": 91,
-    "reports": 156
+    "end": "2026-12-08",
+    "dates": 92,
+    "reports": 157
   }
 }

@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-07T22:25:14Z",
+  "generatedAt": "2026-12-08T14:20:29Z",
   "entries": [
+    {
+      "id": "2026-12-08_morning",
+      "date": "2026-12-08",
+      "edition": "morning",
+      "title": "投资动态简报｜2026年12月8日早盘",
+      "summary": "AI权重股在昨日下跌后盘前反弹，但FOMC首日、NVIDIA延迟申报与指数广度仍使这更像风险重估中的技术性修复，而非已确认的趋势反转。",
+      "generatedAt": "2026-12-08T08:42:30-05:00",
+      "path": "data/news/2026-12-08_morning.md",
+      "wordCount": 2664,
+      "sourceCount": 34
+    },
     {
       "id": "2026-12-07_close",
       "date": "2026-12-07",
@@ -1720,8 +1731,8 @@
   ],
   "coverage": {
     "start": "2026-07-23",
-    "end": "2026-12-07",
-    "dates": 91,
-    "reports": 156
+    "end": "2026-12-08",
+    "dates": 92,
+    "reports": 157
   }
 }
