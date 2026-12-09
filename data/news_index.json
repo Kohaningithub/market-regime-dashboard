@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-08T22:17:07Z",
+  "generatedAt": "2026-12-09T14:17:58Z",
   "entries": [
+    {
+      "id": "2026-12-09_morning",
+      "date": "2026-12-09",
+      "edition": "morning",
+      "title": "投资动态简报｜2026年12月9日早盘",
+      "summary": "Fed 决议前美股期货走弱；利率预期、NVIDIA 的申报截止与 Broadcom 盘后财报，令 AI 高估值资产面临集中事件风险，而非已证实的全市场下行。",
+      "generatedAt": "2026-12-09T08:55:00-05:00",
+      "path": "data/news/2026-12-09_morning.md",
+      "wordCount": 2451,
+      "sourceCount": 34
+    },
     {
       "id": "2026-12-08_close",
       "date": "2026-12-08",
@@ -1742,8 +1753,8 @@
   ],
   "coverage": {
     "start": "2026-07-23",
-    "end": "2026-12-08",
-    "dates": 92,
-    "reports": 158
+    "end": "2026-12-09",
+    "dates": 93,
+    "reports": 159
   }
 }
