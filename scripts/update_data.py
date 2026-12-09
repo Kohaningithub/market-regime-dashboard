@@ -43,6 +43,7 @@ REGIME_TITLES = {
 }
 US_EASTERN = ZoneInfo("America/New_York")
 MARKET_CLOSE_BUFFER_ET = dt_time(16, 15)
+CREDIT_OAS_SERIES = {"BAMLH0A0HYM2", "BAMLC0A0CM"}
 
 
 @dataclass
@@ -192,16 +193,30 @@ def is_confirmed_market_close(as_of: Any, generated_at: Any) -> bool:
 def fred_series(series_id: str, start_days: int = 150) -> list[tuple[str, float]]:
     start = (date.today() - timedelta(days=start_days)).isoformat()
     url = f"https://fred.stlouisfed.org/graph/fredgraph.csv?id={series_id}&cosd={start}"
-    text = fetch_text(url, timeout=12, retries=1)
+    try:
+        text = fetch_text(url, timeout=12, retries=1)
+        date_key, value_key = "observation_date", series_id
+    except RuntimeError:
+        if series_id not in CREDIT_OAS_SERIES:
+            raise
+        # FRED's public CSV host can intermittently reset or time out.  The
+        # Equibles CSV is a public mirror of the same named FRED/ICE series,
+        # and keeps the dashboard from silently freezing credit fields.
+        url = f"https://equibles.com/economicdata/{series_id.lower()}.csv"
+        text = fetch_text(url, timeout=20, retries=2)
+        date_key, value_key = "Date", "Value"
     rows: list[tuple[str, float]] = []
     reader = csv.DictReader(io.StringIO(text))
     for row in reader:
-        value = parse_float(row.get(series_id))
+        value = parse_float(row.get(value_key))
         if value is not None:
-            rows.append((row["observation_date"], value))
+            observation_date = row.get(date_key)
+            if observation_date:
+                rows.append((observation_date, value))
     if not rows:
         raise RuntimeError(f"No FRED data for {series_id}")
-    return rows
+    # FRED is chronological while the fallback mirror is newest-first.
+    return sorted(rows, key=lambda item: item[0])
 
 
 def load_existing_snapshot() -> dict[str, Any]:

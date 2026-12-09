@@ -1,34 +1,34 @@
 {
-  "generatedAt": "2026-12-09T00:18:35Z",
-  "asOf": "2026-12-08",
+  "generatedAt": "2026-12-09T19:15:28Z",
+  "asOf": "2026-12-09",
   "mode": "live",
   "values": {
-    "vix": 21.83,
-    "vixChange5d": 2.57,
-    "move": 93.51,
-    "spyDrawdown": -7.02,
-    "qqqDrawdown": -14.47,
-    "rspSpyRel60d": 6.53,
-    "hygRet20d": -1.68,
-    "jnkRet20d": -1.82,
-    "hyOas": 3.77,
-    "hyOasChange20d": 51.0,
-    "igOas": 0.99,
-    "igOasChange20d": 10.0,
-    "dxyChange20d": 3.05,
+    "vix": 21.08,
+    "vixChange5d": 2.7,
+    "move": 90.66,
+    "spyDrawdown": -7.82,
+    "qqqDrawdown": -14.86,
+    "rspSpyRel60d": 6.78,
+    "hygRet20d": -1.28,
+    "jnkRet20d": -1.46,
+    "hyOas": 3.6,
+    "hyOasChange20d": 30.0,
+    "igOas": 0.95,
+    "igOasChange20d": 5.0,
+    "dxyChange20d": 2.75,
     "tenYYield": 4.85,
     "tenYChange20d": -14.0,
     "realTenY": 2.73,
     "realTenYChange20d": 9.0,
     "nfci": -0.44,
-    "kreRel20d": -7.15,
+    "kreRel20d": -7.9,
     "aaiiBearish": 34.7,
-    "putCall": 0.6,
-    "fearGreed": 31.0
+    "putCall": 0.61,
+    "fearGreed": 29.0
   },
   "scores": {
     "volatility": 1,
-    "credit": 1,
+    "credit": 0,
     "sentiment": 1
   },
   "regime": {
@@ -40,71 +40,67 @@
   },
   "fieldMeta": {
     "vix": {
-      "asOf": "2026-12-08",
+      "asOf": "2026-12-09",
       "source": "Yahoo Finance ^VIX / Cboe VIX",
       "status": "ok"
     },
     "vixChange5d": {
-      "asOf": "2026-12-08",
+      "asOf": "2026-12-09",
       "source": "Yahoo Finance ^VIX / Cboe VIX",
       "status": "ok"
     },
     "move": {
-      "asOf": "2026-12-08",
+      "asOf": "2026-12-09",
       "source": "Yahoo Finance ^MOVE / ICE BofA MOVE Index",
       "status": "ok"
     },
     "spyDrawdown": {
-      "asOf": "2026-12-08",
+      "asOf": "2026-12-09",
       "source": "Yahoo Finance SPY",
       "status": "ok"
     },
     "qqqDrawdown": {
-      "asOf": "2026-12-08",
+      "asOf": "2026-12-09",
       "source": "Yahoo Finance QQQ",
       "status": "ok"
     },
     "rspSpyRel60d": {
-      "asOf": "2026-12-08",
+      "asOf": "2026-12-09",
       "source": "Yahoo Finance RSP/SPY",
       "status": "ok"
     },
     "hygRet20d": {
-      "asOf": "2026-12-08",
+      "asOf": "2026-12-09",
       "source": "Yahoo Finance HYG",
       "status": "ok"
     },
     "jnkRet20d": {
-      "asOf": "2026-12-08",
+      "asOf": "2026-12-09",
       "source": "Yahoo Finance JNK",
       "status": "ok"
     },
     "hyOas": {
-      "asOf": "2026-11-26",
-      "source": "FRED BAMLH0A0HYM2 / ICE BofA (stale fallback)",
-      "status": "estimated",
-      "note": "FRED fetch failed; reused previously published value. Fetch failed for https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2&cosd=2026-07-12: The read operation timed out"
+      "asOf": "2026-12-08",
+      "source": "FRED BAMLH0A0HYM2 / ICE BofA",
+      "status": "ok"
     },
     "hyOasChange20d": {
-      "asOf": "2026-11-26",
-      "source": "FRED BAMLH0A0HYM2 / ICE BofA (stale fallback)",
-      "status": "estimated",
-      "note": "FRED fetch failed; reused previously published value. Fetch failed for https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2&cosd=2026-07-12: The read operation timed out"
+      "asOf": "2026-12-08",
+      "source": "FRED BAMLH0A0HYM2 / ICE BofA",
+      "status": "ok"
     },
     "igOas": {
-      "asOf": "2026-11-26",
-      "source": "FRED BAMLC0A0CM / ICE BofA (stale fallback)",
-      "status": "estimated",
-      "note": "FRED fetch failed; reused previously published value. Fetch failed for https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLC0A0CM&cosd=2026-07-12: The read operation timed out"
+      "asOf": "2026-12-08",
+      "source": "FRED BAMLC0A0CM / ICE BofA",
+      "status": "ok"
     },
     "igOasChange20d": {
-      "asOf": "2026-11-26",
-      "source": "FRED BAMLC0A0CM / ICE BofA (stale fallback)",
-      "status": "estimated",
-      "note": "FRED fetch failed; reused previously published value. Fetch failed for https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLC0A0CM&cosd=2026-07-12: The read operation timed out"
+      "asOf": "2026-12-08",
+      "source": "FRED BAMLC0A0CM / ICE BofA",
+      "status": "ok"
     },
     "dxyChange20d": {
-      "asOf": "2026-12-08",
+      "asOf": "2026-12-09",
       "source": "Yahoo Finance DX-Y.NYB",
       "status": "ok"
     },
@@ -139,7 +135,7 @@
       "note": "FRED fetch failed; reused previously published value. Fetch failed for https://fred.stlouisfed.org/graph/fredgraph.csv?id=NFCI&cosd=2026-07-12: The read operation timed out"
     },
     "kreRel20d": {
-      "asOf": "2026-12-08",
+      "asOf": "2026-12-09",
       "source": "Yahoo Finance KRE/SPY",
       "status": "ok"
     },
@@ -155,16 +151,12 @@
       "note": "Current daily equity put/call ratio; public Cboe history endpoint currently stops at 2019."
     },
     "fearGreed": {
-      "asOf": "2026-12-08T23:57:27+00:00",
+      "asOf": "2026-12-09T19:09:56+00:00",
       "source": "CNN Fear & Greed Index",
       "status": "ok"
     }
   },
   "notes": [
-    "hyOas: FRED fetch failed; reused previously published value. Fetch failed for https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2&cosd=2026-07-12: The read operation timed out",
-    "hyOasChange20d: FRED fetch failed; reused previously published value. Fetch failed for https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2&cosd=2026-07-12: The read operation timed out",
-    "igOas: FRED fetch failed; reused previously published value. Fetch failed for https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLC0A0CM&cosd=2026-07-12: The read operation timed out",
-    "igOasChange20d: FRED fetch failed; reused previously published value. Fetch failed for https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLC0A0CM&cosd=2026-07-12: The read operation timed out",
     "tenYYield: FRED fetch failed; reused previously published value. Fetch failed for https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2026-07-12: The read operation timed out",
     "tenYChange20d: FRED fetch failed; reused previously published value. Fetch failed for https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2026-07-12: The read operation timed out",
     "realTenY: FRED fetch failed; reused previously published value. Fetch failed for https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10&cosd=2026-07-12: The read operation timed out",
