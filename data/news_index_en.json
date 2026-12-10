@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-10T01:19:27Z",
+  "generatedAt": "2026-12-10T14:20:17Z",
   "entries": [
+    {
+      "id": "2026-12-10_morning",
+      "date": "2026-12-10",
+      "edition": "morning",
+      "title": "Investment Dynamics Brief | December 10, 2026 Morning",
+      "summary": "November CPI cooled at the headline and core monthly level, but the Fed has just raised rates and projected a higher 2027 policy rate; the pre-open question is whether softer monthly inflation can offset a still-restrictive discount-rate and AI-governance backdrop.",
+      "generatedAt": "2026-12-10T08:37:13-05:00",
+      "path": "data/news-en/2026-12-10_morning.md",
+      "wordCount": 7832,
+      "sourceCount": 37
+    },
     {
       "id": "2026-12-09_close",
       "date": "2026-12-09",
@@ -1764,8 +1775,8 @@
   ],
   "coverage": {
     "start": "2026-07-23",
-    "end": "2026-12-09",
-    "dates": 93,
-    "reports": 160
+    "end": "2026-12-10",
+    "dates": 94,
+    "reports": 161
   }
 }
