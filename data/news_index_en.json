@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-09T14:18:00Z",
+  "generatedAt": "2026-12-10T01:19:27Z",
   "entries": [
+    {
+      "id": "2026-12-09_close",
+      "date": "2026-12-09",
+      "edition": "close",
+      "title": "Investment Dynamics Brief | December 9, 2026 Close",
+      "summary": "A 25-basis-point Fed increase briefly knocked risk assets lower, but a late recovery left the S&P 500 and Dow nearly unchanged and the Nasdaq modestly higher; the close preserved AI and rate sensitivity as the decisive fault lines.",
+      "generatedAt": "2026-12-09T16:20:08-05:00",
+      "path": "data/news-en/2026-12-09_close.md",
+      "wordCount": 8700,
+      "sourceCount": 33
+    },
     {
       "id": "2026-12-09_morning",
       "date": "2026-12-09",
@@ -1755,6 +1766,6 @@
     "start": "2026-07-23",
     "end": "2026-12-09",
     "dates": 93,
-    "reports": 159
+    "reports": 160
   }
 }
