@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-10T23:38:55Z",
+  "generatedAt": "2026-12-11T14:21:07Z",
   "entries": [
+    {
+      "id": "2026-12-11_morning",
+      "date": "2026-12-11",
+      "edition": "morning",
+      "title": "投资动态简报｜2026年12月11日早盘",
+      "summary": "12月10日的全面风险抛售后，早盘期货接近持平；油价下行与美中贸易休战延长提供缓冲，但AI融资和联储利率路径仍是估值压力的核心。",
+      "generatedAt": "2026-12-11T08:42:18-05:00",
+      "path": "data/news/2026-12-11_morning.md",
+      "wordCount": 1911,
+      "sourceCount": 20
+    },
     {
       "id": "2026-12-10_close",
       "date": "2026-12-10",
@@ -1786,8 +1797,8 @@
   ],
   "coverage": {
     "start": "2026-07-23",
-    "end": "2026-12-10",
-    "dates": 94,
-    "reports": 162
+    "end": "2026-12-11",
+    "dates": 95,
+    "reports": 163
   }
 }

@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-10T23:38:57Z",
+  "generatedAt": "2026-12-11T14:21:10Z",
   "entries": [
+    {
+      "id": "2026-12-11_morning",
+      "date": "2026-12-11",
+      "edition": "morning",
+      "title": "Investment Dynamics Brief | Morning, December 11, 2026",
+      "summary": "After Thursday's broad risk selloff, early futures were near flat. Lower oil and an announced U.S.-China truce extension cushion the tape, while AI-financing and rate-path risk remain the valuation focus.",
+      "generatedAt": "2026-12-11T08:42:18-05:00",
+      "path": "data/news-en/2026-12-11_morning.md",
+      "wordCount": 5347,
+      "sourceCount": 20
+    },
     {
       "id": "2026-12-10_close",
       "date": "2026-12-10",
@@ -1786,8 +1797,8 @@
   ],
   "coverage": {
     "start": "2026-07-23",
-    "end": "2026-12-10",
-    "dates": 94,
-    "reports": 162
+    "end": "2026-12-11",
+    "dates": 95,
+    "reports": 163
   }
 }
