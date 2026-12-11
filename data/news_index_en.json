@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-10T14:20:17Z",
+  "generatedAt": "2026-12-10T23:38:57Z",
   "entries": [
+    {
+      "id": "2026-12-10_close",
+      "date": "2026-12-10",
+      "edition": "close",
+      "title": "Investment Dynamics Brief | December 10, 2026 Close",
+      "summary": "A hotter-than-comfortable inflation signal reset rate expectations and produced a broad risk-off close: the S&P 500 fell 2.9%, while Broadcom's strong AI results were insufficient to offset pressure on technology and rate-sensitive assets.",
+      "generatedAt": "2026-12-10T16:16:51-05:00",
+      "path": "data/news-en/2026-12-10_close.md",
+      "wordCount": 7046,
+      "sourceCount": 39
+    },
     {
       "id": "2026-12-10_morning",
       "date": "2026-12-10",
@@ -1777,6 +1788,6 @@
     "start": "2026-07-23",
     "end": "2026-12-10",
     "dates": 94,
-    "reports": 161
+    "reports": 162
   }
 }
