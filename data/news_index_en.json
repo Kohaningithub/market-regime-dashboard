@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-11T14:21:10Z",
+  "generatedAt": "2026-12-12T02:27:43Z",
   "entries": [
+    {
+      "id": "2026-12-11_close",
+      "date": "2026-12-11",
+      "edition": "close",
+      "title": "Investment Dynamics Brief | December 11, 2026 Close",
+      "summary": "The post-CPI selloff paused: lower oil and Treasury yields supported a technology-led rebound, but the Dow and small caps still fell, leaving financing conditions and breadth as the key tests.",
+      "generatedAt": "2026-12-11T16:16:38-05:00",
+      "path": "data/news-en/2026-12-11_close.md",
+      "wordCount": 6534,
+      "sourceCount": 37
+    },
     {
       "id": "2026-12-11_morning",
       "date": "2026-12-11",
@@ -1799,6 +1810,6 @@
     "start": "2026-07-23",
     "end": "2026-12-11",
     "dates": 95,
-    "reports": 163
+    "reports": 164
   }
 }
