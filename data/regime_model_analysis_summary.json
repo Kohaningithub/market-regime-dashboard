@@ -1,78 +1,78 @@
 {
-  "generatedAt": "2026-12-06T18:44:49Z",
-  "startDate": "2021-12-07",
-  "endDate": "2026-12-06",
-  "rows": 1254,
+  "generatedAt": "2026-12-14T01:53:37Z",
+  "startDate": "2021-12-15",
+  "endDate": "2026-12-14",
+  "rows": 1253,
   "sourceStatus": [
     {
       "name": "vix",
       "status": "ok",
-      "detail": "Yahoo Finance ^VIX: 2020-10-05 to 2026-12-04"
+      "detail": "Yahoo Finance ^VIX: 2020-10-12 to 2026-12-11"
     },
     {
       "name": "move",
       "status": "ok",
-      "detail": "Yahoo Finance ^MOVE: 2020-10-05 to 2026-12-04"
+      "detail": "Yahoo Finance ^MOVE: 2020-10-13 to 2026-12-11"
     },
     {
       "name": "spy",
       "status": "ok",
-      "detail": "Yahoo Finance SPY: 2020-10-05 to 2026-12-04"
+      "detail": "Yahoo Finance SPY: 2020-10-12 to 2026-12-11"
     },
     {
       "name": "qqq",
       "status": "ok",
-      "detail": "Yahoo Finance QQQ: 2020-10-05 to 2026-12-04"
+      "detail": "Yahoo Finance QQQ: 2020-10-12 to 2026-12-11"
     },
     {
       "name": "hyg",
       "status": "ok",
-      "detail": "Yahoo Finance HYG: 2020-10-05 to 2026-12-04"
+      "detail": "Yahoo Finance HYG: 2020-10-12 to 2026-12-11"
     },
     {
       "name": "jnk",
       "status": "ok",
-      "detail": "Yahoo Finance JNK: 2020-10-05 to 2026-12-04"
+      "detail": "Yahoo Finance JNK: 2020-10-12 to 2026-12-11"
     },
     {
       "name": "kre",
       "status": "ok",
-      "detail": "Yahoo Finance KRE: 2020-10-05 to 2026-12-04"
+      "detail": "Yahoo Finance KRE: 2020-10-12 to 2026-12-11"
     },
     {
       "name": "rsp",
       "status": "ok",
-      "detail": "Yahoo Finance RSP: 2020-10-05 to 2026-12-04"
+      "detail": "Yahoo Finance RSP: 2020-10-12 to 2026-12-11"
     },
     {
       "name": "dxy",
       "status": "ok",
-      "detail": "Yahoo Finance DX-Y.NYB: 2020-10-05 to 2026-12-04"
+      "detail": "Yahoo Finance DX-Y.NYB: 2020-10-12 to 2026-12-14"
     },
     {
       "name": "hyOas",
-      "status": "missing",
-      "detail": "FRED BAMLH0A0HYM2 unavailable. Fetch failed for https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2&cosd=2020-10-03&coed=2026-12-06: The read operation timed out"
+      "status": "ok",
+      "detail": "FRED BAMLH0A0HYM2: 2023-12-12 to 2026-12-10"
     },
     {
       "name": "igOas",
-      "status": "missing",
-      "detail": "FRED BAMLC0A0CM unavailable. Fetch failed for https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLC0A0CM&cosd=2020-10-03&coed=2026-12-06: The read operation timed out"
+      "status": "ok",
+      "detail": "FRED BAMLC0A0CM: 2023-12-12 to 2026-12-10"
     },
     {
       "name": "tenYYield",
-      "status": "missing",
-      "detail": "FRED DGS10 unavailable. Fetch failed for https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2020-10-03&coed=2026-12-06: The read operation timed out"
+      "status": "ok",
+      "detail": "FRED DGS10: 2020-10-13 to 2026-12-10"
     },
     {
       "name": "realTenY",
-      "status": "missing",
-      "detail": "FRED DFII10 unavailable. Fetch failed for https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10&cosd=2020-10-03&coed=2026-12-06: The read operation timed out"
+      "status": "ok",
+      "detail": "FRED DFII10: 2020-10-13 to 2026-12-10"
     },
     {
       "name": "nfci",
-      "status": "missing",
-      "detail": "FRED NFCI unavailable. Fetch failed for https://fred.stlouisfed.org/graph/fredgraph.csv?id=NFCI&cosd=2020-10-03&coed=2026-12-06: The read operation timed out"
+      "status": "ok",
+      "detail": "FRED NFCI: 2020-10-16 to 2026-12-04"
     },
     {
       "name": "aaiiBearish",
@@ -94,84 +94,84 @@
     "fearGreed": 0.0,
     "aaiiBearish": 0.0,
     "putCall": 1.0,
-    "hyOas": 1.0,
-    "igOas": 1.0,
-    "nfci": 1.0
+    "hyOas": 0.399,
+    "igOas": 0.399,
+    "nfci": 0.0
   },
   "correlations": {
     "volatilityScore": {
-      "spyRet5dFwd": 0.122,
-      "spyRet10dFwd": 0.1342,
-      "spyRet20dFwd": 0.1645,
-      "spyRet60dFwd": 0.104,
-      "spyRealizedVol20dFwd": 0.5116,
-      "spyMaxDrawdown20dFwd": -0.0898
+      "spyRet5dFwd": 0.1232,
+      "spyRet10dFwd": 0.1363,
+      "spyRet20dFwd": 0.1654,
+      "spyRet60dFwd": 0.107,
+      "spyRealizedVol20dFwd": 0.5076,
+      "spyMaxDrawdown20dFwd": -0.0868
     },
     "creditScore": {
-      "spyRet5dFwd": -0.0122,
-      "spyRet10dFwd": -0.0182,
-      "spyRet20dFwd": 0.0188,
-      "spyRet60dFwd": 0.0019,
-      "spyRealizedVol20dFwd": 0.2601,
-      "spyMaxDrawdown20dFwd": -0.0609
+      "spyRet5dFwd": 0.0063,
+      "spyRet10dFwd": 0.0039,
+      "spyRet20dFwd": 0.0555,
+      "spyRet60dFwd": 0.0426,
+      "spyRealizedVol20dFwd": 0.2827,
+      "spyMaxDrawdown20dFwd": -0.0517
     },
     "sentimentScore": {
       "spyRet5dFwd": 0.0658,
-      "spyRet10dFwd": 0.0707,
-      "spyRet20dFwd": 0.1441,
-      "spyRet60dFwd": 0.1739,
-      "spyRealizedVol20dFwd": 0.5382,
-      "spyMaxDrawdown20dFwd": -0.1592
+      "spyRet10dFwd": 0.071,
+      "spyRet20dFwd": 0.1394,
+      "spyRet60dFwd": 0.1725,
+      "spyRealizedVol20dFwd": 0.5401,
+      "spyMaxDrawdown20dFwd": -0.1634
     },
     "scoreTotal": {
-      "spyRet5dFwd": 0.0822,
-      "spyRet10dFwd": 0.088,
-      "spyRet20dFwd": 0.1488,
-      "spyRet60dFwd": 0.132,
-      "spyRealizedVol20dFwd": 0.5673,
-      "spyMaxDrawdown20dFwd": -0.137
+      "spyRet5dFwd": 0.0868,
+      "spyRet10dFwd": 0.0941,
+      "spyRet20dFwd": 0.1554,
+      "spyRet60dFwd": 0.1424,
+      "spyRealizedVol20dFwd": 0.5661,
+      "spyMaxDrawdown20dFwd": -0.1334
     }
   },
   "byScoreBucket": {
     "0": {
-      "rows": 411,
-      "rowsWith20dForward": 411,
-      "avgSpyRet20dFwd": 0.4261,
-      "medianSpyRet20dFwd": 0.969,
-      "winRate20dFwd": 0.5937,
-      "avgSpyRet60dFwd": 2.42,
-      "avgRealizedVol20dFwd": 12.3295,
-      "avgMaxDrawdown20dFwd": -2.321
+      "rows": 410,
+      "rowsWith20dForward": 410,
+      "avgSpyRet20dFwd": 0.429,
+      "medianSpyRet20dFwd": 0.9693,
+      "winRate20dFwd": 0.5951,
+      "avgSpyRet60dFwd": 2.4475,
+      "avgRealizedVol20dFwd": 12.3223,
+      "avgMaxDrawdown20dFwd": -2.3194
     },
     "1-2": {
-      "rows": 456,
+      "rows": 454,
       "rowsWith20dForward": 449,
-      "avgSpyRet20dFwd": 0.8788,
-      "medianSpyRet20dFwd": 1.6643,
-      "winRate20dFwd": 0.6837,
-      "avgSpyRet60dFwd": 2.8611,
-      "avgRealizedVol20dFwd": 13.6967,
-      "avgMaxDrawdown20dFwd": -2.2163
+      "avgSpyRet20dFwd": 0.8237,
+      "medianSpyRet20dFwd": 1.6606,
+      "winRate20dFwd": 0.6748,
+      "avgSpyRet60dFwd": 2.9033,
+      "avgRealizedVol20dFwd": 13.7996,
+      "avgMaxDrawdown20dFwd": -2.2742
     },
     "3-4": {
-      "rows": 177,
-      "rowsWith20dForward": 172,
-      "avgSpyRet20dFwd": 0.5519,
-      "medianSpyRet20dFwd": 0.7753,
-      "winRate20dFwd": 0.5814,
-      "avgSpyRet60dFwd": 3.34,
-      "avgRealizedVol20dFwd": 19.7915,
-      "avgMaxDrawdown20dFwd": -3.4472
+      "rows": 178,
+      "rowsWith20dForward": 171,
+      "avgSpyRet20dFwd": 0.5529,
+      "medianSpyRet20dFwd": 0.7865,
+      "winRate20dFwd": 0.5789,
+      "avgSpyRet60dFwd": 3.3407,
+      "avgRealizedVol20dFwd": 19.8148,
+      "avgMaxDrawdown20dFwd": -3.4527
     },
     "5+": {
-      "rows": 210,
-      "rowsWith20dForward": 202,
-      "avgSpyRet20dFwd": 2.355,
-      "medianSpyRet20dFwd": 3.8483,
-      "winRate20dFwd": 0.6485,
+      "rows": 211,
+      "rowsWith20dForward": 203,
+      "avgSpyRet20dFwd": 2.3339,
+      "medianSpyRet20dFwd": 3.8187,
+      "winRate20dFwd": 0.6453,
       "avgSpyRet60dFwd": 5.032,
-      "avgRealizedVol20dFwd": 23.8622,
-      "avgMaxDrawdown20dFwd": -3.5074
+      "avgRealizedVol20dFwd": 23.8817,
+      "avgMaxDrawdown20dFwd": -3.5206
     }
   },
   "byRegime": {
@@ -186,66 +186,66 @@
       "avgMaxDrawdown20dFwd": -2.3294
     },
     "extreme": {
-      "rows": 31,
-      "rowsWith20dForward": 30,
-      "avgSpyRet20dFwd": 5.1394,
-      "medianSpyRet20dFwd": 5.4736,
-      "winRate20dFwd": 0.8,
-      "avgSpyRet60dFwd": 9.2763,
-      "avgRealizedVol20dFwd": 27.776,
-      "avgMaxDrawdown20dFwd": -2.4783
+      "rows": 29,
+      "rowsWith20dForward": 28,
+      "avgSpyRet20dFwd": 4.656,
+      "medianSpyRet20dFwd": 5.137,
+      "winRate20dFwd": 0.7857,
+      "avgSpyRet60dFwd": 8.1627,
+      "avgRealizedVol20dFwd": 26.5986,
+      "avgMaxDrawdown20dFwd": -2.7246
     },
     "normal": {
-      "rows": 1177,
+      "rows": 1178,
       "rowsWith20dForward": 1161,
-      "avgSpyRet20dFwd": 0.7035,
-      "medianSpyRet20dFwd": 1.2693,
-      "winRate20dFwd": 0.6245,
-      "avgSpyRet60dFwd": 2.9897,
-      "avgRealizedVol20dFwd": 15.1201,
-      "avgMaxDrawdown20dFwd": -2.6446
+      "avgSpyRet20dFwd": 0.703,
+      "medianSpyRet20dFwd": 1.281,
+      "winRate20dFwd": 0.6219,
+      "avgSpyRet60dFwd": 3.0551,
+      "avgRealizedVol20dFwd": 15.2094,
+      "avgMaxDrawdown20dFwd": -2.6606
     },
     "panic": {
       "rows": 37,
-      "rowsWith20dForward": 34,
-      "avgSpyRet20dFwd": 3.8631,
-      "medianSpyRet20dFwd": 5.1896,
-      "winRate20dFwd": 0.7353,
+      "rowsWith20dForward": 35,
+      "avgSpyRet20dFwd": 3.6977,
+      "medianSpyRet20dFwd": 5.1269,
+      "winRate20dFwd": 0.7143,
       "avgSpyRet60dFwd": 3.2881,
-      "avgRealizedVol20dFwd": 24.6639,
-      "avgMaxDrawdown20dFwd": -2.4946
+      "avgRealizedVol20dFwd": 24.7537,
+      "avgMaxDrawdown20dFwd": -2.6
     }
   },
   "byCreditScore": {
     "0": {
-      "rows": 1020,
-      "rowsWith20dForward": 1002,
-      "avgSpyRet20dFwd": 0.9088,
-      "medianSpyRet20dFwd": 1.2889,
-      "winRate20dFwd": 0.6287,
-      "avgSpyRet60dFwd": 3.1086,
-      "avgRealizedVol20dFwd": 15.0682,
-      "avgMaxDrawdown20dFwd": -2.5611
+      "rows": 1009,
+      "rowsWith20dForward": 992,
+      "avgSpyRet20dFwd": 0.8031,
+      "medianSpyRet20dFwd": 1.2562,
+      "winRate20dFwd": 0.621,
+      "avgSpyRet60dFwd": 3.0017,
+      "avgRealizedVol20dFwd": 15.0504,
+      "avgMaxDrawdown20dFwd": -2.5882
     },
     "1": {
-      "rows": 142,
-      "rowsWith20dForward": 140,
-      "avgSpyRet20dFwd": 0.9868,
-      "medianSpyRet20dFwd": 2.0649,
-      "winRate20dFwd": 0.6786,
-      "avgSpyRet60dFwd": 2.5671,
-      "avgRealizedVol20dFwd": 16.0881,
-      "avgMaxDrawdown20dFwd": -2.7334
+      "rows": 150,
+      "rowsWith20dForward": 147,
+      "avgSpyRet20dFwd": 1.3958,
+      "medianSpyRet20dFwd": 2.2331,
+      "winRate20dFwd": 0.6939,
+      "avgSpyRet60dFwd": 3.2879,
+      "avgRealizedVol20dFwd": 16.3059,
+      "avgMaxDrawdown20dFwd": -2.7388
     },
     "2": {
       "rows": 54,
       "rowsWith20dForward": 54,
-      "avgSpyRet20dFwd": 1.0191,
+      "avgSpyRet20dFwd": 0.9616,
       "medianSpyRet20dFwd": 1.8658,
       "winRate20dFwd": 0.6296,
-      "avgSpyRet60dFwd": 6.2488,
-      "avgRealizedVol20dFwd": 20.4205,
-      "avgMaxDrawdown20dFwd": -2.8141
+      "avgSpyRet60dFwd": 6.0785,
+      "avgRealizedVol20dFwd": 20.0147,
+      "avgMaxDrawdown20dFwd": -2.9518
     },
     "3": {
       "rows": 22,
@@ -255,27 +255,27 @@
       "winRate20dFwd": 0.5455,
       "avgSpyRet60dFwd": 2.5124,
       "avgRealizedVol20dFwd": 26.9024,
-      "avgMaxDrawdown20dFwd": -4.6767
+      "avgMaxDrawdown20dFwd": -4.6766
     },
     "4": {
-      "rows": 7,
-      "rowsWith20dForward": 7,
-      "avgSpyRet20dFwd": 0.349,
-      "medianSpyRet20dFwd": -0.374,
-      "winRate20dFwd": 0.4286,
-      "avgSpyRet60dFwd": -0.2043,
-      "avgRealizedVol20dFwd": 25.8725,
-      "avgMaxDrawdown20dFwd": -3.6864
+      "rows": 8,
+      "rowsWith20dForward": 8,
+      "avgSpyRet20dFwd": 1.9336,
+      "medianSpyRet20dFwd": 0.1089,
+      "winRate20dFwd": 0.5,
+      "avgSpyRet60dFwd": 2.9945,
+      "avgRealizedVol20dFwd": 28.1281,
+      "avgMaxDrawdown20dFwd": -2.7875
     },
     "5": {
-      "rows": 9,
-      "rowsWith20dForward": 9,
-      "avgSpyRet20dFwd": 4.2274,
-      "medianSpyRet20dFwd": 5.9277,
-      "winRate20dFwd": 0.8889,
-      "avgSpyRet60dFwd": 0.784,
-      "avgRealizedVol20dFwd": 23.9128,
-      "avgMaxDrawdown20dFwd": -2.3294
+      "rows": 10,
+      "rowsWith20dForward": 10,
+      "avgSpyRet20dFwd": 4.8836,
+      "medianSpyRet20dFwd": 6.3463,
+      "winRate20dFwd": 0.9,
+      "avgSpyRet60dFwd": 3.1404,
+      "avgRealizedVol20dFwd": 25.9816,
+      "avgMaxDrawdown20dFwd": -2.2531
     }
   },
   "notes": [

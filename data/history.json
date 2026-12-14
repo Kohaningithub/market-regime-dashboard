@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T19:15:28Z",
+  "generatedAt": "2026-12-14T01:53:31Z",
   "historyStartedAt": "2026-06-18",
   "recentUpdates": [
     {
@@ -2976,6 +2976,31 @@
       "scoreInputCompleteness": 0.7727,
       "estimatedCount": 5,
       "valuationInScore": false
+    },
+    {
+      "generatedAt": "2026-12-14T01:53:31Z",
+      "asOf": "2026-12-11",
+      "regime": "normal",
+      "regimeTitle": "Normal / Mild Pullback",
+      "scores": {
+        "volatility": 1,
+        "credit": 0,
+        "sentiment": 2
+      },
+      "spyClose": 705.29,
+      "spyDrawdown": -9.47,
+      "qqqDrawdown": -15.68,
+      "fearGreed": 24.0,
+      "rspSpyRel60d": 7.55,
+      "vix": 23.25,
+      "move": 87.59,
+      "hyOas": 3.76,
+      "igOas": 0.97,
+      "tenYYield": 4.93,
+      "realTenY": 2.8,
+      "scoreInputCompleteness": 1.0,
+      "estimatedCount": 0,
+      "valuationInScore": false
     }
   ],
   "dailyHistory": [
@@ -5541,6 +5566,31 @@
       "realTenY": 2.73,
       "scoreInputCompleteness": 0.5909,
       "estimatedCount": 9,
+      "valuationInScore": false
+    },
+    {
+      "generatedAt": "2026-12-14T01:53:31Z",
+      "asOf": "2026-12-11",
+      "regime": "normal",
+      "regimeTitle": "Normal / Mild Pullback",
+      "scores": {
+        "volatility": 1,
+        "credit": 0,
+        "sentiment": 2
+      },
+      "spyClose": 705.29,
+      "spyDrawdown": -9.47,
+      "qqqDrawdown": -15.68,
+      "fearGreed": 24.0,
+      "rspSpyRel60d": 7.55,
+      "vix": 23.25,
+      "move": 87.59,
+      "hyOas": 3.76,
+      "igOas": 0.97,
+      "tenYYield": 4.93,
+      "realTenY": 2.8,
+      "scoreInputCompleteness": 1.0,
+      "estimatedCount": 0,
       "valuationInScore": false
     }
   ],
@@ -8518,6 +8568,31 @@
       "realTenY": 2.73,
       "scoreInputCompleteness": 0.7727,
       "estimatedCount": 5,
+      "valuationInScore": false
+    },
+    {
+      "generatedAt": "2026-12-14T01:53:31Z",
+      "asOf": "2026-12-11",
+      "regime": "normal",
+      "regimeTitle": "Normal / Mild Pullback",
+      "scores": {
+        "volatility": 1,
+        "credit": 0,
+        "sentiment": 2
+      },
+      "spyClose": 705.29,
+      "spyDrawdown": -9.47,
+      "qqqDrawdown": -15.68,
+      "fearGreed": 24.0,
+      "rspSpyRel60d": 7.55,
+      "vix": 23.25,
+      "move": 87.59,
+      "hyOas": 3.76,
+      "igOas": 0.97,
+      "tenYYield": 4.93,
+      "realTenY": 2.8,
+      "scoreInputCompleteness": 1.0,
+      "estimatedCount": 0,
       "valuationInScore": false
     }
   ]
