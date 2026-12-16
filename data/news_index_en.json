@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-12T02:27:43Z",
+  "generatedAt": "2026-12-16T14:16:52Z",
   "entries": [
+    {
+      "id": "2026-12-16_morning",
+      "date": "2026-12-16",
+      "edition": "morning",
+      "title": "Investment Dynamics Brief | Morning, December 16, 2026",
+      "summary": "A second broad equity decline meets a modest pre-open futures rebound. Oracle's demand proof is offset by its capital-intensity proof, while 08:30 ET retail sales and 09:15 ET industrial production are the immediate macro tests.",
+      "generatedAt": "2026-12-16T08:29:27-05:00",
+      "path": "data/news-en/2026-12-16_morning.md",
+      "wordCount": 7610,
+      "sourceCount": 25
+    },
     {
       "id": "2026-12-11_close",
       "date": "2026-12-11",
@@ -1808,8 +1819,8 @@
   ],
   "coverage": {
     "start": "2026-07-23",
-    "end": "2026-12-11",
-    "dates": 95,
-    "reports": 164
+    "end": "2026-12-16",
+    "dates": 96,
+    "reports": 165
   }
 }
