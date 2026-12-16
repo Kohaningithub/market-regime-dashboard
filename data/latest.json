@@ -1,34 +1,34 @@
 {
-  "generatedAt": "2026-12-14T01:53:31Z",
-  "asOf": "2026-12-11",
+  "generatedAt": "2026-12-16T21:55:33Z",
+  "asOf": "2026-12-16",
   "mode": "live",
   "values": {
-    "vix": 23.25,
-    "vixChange5d": 1.58,
-    "move": 87.59,
-    "spyDrawdown": -9.47,
-    "qqqDrawdown": -15.68,
-    "rspSpyRel60d": 7.55,
-    "hygRet20d": -0.6,
-    "jnkRet20d": -0.82,
-    "hyOas": 3.76,
-    "hyOasChange20d": 56.0,
-    "igOas": 0.97,
-    "igOasChange20d": 8.0,
-    "dxyChange20d": 2.06,
-    "tenYYield": 4.93,
-    "tenYChange20d": -5.0,
-    "realTenY": 2.8,
-    "realTenYChange20d": 2.0,
-    "nfci": -0.42,
-    "kreRel20d": -7.42,
+    "vix": 23.77,
+    "vixChange5d": 3.04,
+    "move": 86.56,
+    "spyDrawdown": -10.65,
+    "qqqDrawdown": -15.89,
+    "rspSpyRel60d": 9.09,
+    "hygRet20d": -0.2,
+    "jnkRet20d": -0.39,
+    "hyOas": 3.91,
+    "hyOasChange20d": 48.0,
+    "igOas": 1.03,
+    "igOasChange20d": 11.0,
+    "dxyChange20d": 2.98,
+    "tenYYield": 4.84,
+    "tenYChange20d": -28.0,
+    "realTenY": 2.77,
+    "realTenYChange20d": -15.0,
+    "nfci": -0.43,
+    "kreRel20d": -10.1,
     "aaiiBearish": 35.8,
-    "putCall": 0.58,
-    "fearGreed": 24.0
+    "putCall": 0.66,
+    "fearGreed": 23.0
   },
   "scores": {
     "volatility": 1,
-    "credit": 0,
+    "credit": 1,
     "sentiment": 2
   },
   "regime": {
@@ -40,97 +40,97 @@
   },
   "fieldMeta": {
     "vix": {
-      "asOf": "2026-12-11",
+      "asOf": "2026-12-16",
       "source": "Yahoo Finance ^VIX / Cboe VIX",
       "status": "ok"
     },
     "vixChange5d": {
-      "asOf": "2026-12-11",
+      "asOf": "2026-12-16",
       "source": "Yahoo Finance ^VIX / Cboe VIX",
       "status": "ok"
     },
     "move": {
-      "asOf": "2026-12-11",
+      "asOf": "2026-12-16",
       "source": "Yahoo Finance ^MOVE / ICE BofA MOVE Index",
       "status": "ok"
     },
     "spyDrawdown": {
-      "asOf": "2026-12-11",
+      "asOf": "2026-12-16",
       "source": "Yahoo Finance SPY",
       "status": "ok"
     },
     "qqqDrawdown": {
-      "asOf": "2026-12-11",
+      "asOf": "2026-12-16",
       "source": "Yahoo Finance QQQ",
       "status": "ok"
     },
     "rspSpyRel60d": {
-      "asOf": "2026-12-11",
+      "asOf": "2026-12-16",
       "source": "Yahoo Finance RSP/SPY",
       "status": "ok"
     },
     "hygRet20d": {
-      "asOf": "2026-12-11",
+      "asOf": "2026-12-16",
       "source": "Yahoo Finance HYG",
       "status": "ok"
     },
     "jnkRet20d": {
-      "asOf": "2026-12-11",
+      "asOf": "2026-12-16",
       "source": "Yahoo Finance JNK",
       "status": "ok"
     },
     "hyOas": {
-      "asOf": "2026-12-10",
+      "asOf": "2026-12-15",
       "source": "FRED BAMLH0A0HYM2 / ICE BofA",
       "status": "ok"
     },
     "hyOasChange20d": {
-      "asOf": "2026-12-10",
+      "asOf": "2026-12-15",
       "source": "FRED BAMLH0A0HYM2 / ICE BofA",
       "status": "ok"
     },
     "igOas": {
-      "asOf": "2026-12-10",
+      "asOf": "2026-12-15",
       "source": "FRED BAMLC0A0CM / ICE BofA",
       "status": "ok"
     },
     "igOasChange20d": {
-      "asOf": "2026-12-10",
+      "asOf": "2026-12-15",
       "source": "FRED BAMLC0A0CM / ICE BofA",
       "status": "ok"
     },
     "dxyChange20d": {
-      "asOf": "2026-12-14",
+      "asOf": "2026-12-16",
       "source": "Yahoo Finance DX-Y.NYB",
       "status": "ok"
     },
     "tenYYield": {
-      "asOf": "2026-12-10",
+      "asOf": "2026-12-15",
       "source": "FRED DGS10",
       "status": "ok"
     },
     "tenYChange20d": {
-      "asOf": "2026-12-10",
+      "asOf": "2026-12-15",
       "source": "FRED DGS10",
       "status": "ok"
     },
     "realTenY": {
-      "asOf": "2026-12-10",
+      "asOf": "2026-12-15",
       "source": "FRED DFII10",
       "status": "ok"
     },
     "realTenYChange20d": {
-      "asOf": "2026-12-10",
+      "asOf": "2026-12-15",
       "source": "FRED DFII10",
       "status": "ok"
     },
     "nfci": {
-      "asOf": "2026-12-04",
+      "asOf": "2026-12-11",
       "source": "FRED NFCI / Chicago Fed",
       "status": "ok"
     },
     "kreRel20d": {
-      "asOf": "2026-12-11",
+      "asOf": "2026-12-16",
       "source": "Yahoo Finance KRE/SPY",
       "status": "ok"
     },
@@ -140,13 +140,13 @@
       "status": "ok"
     },
     "putCall": {
-      "asOf": "2026-12-14",
+      "asOf": "2026-12-16",
       "source": "Cboe Daily Market Statistics",
       "status": "ok",
       "note": "Current daily equity put/call ratio; public Cboe history endpoint currently stops at 2019."
     },
     "fearGreed": {
-      "asOf": "2026-12-11T23:59:50+00:00",
+      "asOf": "2026-12-16T21:37:17+00:00",
       "source": "CNN Fear & Greed Index",
       "status": "ok"
     }
