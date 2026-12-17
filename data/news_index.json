@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-17T14:21:01Z",
+  "generatedAt": "2026-12-17T22:19:38Z",
   "entries": [
+    {
+      "id": "2026-12-17_close",
+      "date": "2026-12-17",
+      "edition": "close",
+      "title": "投资动态简报｜2026年12月17日收盘",
+      "summary": "标普500收涨3.2%，AI半导体驱动强反弹；但油价和长端收益率同步上行，行情能否延续仍取决于业绩兑现。",
+      "generatedAt": "2026-12-17T16:22:30-05:00",
+      "path": "data/news/2026-12-17_close.md",
+      "wordCount": 2292,
+      "sourceCount": 30
+    },
     {
       "id": "2026-12-17_morning",
       "date": "2026-12-17",
@@ -1843,6 +1854,6 @@
     "start": "2026-07-23",
     "end": "2026-12-17",
     "dates": 97,
-    "reports": 167
+    "reports": 168
   }
 }

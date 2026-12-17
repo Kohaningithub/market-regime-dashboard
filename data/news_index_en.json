@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-17T14:21:03Z",
+  "generatedAt": "2026-12-17T22:19:42Z",
   "entries": [
+    {
+      "id": "2026-12-17_close",
+      "date": "2026-12-17",
+      "edition": "close",
+      "title": "Investment Dynamics Brief | December 17, 2026 Close",
+      "summary": "A 3.2% S&P 500 rebound was led by AI semiconductors, but higher oil and yields left the rally dependent on earnings delivery rather than easier financial conditions.",
+      "generatedAt": "2026-12-17T16:22:30-05:00",
+      "path": "data/news-en/2026-12-17_close.md",
+      "wordCount": 7289,
+      "sourceCount": 30
+    },
     {
       "id": "2026-12-17_morning",
       "date": "2026-12-17",
@@ -1843,6 +1854,6 @@
     "start": "2026-07-23",
     "end": "2026-12-17",
     "dates": 97,
-    "reports": 167
+    "reports": 168
   }
 }
