@@ -1,27 +1,27 @@
 {
-  "generatedAt": "2026-12-17T18:37:47Z",
+  "generatedAt": "2026-12-17T23:51:37Z",
   "asOf": "2026-12-17",
   "mode": "live",
   "values": {
-    "vix": 20.51,
-    "vixChange5d": -5.72,
-    "move": 86.62,
-    "spyDrawdown": -7.94,
-    "qqqDrawdown": -12.44,
-    "rspSpyRel60d": 7.49,
-    "hygRet20d": -0.03,
-    "jnkRet20d": -0.11,
+    "vix": 20.38,
+    "vixChange5d": -5.85,
+    "move": 87.84,
+    "spyDrawdown": -7.69,
+    "qqqDrawdown": -12.15,
+    "rspSpyRel60d": 7.4,
+    "hygRet20d": 0.01,
+    "jnkRet20d": -0.12,
     "hyOas": 3.89,
     "hyOasChange20d": 42.0,
     "igOas": 1.03,
     "igOasChange20d": 10.0,
-    "dxyChange20d": 2.22,
-    "tenYYield": 4.84,
-    "tenYChange20d": -28.0,
-    "realTenY": 2.77,
-    "realTenYChange20d": -15.0,
+    "dxyChange20d": 2.09,
+    "tenYYield": 4.9,
+    "tenYChange20d": -20.0,
+    "realTenY": 2.81,
+    "realTenYChange20d": -8.0,
     "nfci": -0.43,
-    "kreRel20d": -10.98,
+    "kreRel20d": -11.69,
     "aaiiBearish": 40.2,
     "putCall": 0.69,
     "fearGreed": 32.0
@@ -105,22 +105,22 @@
       "status": "ok"
     },
     "tenYYield": {
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-16",
       "source": "FRED DGS10",
       "status": "ok"
     },
     "tenYChange20d": {
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-16",
       "source": "FRED DGS10",
       "status": "ok"
     },
     "realTenY": {
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-16",
       "source": "FRED DFII10",
       "status": "ok"
     },
     "realTenYChange20d": {
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-16",
       "source": "FRED DFII10",
       "status": "ok"
     },
@@ -146,7 +146,7 @@
       "note": "Current daily equity put/call ratio; public Cboe history endpoint currently stops at 2019."
     },
     "fearGreed": {
-      "asOf": "2026-12-17T18:27:58+00:00",
+      "asOf": "2026-12-17T23:34:12+00:00",
       "source": "CNN Fear & Greed Index",
       "status": "ok"
     }

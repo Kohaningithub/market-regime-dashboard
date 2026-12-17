@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-14T01:53:37Z",
+  "generatedAt": "2026-12-17T23:51:41Z",
   "method": {
     "selected": "Score-bucket event study with bootstrap confidence bands, Spearman rank correlation, and 252-trading-day rolling stability checks",
     "reason": "The regime model is ordinal and threshold-based; this keeps the analysis interpretable and avoids overfitting a small, overlapping forward-return sample.",
     "primaryTarget": "SPY forward return, realized volatility, and max drawdown over 5/10/20/60 trading days"
   },
   "meta": {
-    "rows": 1253,
+    "rows": 1257,
     "startDate": "2021-12-15",
-    "endDate": "2026-12-11",
-    "latestScore": 3,
+    "endDate": "2026-12-17",
+    "latestScore": 4,
     "latestRegime": "normal",
     "latestCompleteness": 0.9333,
-    "avgCompleteness": 0.8248,
+    "avgCompleteness": 0.8251,
     "putCallMissingShare": 1.0,
-    "oasMissingShare": 0.399
+    "oasMissingShare": 0.3978
   },
   "headline": {
     "scoreTotalReturn20Spearman": 0.12,
@@ -86,12 +86,12 @@
       }
     },
     "1-2": {
-      "rows": 454,
-      "avgScore": 1.3877,
-      "avgCompleteness": 0.8526,
+      "rows": 455,
+      "avgScore": 1.389,
+      "avgCompleteness": 0.8527,
       "horizons": {
         "5": {
-          "rows": 454,
+          "rows": 455,
           "usableRows": 452,
           "avgReturn": 0.2744,
           "medianReturn": 0.4773,
@@ -104,7 +104,7 @@
           "tailDrawdownP10": -6.4128
         },
         "10": {
-          "rows": 454,
+          "rows": 455,
           "usableRows": 449,
           "avgReturn": 0.4816,
           "medianReturn": 0.8659,
@@ -117,7 +117,7 @@
           "tailDrawdownP10": -6.4128
         },
         "20": {
-          "rows": 454,
+          "rows": 455,
           "usableRows": 449,
           "avgReturn": 0.8237,
           "medianReturn": 1.6606,
@@ -130,7 +130,7 @@
           "tailDrawdownP10": -6.4128
         },
         "60": {
-          "rows": 454,
+          "rows": 455,
           "usableRows": 421,
           "avgReturn": 2.9033,
           "medianReturn": 3.8754,
@@ -145,12 +145,12 @@
       }
     },
     "3-4": {
-      "rows": 178,
-      "avgScore": 3.3933,
-      "avgCompleteness": 0.7566,
+      "rows": 180,
+      "avgScore": 3.4,
+      "avgCompleteness": 0.7585,
       "horizons": {
         "5": {
-          "rows": 178,
+          "rows": 180,
           "usableRows": 176,
           "avgReturn": 0.1883,
           "medianReturn": 0.3806,
@@ -163,7 +163,7 @@
           "tailDrawdownP10": -10.3904
         },
         "10": {
-          "rows": 178,
+          "rows": 180,
           "usableRows": 174,
           "avgReturn": 0.3729,
           "medianReturn": 0.9998,
@@ -176,7 +176,7 @@
           "tailDrawdownP10": -10.3904
         },
         "20": {
-          "rows": 178,
+          "rows": 180,
           "usableRows": 171,
           "avgReturn": 0.5529,
           "medianReturn": 0.7865,
@@ -189,7 +189,7 @@
           "tailDrawdownP10": -10.3904
         },
         "60": {
-          "rows": 178,
+          "rows": 180,
           "usableRows": 161,
           "avgReturn": 3.3407,
           "medianReturn": 4.6576,
@@ -204,12 +204,12 @@
       }
     },
     "5+": {
-      "rows": 211,
-      "avgScore": 7.3412,
-      "avgCompleteness": 0.7615,
+      "rows": 212,
+      "avgScore": 7.3302,
+      "avgCompleteness": 0.7623,
       "horizons": {
         "5": {
-          "rows": 211,
+          "rows": 212,
           "usableRows": 210,
           "avgReturn": 0.6023,
           "medianReturn": 0.9119,
@@ -222,7 +222,7 @@
           "tailDrawdownP10": -9.2611
         },
         "10": {
-          "rows": 211,
+          "rows": 212,
           "usableRows": 210,
           "avgReturn": 1.1189,
           "medianReturn": 1.565,
@@ -235,7 +235,7 @@
           "tailDrawdownP10": -9.2611
         },
         "20": {
-          "rows": 211,
+          "rows": 212,
           "usableRows": 203,
           "avgReturn": 2.3339,
           "medianReturn": 3.8187,
@@ -248,7 +248,7 @@
           "tailDrawdownP10": -9.2611
         },
         "60": {
-          "rows": 211,
+          "rows": 212,
           "usableRows": 201,
           "avgReturn": 5.032,
           "medianReturn": 4.7586,
@@ -266,12 +266,12 @@
   "regimeAnalysis": {
     "normal": {
       "label": "Normal",
-      "rows": 1178,
-      "avgScore": 1.7827,
-      "avgCompleteness": 0.8312,
+      "rows": 1182,
+      "avgScore": 1.7893,
+      "avgCompleteness": 0.8316,
       "horizons": {
         "5": {
-          "rows": 1178,
+          "rows": 1182,
           "usableRows": 1173,
           "avgReturn": 0.1794,
           "medianReturn": 0.3489,
@@ -284,7 +284,7 @@
           "tailDrawdownP10": -7.6091
         },
         "10": {
-          "rows": 1178,
+          "rows": 1182,
           "usableRows": 1168,
           "avgReturn": 0.3841,
           "medianReturn": 0.6603,
@@ -297,7 +297,7 @@
           "tailDrawdownP10": -7.6091
         },
         "20": {
-          "rows": 1178,
+          "rows": 1182,
           "usableRows": 1161,
           "avgReturn": 0.703,
           "medianReturn": 1.281,
@@ -310,7 +310,7 @@
           "tailDrawdownP10": -7.6091
         },
         "60": {
-          "rows": 1178,
+          "rows": 1182,
           "usableRows": 1123,
           "avgReturn": 3.0551,
           "medianReturn": 3.778,
@@ -526,7 +526,7 @@
     },
     {
       "score": 2,
-      "rows": 176,
+      "rows": 177,
       "avgReturn20": 0.1132,
       "medianReturn20": 0.7745,
       "winRate20": 0.5896,
@@ -544,7 +544,7 @@
     },
     {
       "score": 4,
-      "rows": 70,
+      "rows": 72,
       "avgReturn20": 0.5072,
       "medianReturn20": 0.8039,
       "winRate20": 0.5362,
@@ -553,7 +553,7 @@
     },
     {
       "score": 5,
-      "rows": 55,
+      "rows": 56,
       "avgReturn20": 1.1495,
       "medianReturn20": 2.6889,
       "winRate20": 0.5769,
@@ -6754,6 +6754,30 @@
       "date": "2026-12-11",
       "return20": 0.06,
       "vol20": 0.3903,
+      "completeness": 0.9333
+    },
+    {
+      "date": "2026-12-14",
+      "return20": 0.0619,
+      "vol20": 0.3863,
+      "completeness": 0.9333
+    },
+    {
+      "date": "2026-12-15",
+      "return20": 0.0618,
+      "vol20": 0.3884,
+      "completeness": 0.9333
+    },
+    {
+      "date": "2026-12-16",
+      "return20": 0.0645,
+      "vol20": 0.3838,
+      "completeness": 0.9333
+    },
+    {
+      "date": "2026-12-17",
+      "return20": 0.0679,
+      "vol20": 0.3791,
       "completeness": 0.9333
     }
   ],
@@ -23037,9 +23061,61 @@
     {
       "date": "2026-12-11",
       "spyClose": 705.29,
-      "scoreTotal": 3,
+      "scoreTotal": 2,
       "volatilityScore": 1,
       "creditScore": 0,
+      "sentimentScore": 1,
+      "regime": "normal",
+      "scoreInputCompleteness": 0.9333,
+      "spyRet20dFwd": null,
+      "spyRealizedVol20dFwd": null,
+      "spyMaxDrawdown20dFwd": null
+    },
+    {
+      "date": "2026-12-14",
+      "spyClose": 697.43,
+      "scoreTotal": 3,
+      "volatilityScore": 1,
+      "creditScore": 1,
+      "sentimentScore": 1,
+      "regime": "normal",
+      "scoreInputCompleteness": 0.9333,
+      "spyRet20dFwd": null,
+      "spyRealizedVol20dFwd": null,
+      "spyMaxDrawdown20dFwd": null
+    },
+    {
+      "date": "2026-12-15",
+      "spyClose": 688.57,
+      "scoreTotal": 5,
+      "volatilityScore": 2,
+      "creditScore": 1,
+      "sentimentScore": 2,
+      "regime": "normal",
+      "scoreInputCompleteness": 0.9333,
+      "spyRet20dFwd": null,
+      "spyRealizedVol20dFwd": null,
+      "spyMaxDrawdown20dFwd": null
+    },
+    {
+      "date": "2026-12-16",
+      "spyClose": 696.15,
+      "scoreTotal": 4,
+      "volatilityScore": 1,
+      "creditScore": 2,
+      "sentimentScore": 1,
+      "regime": "normal",
+      "scoreInputCompleteness": 0.9333,
+      "spyRet20dFwd": null,
+      "spyRealizedVol20dFwd": null,
+      "spyMaxDrawdown20dFwd": null
+    },
+    {
+      "date": "2026-12-17",
+      "spyClose": 719.14,
+      "scoreTotal": 4,
+      "volatilityScore": 1,
+      "creditScore": 1,
       "sentimentScore": 2,
       "regime": "normal",
       "scoreInputCompleteness": 0.9333,

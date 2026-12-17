@@ -1,78 +1,78 @@
 {
-  "generatedAt": "2026-12-14T01:53:37Z",
+  "generatedAt": "2026-12-17T23:51:40Z",
   "startDate": "2021-12-15",
-  "endDate": "2026-12-14",
-  "rows": 1253,
+  "endDate": "2026-12-17",
+  "rows": 1257,
   "sourceStatus": [
     {
       "name": "vix",
       "status": "ok",
-      "detail": "Yahoo Finance ^VIX: 2020-10-12 to 2026-12-11"
+      "detail": "Yahoo Finance ^VIX: 2025-10-07 to 2026-12-17"
     },
     {
       "name": "move",
       "status": "ok",
-      "detail": "Yahoo Finance ^MOVE: 2020-10-13 to 2026-12-11"
+      "detail": "Yahoo Finance ^MOVE: 2025-10-07 to 2026-12-17"
     },
     {
       "name": "spy",
       "status": "ok",
-      "detail": "Yahoo Finance SPY: 2020-10-12 to 2026-12-11"
+      "detail": "Yahoo Finance SPY: 2025-10-07 to 2026-12-17"
     },
     {
       "name": "qqq",
       "status": "ok",
-      "detail": "Yahoo Finance QQQ: 2020-10-12 to 2026-12-11"
+      "detail": "Yahoo Finance QQQ: 2025-10-07 to 2026-12-17"
     },
     {
       "name": "hyg",
       "status": "ok",
-      "detail": "Yahoo Finance HYG: 2020-10-12 to 2026-12-11"
+      "detail": "Yahoo Finance HYG: 2025-10-07 to 2026-12-17"
     },
     {
       "name": "jnk",
       "status": "ok",
-      "detail": "Yahoo Finance JNK: 2020-10-12 to 2026-12-11"
+      "detail": "Yahoo Finance JNK: 2025-10-07 to 2026-12-17"
     },
     {
       "name": "kre",
       "status": "ok",
-      "detail": "Yahoo Finance KRE: 2020-10-12 to 2026-12-11"
+      "detail": "Yahoo Finance KRE: 2025-10-07 to 2026-12-17"
     },
     {
       "name": "rsp",
       "status": "ok",
-      "detail": "Yahoo Finance RSP: 2020-10-12 to 2026-12-11"
+      "detail": "Yahoo Finance RSP: 2025-10-07 to 2026-12-17"
     },
     {
       "name": "dxy",
       "status": "ok",
-      "detail": "Yahoo Finance DX-Y.NYB: 2020-10-12 to 2026-12-14"
+      "detail": "Yahoo Finance DX-Y.NYB: 2025-10-07 to 2026-12-17"
     },
     {
       "name": "hyOas",
       "status": "ok",
-      "detail": "FRED BAMLH0A0HYM2: 2023-12-12 to 2026-12-10"
+      "detail": "FRED BAMLH0A0HYM2: 2025-10-07 to 2026-12-16"
     },
     {
       "name": "igOas",
       "status": "ok",
-      "detail": "FRED BAMLC0A0CM: 2023-12-12 to 2026-12-10"
+      "detail": "FRED BAMLC0A0CM: 2025-10-07 to 2026-12-16"
     },
     {
       "name": "tenYYield",
       "status": "ok",
-      "detail": "FRED DGS10: 2020-10-13 to 2026-12-10"
+      "detail": "FRED DGS10: 2025-10-07 to 2026-12-16"
     },
     {
       "name": "realTenY",
       "status": "ok",
-      "detail": "FRED DFII10: 2020-10-13 to 2026-12-10"
+      "detail": "FRED DFII10: 2025-10-07 to 2026-12-16"
     },
     {
       "name": "nfci",
       "status": "ok",
-      "detail": "FRED NFCI: 2020-10-16 to 2026-12-04"
+      "detail": "FRED NFCI: 2025-10-10 to 2026-12-11"
     },
     {
       "name": "aaiiBearish",
@@ -94,8 +94,8 @@
     "fearGreed": 0.0,
     "aaiiBearish": 0.0,
     "putCall": 1.0,
-    "hyOas": 0.399,
-    "igOas": 0.399,
+    "hyOas": 0.3978,
+    "igOas": 0.3978,
     "nfci": 0.0
   },
   "correlations": {
@@ -144,7 +144,7 @@
       "avgMaxDrawdown20dFwd": -2.3194
     },
     "1-2": {
-      "rows": 454,
+      "rows": 455,
       "rowsWith20dForward": 449,
       "avgSpyRet20dFwd": 0.8237,
       "medianSpyRet20dFwd": 1.6606,
@@ -154,7 +154,7 @@
       "avgMaxDrawdown20dFwd": -2.2742
     },
     "3-4": {
-      "rows": 178,
+      "rows": 180,
       "rowsWith20dForward": 171,
       "avgSpyRet20dFwd": 0.5529,
       "medianSpyRet20dFwd": 0.7865,
@@ -164,7 +164,7 @@
       "avgMaxDrawdown20dFwd": -3.4527
     },
     "5+": {
-      "rows": 211,
+      "rows": 212,
       "rowsWith20dForward": 203,
       "avgSpyRet20dFwd": 2.3339,
       "medianSpyRet20dFwd": 3.8187,
@@ -196,7 +196,7 @@
       "avgMaxDrawdown20dFwd": -2.7246
     },
     "normal": {
-      "rows": 1178,
+      "rows": 1182,
       "rowsWith20dForward": 1161,
       "avgSpyRet20dFwd": 0.703,
       "medianSpyRet20dFwd": 1.281,
@@ -228,7 +228,7 @@
       "avgMaxDrawdown20dFwd": -2.5882
     },
     "1": {
-      "rows": 150,
+      "rows": 153,
       "rowsWith20dForward": 147,
       "avgSpyRet20dFwd": 1.3958,
       "medianSpyRet20dFwd": 2.2331,
@@ -238,7 +238,7 @@
       "avgMaxDrawdown20dFwd": -2.7388
     },
     "2": {
-      "rows": 54,
+      "rows": 55,
       "rowsWith20dForward": 54,
       "avgSpyRet20dFwd": 0.9616,
       "medianSpyRet20dFwd": 1.8658,
