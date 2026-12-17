@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-16T14:16:52Z",
+  "generatedAt": "2026-12-17T01:26:03Z",
   "entries": [
+    {
+      "id": "2026-12-16_close",
+      "date": "2026-12-16",
+      "edition": "close",
+      "title": "Investment Dynamics Brief | December 16, 2026 Close",
+      "summary": "AI semiconductors produced the strongest U.S. equity rebound in weeks, but higher oil and Treasury yields, weaker flash PMI data and thin leadership keep the recovery conditional.",
+      "generatedAt": "2026-12-16T16:20:52-05:00",
+      "path": "data/news-en/2026-12-16_close.md",
+      "wordCount": 7207,
+      "sourceCount": 35
+    },
     {
       "id": "2026-12-16_morning",
       "date": "2026-12-16",
@@ -1821,6 +1832,6 @@
     "start": "2026-07-23",
     "end": "2026-12-16",
     "dates": 96,
-    "reports": 165
+    "reports": 166
   }
 }

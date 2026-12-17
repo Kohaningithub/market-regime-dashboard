@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-16T14:16:50Z",
+  "generatedAt": "2026-12-17T01:26:00Z",
   "entries": [
+    {
+      "id": "2026-12-16_close",
+      "date": "2026-12-16",
+      "edition": "close",
+      "title": "投资动态简报 | 2026年12月16日收盘",
+      "summary": "AI 半导体带动美股出现数周来最强反弹，但油价和国债收益率上行、PMI 转弱及领涨集中，令本轮修复仍需验证。",
+      "generatedAt": "2026-12-16T16:20:52-05:00",
+      "path": "data/news/2026-12-16_close.md",
+      "wordCount": 2392,
+      "sourceCount": 35
+    },
     {
       "id": "2026-12-16_morning",
       "date": "2026-12-16",
@@ -1821,6 +1832,6 @@
     "start": "2026-07-23",
     "end": "2026-12-16",
     "dates": 96,
-    "reports": 165
+    "reports": 166
   }
 }
