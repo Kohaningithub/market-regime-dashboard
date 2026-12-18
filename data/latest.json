@@ -1,35 +1,35 @@
 {
-  "generatedAt": "2026-12-17T23:51:37Z",
-  "asOf": "2026-12-17",
+  "generatedAt": "2026-12-18T18:22:20Z",
+  "asOf": "2026-12-18",
   "mode": "live",
   "values": {
-    "vix": 20.38,
-    "vixChange5d": -5.85,
-    "move": 87.84,
-    "spyDrawdown": -7.69,
-    "qqqDrawdown": -12.15,
-    "rspSpyRel60d": 7.4,
-    "hygRet20d": 0.01,
-    "jnkRet20d": -0.12,
-    "hyOas": 3.89,
-    "hyOasChange20d": 42.0,
-    "igOas": 1.03,
-    "igOasChange20d": 10.0,
-    "dxyChange20d": 2.09,
+    "vix": 18.2,
+    "vixChange5d": -5.05,
+    "move": 88.03,
+    "spyDrawdown": -6.81,
+    "qqqDrawdown": -11.08,
+    "rspSpyRel60d": 8.23,
+    "hygRet20d": -0.16,
+    "jnkRet20d": 0.28,
+    "hyOas": 3.71,
+    "hyOasChange20d": 19.0,
+    "igOas": 0.99,
+    "igOasChange20d": 5.0,
+    "dxyChange20d": 2.29,
     "tenYYield": 4.9,
     "tenYChange20d": -20.0,
     "realTenY": 2.81,
     "realTenYChange20d": -8.0,
     "nfci": -0.43,
-    "kreRel20d": -11.69,
+    "kreRel20d": -12.32,
     "aaiiBearish": 40.2,
-    "putCall": 0.69,
-    "fearGreed": 32.0
+    "putCall": 0.58,
+    "fearGreed": 41.0
   },
   "scores": {
-    "volatility": 1,
+    "volatility": 0,
     "credit": 1,
-    "sentiment": 2
+    "sentiment": 1
   },
   "regime": {
     "key": "normal",
@@ -40,67 +40,67 @@
   },
   "fieldMeta": {
     "vix": {
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "source": "Yahoo Finance ^VIX / Cboe VIX",
       "status": "ok"
     },
     "vixChange5d": {
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "source": "Yahoo Finance ^VIX / Cboe VIX",
       "status": "ok"
     },
     "move": {
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "source": "Yahoo Finance ^MOVE / ICE BofA MOVE Index",
       "status": "ok"
     },
     "spyDrawdown": {
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "source": "Yahoo Finance SPY",
       "status": "ok"
     },
     "qqqDrawdown": {
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "source": "Yahoo Finance QQQ",
       "status": "ok"
     },
     "rspSpyRel60d": {
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "source": "Yahoo Finance RSP/SPY",
       "status": "ok"
     },
     "hygRet20d": {
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "source": "Yahoo Finance HYG",
       "status": "ok"
     },
     "jnkRet20d": {
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "source": "Yahoo Finance JNK",
       "status": "ok"
     },
     "hyOas": {
-      "asOf": "2026-12-16",
+      "asOf": "2026-12-17",
       "source": "FRED BAMLH0A0HYM2 / ICE BofA",
       "status": "ok"
     },
     "hyOasChange20d": {
-      "asOf": "2026-12-16",
+      "asOf": "2026-12-17",
       "source": "FRED BAMLH0A0HYM2 / ICE BofA",
       "status": "ok"
     },
     "igOas": {
-      "asOf": "2026-12-16",
+      "asOf": "2026-12-17",
       "source": "FRED BAMLC0A0CM / ICE BofA",
       "status": "ok"
     },
     "igOasChange20d": {
-      "asOf": "2026-12-16",
+      "asOf": "2026-12-17",
       "source": "FRED BAMLC0A0CM / ICE BofA",
       "status": "ok"
     },
     "dxyChange20d": {
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "source": "Yahoo Finance DX-Y.NYB",
       "status": "ok"
     },
@@ -130,7 +130,7 @@
       "status": "ok"
     },
     "kreRel20d": {
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "source": "Yahoo Finance KRE/SPY",
       "status": "ok"
     },
@@ -140,13 +140,13 @@
       "status": "ok"
     },
     "putCall": {
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "source": "Cboe Daily Market Statistics",
       "status": "ok",
       "note": "Current daily equity put/call ratio; public Cboe history endpoint currently stops at 2019."
     },
     "fearGreed": {
-      "asOf": "2026-12-17T23:34:12+00:00",
+      "asOf": "2026-12-18T18:15:51+00:00",
       "source": "CNN Fear & Greed Index",
       "status": "ok"
     }
