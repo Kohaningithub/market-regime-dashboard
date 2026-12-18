@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-18T14:23:05Z",
+  "generatedAt": "2026-12-18T22:18:24Z",
   "entries": [
+    {
+      "id": "2026-12-18_close",
+      "date": "2026-12-18",
+      "edition": "close",
+      "title": "Investment Brief | December 18, 2026 Close",
+      "summary": "US equities extended their rebound: the S&P 500 gained 1.34%, while Micron's post-results demand warning left semiconductors behind consumer discretionary and large platforms.",
+      "generatedAt": "2026-12-18T16:24:52-05:00",
+      "path": "data/news-en/2026-12-18_close.md",
+      "wordCount": 7993,
+      "sourceCount": 31
+    },
     {
       "id": "2026-12-18_morning",
       "date": "2026-12-18",
@@ -1865,6 +1876,6 @@
     "start": "2026-07-23",
     "end": "2026-12-18",
     "dates": 98,
-    "reports": 169
+    "reports": 170
   }
 }
