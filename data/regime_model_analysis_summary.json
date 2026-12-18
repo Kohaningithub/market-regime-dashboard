@@ -1,78 +1,78 @@
 {
-  "generatedAt": "2026-12-17T23:51:40Z",
+  "generatedAt": "2026-12-18T23:52:51Z",
   "startDate": "2021-12-15",
-  "endDate": "2026-12-17",
-  "rows": 1257,
+  "endDate": "2026-12-18",
+  "rows": 1258,
   "sourceStatus": [
     {
       "name": "vix",
       "status": "ok",
-      "detail": "Yahoo Finance ^VIX: 2025-10-07 to 2026-12-17"
+      "detail": "Yahoo Finance ^VIX: 2025-10-13 to 2026-12-18"
     },
     {
       "name": "move",
       "status": "ok",
-      "detail": "Yahoo Finance ^MOVE: 2025-10-07 to 2026-12-17"
+      "detail": "Yahoo Finance ^MOVE: 2025-10-14 to 2026-12-18"
     },
     {
       "name": "spy",
       "status": "ok",
-      "detail": "Yahoo Finance SPY: 2025-10-07 to 2026-12-17"
+      "detail": "Yahoo Finance SPY: 2025-10-13 to 2026-12-18"
     },
     {
       "name": "qqq",
       "status": "ok",
-      "detail": "Yahoo Finance QQQ: 2025-10-07 to 2026-12-17"
+      "detail": "Yahoo Finance QQQ: 2025-10-13 to 2026-12-18"
     },
     {
       "name": "hyg",
       "status": "ok",
-      "detail": "Yahoo Finance HYG: 2025-10-07 to 2026-12-17"
+      "detail": "Yahoo Finance HYG: 2025-10-13 to 2026-12-18"
     },
     {
       "name": "jnk",
       "status": "ok",
-      "detail": "Yahoo Finance JNK: 2025-10-07 to 2026-12-17"
+      "detail": "Yahoo Finance JNK: 2025-10-13 to 2026-12-18"
     },
     {
       "name": "kre",
       "status": "ok",
-      "detail": "Yahoo Finance KRE: 2025-10-07 to 2026-12-17"
+      "detail": "Yahoo Finance KRE: 2025-10-13 to 2026-12-18"
     },
     {
       "name": "rsp",
       "status": "ok",
-      "detail": "Yahoo Finance RSP: 2025-10-07 to 2026-12-17"
+      "detail": "Yahoo Finance RSP: 2025-10-13 to 2026-12-18"
     },
     {
       "name": "dxy",
       "status": "ok",
-      "detail": "Yahoo Finance DX-Y.NYB: 2025-10-07 to 2026-12-17"
+      "detail": "Yahoo Finance DX-Y.NYB: 2025-10-13 to 2026-12-18"
     },
     {
       "name": "hyOas",
-      "status": "ok",
-      "detail": "FRED BAMLH0A0HYM2: 2025-10-07 to 2026-12-16"
+      "status": "missing",
+      "detail": "FRED BAMLH0A0HYM2 unavailable. Fetch failed for https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2&cosd=2025-10-13&coed=2026-12-18: HTTP Error 403: Forbidden"
     },
     {
       "name": "igOas",
       "status": "ok",
-      "detail": "FRED BAMLC0A0CM: 2025-10-07 to 2026-12-16"
+      "detail": "FRED BAMLC0A0CM: 2025-10-13 to 2026-12-17"
     },
     {
       "name": "tenYYield",
       "status": "ok",
-      "detail": "FRED DGS10: 2025-10-07 to 2026-12-16"
+      "detail": "FRED DGS10: 2025-10-14 to 2026-12-17"
     },
     {
       "name": "realTenY",
-      "status": "ok",
-      "detail": "FRED DFII10: 2025-10-07 to 2026-12-16"
+      "status": "missing",
+      "detail": "FRED DFII10 unavailable. Fetch failed for https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10&cosd=2025-10-13&coed=2026-12-18: HTTP Error 403: Forbidden"
     },
     {
       "name": "nfci",
       "status": "ok",
-      "detail": "FRED NFCI: 2025-10-10 to 2026-12-11"
+      "detail": "FRED NFCI: 2025-10-17 to 2026-12-11"
     },
     {
       "name": "aaiiBearish",
@@ -94,8 +94,8 @@
     "fearGreed": 0.0,
     "aaiiBearish": 0.0,
     "putCall": 1.0,
-    "hyOas": 0.3978,
-    "igOas": 0.3978,
+    "hyOas": 0.399,
+    "igOas": 0.3975,
     "nfci": 0.0
   },
   "correlations": {
@@ -144,7 +144,7 @@
       "avgMaxDrawdown20dFwd": -2.3194
     },
     "1-2": {
-      "rows": 455,
+      "rows": 456,
       "rowsWith20dForward": 449,
       "avgSpyRet20dFwd": 0.8237,
       "medianSpyRet20dFwd": 1.6606,
@@ -196,7 +196,7 @@
       "avgMaxDrawdown20dFwd": -2.7246
     },
     "normal": {
-      "rows": 1182,
+      "rows": 1183,
       "rowsWith20dForward": 1161,
       "avgSpyRet20dFwd": 0.703,
       "medianSpyRet20dFwd": 1.281,
@@ -228,7 +228,7 @@
       "avgMaxDrawdown20dFwd": -2.5882
     },
     "1": {
-      "rows": 153,
+      "rows": 154,
       "rowsWith20dForward": 147,
       "avgSpyRet20dFwd": 1.3958,
       "medianSpyRet20dFwd": 2.2331,
