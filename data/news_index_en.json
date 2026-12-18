@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-17T22:19:42Z",
+  "generatedAt": "2026-12-18T14:23:05Z",
   "entries": [
+    {
+      "id": "2026-12-18_morning",
+      "date": "2026-12-18",
+      "edition": "morning",
+      "title": "Investment Dynamics Brief | Morning of December 18, 2026",
+      "summary": "Yesterday's chip-led surge faces an earnings-and-liquidity test after Micron's results; AI expectations, derivatives expiry, oil and overseas rate moves will determine the quality of the open.",
+      "generatedAt": "2026-12-18T08:37:36-05:00",
+      "path": "data/news-en/2026-12-18_morning.md",
+      "wordCount": 7418,
+      "sourceCount": 30
+    },
     {
       "id": "2026-12-17_close",
       "date": "2026-12-17",
@@ -1852,8 +1863,8 @@
   ],
   "coverage": {
     "start": "2026-07-23",
-    "end": "2026-12-17",
-    "dates": 97,
-    "reports": 168
+    "end": "2026-12-18",
+    "dates": 98,
+    "reports": 169
   }
 }

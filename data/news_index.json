@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-17T22:19:38Z",
+  "generatedAt": "2026-12-18T14:23:03Z",
   "entries": [
+    {
+      "id": "2026-12-18_morning",
+      "date": "2026-12-18",
+      "edition": "morning",
+      "title": "投资动态简报｜2026年12月18日早盘",
+      "summary": "昨日芯片带动的急涨正在接受美光业绩后的盘前回撤检验；AI盈利预期、期权到期造成的流动性与油价/海外加息共同决定开盘质量。",
+      "generatedAt": "2026-12-18T08:37:36-05:00",
+      "path": "data/news/2026-12-18_morning.md",
+      "wordCount": 2612,
+      "sourceCount": 30
+    },
     {
       "id": "2026-12-17_close",
       "date": "2026-12-17",
@@ -1852,8 +1863,8 @@
   ],
   "coverage": {
     "start": "2026-07-23",
-    "end": "2026-12-17",
-    "dates": 97,
-    "reports": 168
+    "end": "2026-12-18",
+    "dates": 98,
+    "reports": 169
   }
 }
