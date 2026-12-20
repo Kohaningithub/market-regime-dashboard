@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T23:52:56Z",
+  "generatedAt": "2026-12-20T15:41:16Z",
   "model": "allocation_signal",
   "method": {
     "summary": "Separate opportunity and risk, then map the market state to ADD / ADD_SMALL / HOLD / REDUCE.",
@@ -86,8 +86,8 @@
     }
   },
   "currentSignal": {
-    "opportunityScore": 32.43,
-    "riskScore": 31.57,
+    "opportunityScore": 31.75,
+    "riskScore": 34.73,
     "action": "HOLD",
     "stance": "维持",
     "reason": "缺少高胜率加仓窗口，也没有足够强的减仓信号。",
@@ -97,18 +97,18 @@
       "watch": "观察回撤是否加深、恐慌是否升温，以及信用压力是否扩散。"
     },
     "components": {
-      "drawdownOpportunity": 18.37,
+      "drawdownOpportunity": 17.69,
       "sentimentOpportunity": 3.06,
       "volatilityOpportunity": 0.0,
       "creditStabilityBonus": 11.0,
-      "creditRisk": 16.58,
-      "volatilityRisk": 15.0,
+      "creditRisk": 17.0,
+      "volatilityRisk": 17.73,
       "trendRisk": 0.0,
       "overheatRisk": 0.0,
       "dataPenalty": 0
     },
     "asOf": "2026-12-18",
-    "generatedAt": "2026-12-18T23:52:41Z",
+    "generatedAt": "2026-12-20T15:41:04Z",
     "pressureScores": {
       "volatility": 0,
       "credit": 1,
@@ -119,26 +119,26 @@
       "vix": 17.39,
       "vixChange5d": -5.86,
       "move": 87.04,
-      "spyDrawdown": -6.64,
+      "spyDrawdown": -6.33,
       "qqqDrawdown": -10.76,
       "fearGreed": 40.0,
       "aaiiBearish": 40.2,
-      "putCall": 0.58,
+      "putCall": 0.52,
       "creditScore": 1,
       "hyOas": 3.71,
       "igOas": 0.99,
       "nfci": -0.43,
-      "dxyChange20d": 2.45,
-      "kreRel20d": -13.05,
-      "spyRealizedVol20dTrailing": 27.6359
+      "dxyChange20d": 2.3,
+      "kreRel20d": -13.33,
+      "spyRealizedVol20dTrailing": 30.1195
     }
   },
   "historicalActionSummary": {
     "ADD": {
       "rows": 49,
       "usableRows": 48,
-      "avgOpportunityScore": 80.21,
-      "avgRiskScore": 36.4,
+      "avgOpportunityScore": 80.13,
+      "avgRiskScore": 37.07,
       "avgSpyRet20dFwd": 4.5434,
       "winRate20d": 0.7708,
       "avgSpyRet60dFwd": 5.4336,
@@ -146,37 +146,37 @@
       "avgMaxDrawdown20dFwd": -2.8694
     },
     "ADD_SMALL": {
-      "rows": 130,
-      "usableRows": 118,
-      "avgOpportunityScore": 63.9,
-      "avgRiskScore": 19.35,
-      "avgSpyRet20dFwd": 1.425,
-      "winRate20d": 0.5424,
-      "avgSpyRet60dFwd": 3.8926,
-      "avgRealizedVol20dFwd": 23.8195,
-      "avgMaxDrawdown20dFwd": -4.0332
+      "rows": 127,
+      "usableRows": 116,
+      "avgOpportunityScore": 63.58,
+      "avgRiskScore": 20.04,
+      "avgSpyRet20dFwd": 1.4934,
+      "winRate20d": 0.5517,
+      "avgSpyRet60dFwd": 3.965,
+      "avgRealizedVol20dFwd": 23.7159,
+      "avgMaxDrawdown20dFwd": -3.9756
     },
     "HOLD": {
-      "rows": 1064,
-      "usableRows": 1012,
-      "avgOpportunityScore": 29.15,
-      "avgRiskScore": 10.64,
-      "avgSpyRet20dFwd": 0.8406,
-      "winRate20d": 0.6571,
-      "avgSpyRet60dFwd": 3.0308,
-      "avgRealizedVol20dFwd": 14.0662,
-      "avgMaxDrawdown20dFwd": -2.3541
+      "rows": 1059,
+      "usableRows": 1013,
+      "avgOpportunityScore": 28.98,
+      "avgRiskScore": 11.35,
+      "avgSpyRet20dFwd": 0.8453,
+      "winRate20d": 0.6584,
+      "avgSpyRet60dFwd": 3.0292,
+      "avgRealizedVol20dFwd": 14.0432,
+      "avgMaxDrawdown20dFwd": -2.3471
     },
     "REDUCE": {
-      "rows": 15,
-      "usableRows": 15,
-      "avgOpportunityScore": 64.75,
-      "avgRiskScore": 55.82,
-      "avgSpyRet20dFwd": -0.2188,
-      "winRate20d": 0.4,
-      "avgSpyRet60dFwd": -0.8176,
-      "avgRealizedVol20dFwd": 25.487,
-      "avgMaxDrawdown20dFwd": -4.8017
+      "rows": 19,
+      "usableRows": 17,
+      "avgOpportunityScore": 60.47,
+      "avgRiskScore": 52.09,
+      "avgSpyRet20dFwd": -0.736,
+      "winRate20d": 0.3529,
+      "avgSpyRet60dFwd": -1.6012,
+      "avgRealizedVol20dFwd": 25.7649,
+      "avgMaxDrawdown20dFwd": -5.2127
     }
   },
   "rules": {

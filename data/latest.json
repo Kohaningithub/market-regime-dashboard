@@ -1,29 +1,29 @@
 {
-  "generatedAt": "2026-12-18T23:52:41Z",
+  "generatedAt": "2026-12-20T15:41:04Z",
   "asOf": "2026-12-18",
   "mode": "live",
   "values": {
     "vix": 17.39,
     "vixChange5d": -5.86,
     "move": 87.04,
-    "spyDrawdown": -6.64,
+    "spyDrawdown": -6.33,
     "qqqDrawdown": -10.76,
-    "rspSpyRel60d": 7.87,
-    "hygRet20d": -0.13,
+    "rspSpyRel60d": 7.52,
+    "hygRet20d": 0.43,
     "jnkRet20d": 0.23,
     "hyOas": 3.71,
     "hyOasChange20d": 19.0,
     "igOas": 0.99,
     "igOasChange20d": 5.0,
-    "dxyChange20d": 2.45,
+    "dxyChange20d": 2.3,
     "tenYYield": 4.9,
     "tenYChange20d": -20.0,
     "realTenY": 2.86,
     "realTenYChange20d": -2.0,
     "nfci": -0.43,
-    "kreRel20d": -13.05,
+    "kreRel20d": -13.33,
     "aaiiBearish": 40.2,
-    "putCall": 0.58,
+    "putCall": 0.52,
     "fearGreed": 40.0
   },
   "scores": {
@@ -108,13 +108,13 @@
       "asOf": "2026-12-16",
       "source": "FRED DGS10 (stale fallback)",
       "status": "estimated",
-      "note": "FRED fetch failed; reused previously published value. Fetch failed for https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2026-07-21: HTTP Error 403: Forbidden"
+      "note": "FRED fetch failed; reused previously published value. Fetch failed for https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2026-07-23: HTTP Error 403: Forbidden"
     },
     "tenYChange20d": {
       "asOf": "2026-12-16",
       "source": "FRED DGS10 (stale fallback)",
       "status": "estimated",
-      "note": "FRED fetch failed; reused previously published value. Fetch failed for https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2026-07-21: HTTP Error 403: Forbidden"
+      "note": "FRED fetch failed; reused previously published value. Fetch failed for https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2026-07-23: HTTP Error 403: Forbidden"
     },
     "realTenY": {
       "asOf": "2026-12-17",
@@ -128,8 +128,9 @@
     },
     "nfci": {
       "asOf": "2026-12-11",
-      "source": "FRED NFCI / Chicago Fed",
-      "status": "ok"
+      "source": "FRED NFCI / Chicago Fed (stale fallback)",
+      "status": "estimated",
+      "note": "FRED fetch failed; reused previously published value. Fetch failed for https://fred.stlouisfed.org/graph/fredgraph.csv?id=NFCI&cosd=2026-07-23: HTTP Error 403: Forbidden"
     },
     "kreRel20d": {
       "asOf": "2026-12-18",
@@ -142,20 +143,21 @@
       "status": "ok"
     },
     "putCall": {
-      "asOf": "2026-12-18",
+      "asOf": "2026-12-20",
       "source": "Cboe Daily Market Statistics",
       "status": "ok",
       "note": "Current daily equity put/call ratio; public Cboe history endpoint currently stops at 2019."
     },
     "fearGreed": {
-      "asOf": "2026-12-18T23:36:44+00:00",
+      "asOf": "2026-12-18T23:59:51+00:00",
       "source": "CNN Fear & Greed Index",
       "status": "ok"
     }
   },
   "notes": [
-    "tenYYield: FRED fetch failed; reused previously published value. Fetch failed for https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2026-07-21: HTTP Error 403: Forbidden",
-    "tenYChange20d: FRED fetch failed; reused previously published value. Fetch failed for https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2026-07-21: HTTP Error 403: Forbidden",
+    "tenYYield: FRED fetch failed; reused previously published value. Fetch failed for https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2026-07-23: HTTP Error 403: Forbidden",
+    "tenYChange20d: FRED fetch failed; reused previously published value. Fetch failed for https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2026-07-23: HTTP Error 403: Forbidden",
+    "nfci: FRED fetch failed; reused previously published value. Fetch failed for https://fred.stlouisfed.org/graph/fredgraph.csv?id=NFCI&cosd=2026-07-23: HTTP Error 403: Forbidden",
     "putCall: Current daily equity put/call ratio; public Cboe history endpoint currently stops at 2019.",
     "model: Valuation percentile is unavailable from a stable public no-key source and is excluded from live scoring."
   ],
