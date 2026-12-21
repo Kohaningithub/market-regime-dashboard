@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-18T22:18:21Z",
+  "generatedAt": "2026-12-21T14:18:13Z",
   "entries": [
+    {
+      "id": "2026-12-21_morning",
+      "date": "2026-12-21",
+      "edition": "morning",
+      "title": "投资动态简报｜2026年12月21日早盘",
+      "summary": "科技连续反弹正面对高通胀/利率门槛、油价和节前流动性考验；周五广泛上涨是已完成事实，周一期货仅为盘前指示。",
+      "generatedAt": "2026-12-21T08:35:45-05:00",
+      "path": "data/news/2026-12-21_morning.md",
+      "wordCount": 2135,
+      "sourceCount": 28
+    },
     {
       "id": "2026-12-18_close",
       "date": "2026-12-18",
@@ -1874,8 +1885,8 @@
   ],
   "coverage": {
     "start": "2026-07-23",
-    "end": "2026-12-18",
-    "dates": 98,
-    "reports": 170
+    "end": "2026-12-21",
+    "dates": 99,
+    "reports": 171
   }
 }
