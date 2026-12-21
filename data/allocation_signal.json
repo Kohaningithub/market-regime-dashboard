@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T15:41:16Z",
+  "generatedAt": "2026-12-21T21:50:19Z",
   "model": "allocation_signal",
   "method": {
     "summary": "Separate opportunity and risk, then map the market state to ADD / ADD_SMALL / HOLD / REDUCE.",
@@ -86,50 +86,50 @@
     }
   },
   "currentSignal": {
-    "opportunityScore": 31.75,
-    "riskScore": 34.73,
-    "action": "HOLD",
-    "stance": "维持",
-    "reason": "缺少高胜率加仓窗口，也没有足够强的减仓信号。",
+    "opportunityScore": 26.58,
+    "riskScore": 48.47,
+    "action": "REDUCE",
+    "stance": "减仓",
+    "reason": "信用压力与高波动同步出现，且市场尚未充分出清，历史上后续 20-60 日风险收益较差。",
     "guidance": {
-      "allocation": "维持现有配置、定投和再平衡纪律。",
-      "riskBudget": "没有足够强的加仓边际，也没有系统性减仓信号。",
-      "watch": "观察回撤是否加深、恐慌是否升温，以及信用压力是否扩散。"
+      "allocation": "降低一部分权益风险敞口，优先处理高 beta、杠杆或流动性较弱的仓位。",
+      "riskBudget": "把目标从进攻转为保护组合回撤，必要时用对冲替代直接减持。",
+      "watch": "等待信用、流动性和波动压力缓和后再恢复风险预算。"
     },
     "components": {
-      "drawdownOpportunity": 17.69,
+      "drawdownOpportunity": 16.52,
       "sentimentOpportunity": 3.06,
       "volatilityOpportunity": 0.0,
-      "creditStabilityBonus": 11.0,
-      "creditRisk": 17.0,
+      "creditStabilityBonus": 7.0,
+      "creditRisk": 30.73,
       "volatilityRisk": 17.73,
       "trendRisk": 0.0,
       "overheatRisk": 0.0,
       "dataPenalty": 0
     },
-    "asOf": "2026-12-18",
-    "generatedAt": "2026-12-20T15:41:04Z",
+    "asOf": "2026-12-21",
+    "generatedAt": "2026-12-21T21:50:18Z",
     "pressureScores": {
       "volatility": 0,
-      "credit": 1,
+      "credit": 2,
       "sentiment": 1
     },
     "marketState": "normal",
     "keyInputs": {
-      "vix": 17.39,
-      "vixChange5d": -5.86,
-      "move": 87.04,
-      "spyDrawdown": -6.33,
-      "qqqDrawdown": -10.76,
+      "vix": 17.0,
+      "vixChange5d": -7.61,
+      "move": 86.93,
+      "spyDrawdown": -5.8,
+      "qqqDrawdown": -10.75,
       "fearGreed": 40.0,
       "aaiiBearish": 40.2,
       "putCall": 0.52,
-      "creditScore": 1,
-      "hyOas": 3.71,
-      "igOas": 0.99,
+      "creditScore": 2,
+      "hyOas": 3.65,
+      "igOas": 0.97,
       "nfci": -0.43,
-      "dxyChange20d": 2.3,
-      "kreRel20d": -13.33,
+      "dxyChange20d": 2.28,
+      "kreRel20d": -16.49,
       "spyRealizedVol20dTrailing": 30.1195
     }
   },
