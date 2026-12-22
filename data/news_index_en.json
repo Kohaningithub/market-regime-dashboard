@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-22T14:19:35Z",
+  "generatedAt": "2026-12-22T22:16:41Z",
   "entries": [
+    {
+      "id": "2026-12-22_close",
+      "date": "2026-12-22",
+      "edition": "close",
+      "title": "Close Brief | Chip-export bill breaks four-day advance",
+      "summary": "December 22 U.S. close: a semiconductor-led repricing pulled indexes lower while oil, consumer confidence and implementation risk widened the macro checklist.",
+      "generatedAt": "2026-12-22T16:29:00-05:00",
+      "path": "data/news-en/2026-12-22_close.md",
+      "wordCount": 8304,
+      "sourceCount": 29
+    },
     {
       "id": "2026-12-22_morning",
       "date": "2026-12-22",
@@ -1909,6 +1920,6 @@
     "start": "2026-07-23",
     "end": "2026-12-22",
     "dates": 100,
-    "reports": 173
+    "reports": 174
   }
 }

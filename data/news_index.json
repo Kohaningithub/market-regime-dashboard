@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-22T14:19:33Z",
+  "generatedAt": "2026-12-22T22:16:39Z",
   "entries": [
+    {
+      "id": "2026-12-22_close",
+      "date": "2026-12-22",
+      "edition": "close",
+      "title": "收盘投资动态｜芯片出口管制击破四日反弹",
+      "summary": "12月22日美股收盘：芯片股下挫主导指数回落，油价上行和信心走弱增加通胀与增长的双重验证压力。",
+      "generatedAt": "2026-12-22T16:29:00-05:00",
+      "path": "data/news/2026-12-22_close.md",
+      "wordCount": 2941,
+      "sourceCount": 29
+    },
     {
       "id": "2026-12-22_morning",
       "date": "2026-12-22",
@@ -1909,6 +1920,6 @@
     "start": "2026-07-23",
     "end": "2026-12-22",
     "dates": 100,
-    "reports": 173
+    "reports": 174
   }
 }
