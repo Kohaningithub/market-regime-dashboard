@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-20T15:41:13Z",
+  "generatedAt": "2026-12-23T00:43:54Z",
   "method": {
     "selected": "Score-bucket event study with bootstrap confidence bands, Spearman rank correlation, and 252-trading-day rolling stability checks",
     "reason": "The regime model is ordinal and threshold-based; this keeps the analysis interpretable and avoids overfitting a small, overlapping forward-return sample.",
     "primaryTarget": "SPY forward return, realized volatility, and max drawdown over 5/10/20/60 trading days"
   },
   "meta": {
-    "rows": 1254,
+    "rows": 1256,
     "startDate": "2021-12-21",
-    "endDate": "2026-12-18",
+    "endDate": "2026-12-22",
     "latestScore": 1,
     "latestRegime": "normal",
-    "latestCompleteness": 0.8667,
-    "avgCompleteness": 0.758,
+    "latestCompleteness": 0.9333,
+    "avgCompleteness": 0.7584,
     "putCallMissingShare": 1.0,
-    "oasMissingShare": 0.3995
+    "oasMissingShare": 0.3989
   },
   "headline": {
     "scoreTotalReturn20Spearman": 0.1354,
@@ -86,12 +86,12 @@
       }
     },
     "1-2": {
-      "rows": 462,
-      "avgScore": 1.3377,
-      "avgCompleteness": 0.7893,
+      "rows": 464,
+      "avgScore": 1.3384,
+      "avgCompleteness": 0.7901,
       "horizons": {
         "5": {
-          "rows": 462,
+          "rows": 464,
           "usableRows": 461,
           "avgReturn": 0.2271,
           "medianReturn": 0.4478,
@@ -104,7 +104,7 @@
           "tailDrawdownP10": -6.6791
         },
         "10": {
-          "rows": 462,
+          "rows": 464,
           "usableRows": 458,
           "avgReturn": 0.3961,
           "medianReturn": 0.7682,
@@ -117,7 +117,7 @@
           "tailDrawdownP10": -6.6791
         },
         "20": {
-          "rows": 462,
+          "rows": 464,
           "usableRows": 454,
           "avgReturn": 0.7632,
           "medianReturn": 1.6292,
@@ -130,7 +130,7 @@
           "tailDrawdownP10": -6.6791
         },
         "60": {
-          "rows": 462,
+          "rows": 464,
           "usableRows": 423,
           "avgReturn": 2.8418,
           "medianReturn": 3.8366,
@@ -266,12 +266,12 @@
   "regimeAnalysis": {
     "normal": {
       "label": "Normal",
-      "rows": 1183,
-      "avgScore": 1.754,
-      "avgCompleteness": 0.7648,
+      "rows": 1185,
+      "avgScore": 1.7536,
+      "avgCompleteness": 0.7651,
       "horizons": {
         "5": {
-          "rows": 1183,
+          "rows": 1185,
           "usableRows": 1178,
           "avgReturn": 0.1699,
           "medianReturn": 0.3448,
@@ -284,7 +284,7 @@
           "tailDrawdownP10": -7.6211
         },
         "10": {
-          "rows": 1183,
+          "rows": 1185,
           "usableRows": 1173,
           "avgReturn": 0.3497,
           "medianReturn": 0.6498,
@@ -297,7 +297,7 @@
           "tailDrawdownP10": -7.6211
         },
         "20": {
-          "rows": 1183,
+          "rows": 1185,
           "usableRows": 1164,
           "avgReturn": 0.6847,
           "medianReturn": 1.2752,
@@ -310,7 +310,7 @@
           "tailDrawdownP10": -7.6211
         },
         "60": {
-          "rows": 1183,
+          "rows": 1185,
           "usableRows": 1124,
           "avgReturn": 3.041,
           "medianReturn": 3.7769,
@@ -517,7 +517,7 @@
     },
     {
       "score": 1,
-      "rows": 306,
+      "rows": 307,
       "avgReturn20": 0.9172,
       "medianReturn20": 1.6165,
       "winRate20": 0.6832,
@@ -526,7 +526,7 @@
     },
     {
       "score": 2,
-      "rows": 156,
+      "rows": 157,
       "avgReturn20": 0.4543,
       "medianReturn20": 1.6383,
       "winRate20": 0.6556,
@@ -6760,7 +6760,19 @@
       "date": "2026-12-18",
       "return20": 0.1359,
       "vol20": 0.3931,
-      "completeness": 0.8667
+      "completeness": 0.867
+    },
+    {
+      "date": "2026-12-21",
+      "return20": 0.1374,
+      "vol20": 0.391,
+      "completeness": 0.8672
+    },
+    {
+      "date": "2026-12-22",
+      "return20": 0.1395,
+      "vol20": 0.3897,
+      "completeness": 0.8675
     }
   ],
   "timeSeries": [
@@ -23061,7 +23073,33 @@
       "creditScore": 1,
       "sentimentScore": 0,
       "regime": "normal",
-      "scoreInputCompleteness": 0.8667,
+      "scoreInputCompleteness": 0.9333,
+      "spyRet20dFwd": null,
+      "spyRealizedVol20dFwd": null,
+      "spyMaxDrawdown20dFwd": null
+    },
+    {
+      "date": "2026-12-21",
+      "spyClose": 731.48,
+      "scoreTotal": 2,
+      "volatilityScore": 0,
+      "creditScore": 2,
+      "sentimentScore": 0,
+      "regime": "normal",
+      "scoreInputCompleteness": 0.9333,
+      "spyRet20dFwd": null,
+      "spyRealizedVol20dFwd": null,
+      "spyMaxDrawdown20dFwd": null
+    },
+    {
+      "date": "2026-12-22",
+      "spyClose": 728.7,
+      "scoreTotal": 1,
+      "volatilityScore": 0,
+      "creditScore": 1,
+      "sentimentScore": 0,
+      "regime": "normal",
+      "scoreInputCompleteness": 0.9333,
       "spyRet20dFwd": null,
       "spyRealizedVol20dFwd": null,
       "spyMaxDrawdown20dFwd": null

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T20:00:30Z",
+  "generatedAt": "2026-12-23T00:43:56Z",
   "model": "allocation_signal",
   "method": {
     "summary": "Separate opportunity and risk, then map the market state to ADD / ADD_SMALL / HOLD / REDUCE.",
@@ -86,29 +86,29 @@
     }
   },
   "currentSignal": {
-    "opportunityScore": 32.23,
-    "riskScore": 34.77,
-    "action": "HOLD",
-    "stance": "维持",
-    "reason": "缺少高胜率加仓窗口，也没有足够强的减仓信号。",
+    "opportunityScore": 31.72,
+    "riskScore": 35.01,
+    "action": "REDUCE",
+    "stance": "减仓",
+    "reason": "信用压力与高波动同步出现，且市场尚未充分出清，历史上后续 20-60 日风险收益较差。",
     "guidance": {
-      "allocation": "维持现有配置、定投和再平衡纪律。",
-      "riskBudget": "没有足够强的加仓边际，也没有系统性减仓信号。",
-      "watch": "观察回撤是否加深、恐慌是否升温，以及信用压力是否扩散。"
+      "allocation": "降低一部分权益风险敞口，优先处理高 beta、杠杆或流动性较弱的仓位。",
+      "riskBudget": "把目标从进攻转为保护组合回撤，必要时用对冲替代直接减持。",
+      "watch": "等待信用、流动性和波动压力缓和后再恢复风险预算。"
     },
     "components": {
-      "drawdownOpportunity": 18.18,
+      "drawdownOpportunity": 17.67,
       "sentimentOpportunity": 3.06,
       "volatilityOpportunity": 0.0,
       "creditStabilityBonus": 11.0,
-      "creditRisk": 17.04,
-      "volatilityRisk": 17.73,
+      "creditRisk": 16.83,
+      "volatilityRisk": 18.18,
       "trendRisk": 0.0,
       "overheatRisk": 0.0,
       "dataPenalty": 0
     },
     "asOf": "2026-12-22",
-    "generatedAt": "2026-12-22T20:00:29Z",
+    "generatedAt": "2026-12-23T00:43:51Z",
     "pressureScores": {
       "volatility": 0,
       "credit": 1,
@@ -116,21 +116,21 @@
     },
     "marketState": "normal",
     "keyInputs": {
-      "vix": 17.57,
-      "vixChange5d": -7.83,
-      "move": 86.91,
-      "spyDrawdown": -6.35,
-      "qqqDrawdown": -12.02,
-      "fearGreed": 43.0,
+      "vix": 17.35,
+      "vixChange5d": -8.05,
+      "move": 86.89,
+      "spyDrawdown": -6.16,
+      "qqqDrawdown": -11.76,
+      "fearGreed": 44.0,
       "aaiiBearish": 40.2,
       "putCall": 0.57,
       "creditScore": 1,
       "hyOas": 3.57,
       "igOas": 0.96,
       "nfci": -0.43,
-      "dxyChange20d": 1.7,
-      "kreRel20d": -13.36,
-      "spyRealizedVol20dTrailing": 30.1195
+      "dxyChange20d": 1.73,
+      "kreRel20d": -13.22,
+      "spyRealizedVol20dTrailing": 30.5255
     }
   },
   "historicalActionSummary": {
@@ -157,10 +157,10 @@
       "avgMaxDrawdown20dFwd": -3.9756
     },
     "HOLD": {
-      "rows": 1059,
+      "rows": 1062,
       "usableRows": 1013,
-      "avgOpportunityScore": 28.98,
-      "avgRiskScore": 11.35,
+      "avgOpportunityScore": 28.97,
+      "avgRiskScore": 11.38,
       "avgSpyRet20dFwd": 0.8453,
       "winRate20d": 0.6584,
       "avgSpyRet60dFwd": 3.0292,
@@ -168,10 +168,10 @@
       "avgMaxDrawdown20dFwd": -2.3471
     },
     "REDUCE": {
-      "rows": 19,
+      "rows": 18,
       "usableRows": 17,
-      "avgOpportunityScore": 60.47,
-      "avgRiskScore": 52.09,
+      "avgOpportunityScore": 62.23,
+      "avgRiskScore": 52.98,
       "avgSpyRet20dFwd": -0.736,
       "winRate20d": 0.3529,
       "avgSpyRet60dFwd": -1.6012,

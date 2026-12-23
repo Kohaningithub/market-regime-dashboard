@@ -1,78 +1,78 @@
 {
-  "generatedAt": "2026-12-20T15:41:13Z",
+  "generatedAt": "2026-12-23T00:43:54Z",
   "startDate": "2021-12-21",
-  "endDate": "2026-12-20",
-  "rows": 1254,
+  "endDate": "2026-12-23",
+  "rows": 1256,
   "sourceStatus": [
     {
       "name": "vix",
       "status": "ok",
-      "detail": "Yahoo Finance ^VIX: 2020-10-19 to 2026-12-18"
+      "detail": "Yahoo Finance ^VIX: 2025-10-14 to 2026-12-22"
     },
     {
       "name": "move",
       "status": "ok",
-      "detail": "Yahoo Finance ^MOVE: 2020-10-19 to 2026-12-18"
+      "detail": "Yahoo Finance ^MOVE: 2025-10-14 to 2026-12-22"
     },
     {
       "name": "spy",
       "status": "ok",
-      "detail": "Yahoo Finance SPY: 2020-10-19 to 2026-12-18"
+      "detail": "Yahoo Finance SPY: 2025-10-14 to 2026-12-22"
     },
     {
       "name": "qqq",
       "status": "ok",
-      "detail": "Yahoo Finance QQQ: 2020-10-19 to 2026-12-18"
+      "detail": "Yahoo Finance QQQ: 2025-10-14 to 2026-12-22"
     },
     {
       "name": "hyg",
       "status": "ok",
-      "detail": "Yahoo Finance HYG: 2020-10-19 to 2026-12-18"
+      "detail": "Yahoo Finance HYG: 2025-10-14 to 2026-12-22"
     },
     {
       "name": "jnk",
       "status": "ok",
-      "detail": "Yahoo Finance JNK: 2020-10-19 to 2026-12-18"
+      "detail": "Yahoo Finance JNK: 2025-10-14 to 2026-12-22"
     },
     {
       "name": "kre",
       "status": "ok",
-      "detail": "Yahoo Finance KRE: 2020-10-19 to 2026-12-18"
+      "detail": "Yahoo Finance KRE: 2025-10-14 to 2026-12-22"
     },
     {
       "name": "rsp",
       "status": "ok",
-      "detail": "Yahoo Finance RSP: 2020-10-19 to 2026-12-18"
+      "detail": "Yahoo Finance RSP: 2025-10-14 to 2026-12-22"
     },
     {
       "name": "dxy",
       "status": "ok",
-      "detail": "Yahoo Finance DX-Y.NYB: 2020-10-19 to 2026-12-18"
+      "detail": "Yahoo Finance DX-Y.NYB: 2025-10-14 to 2026-12-22"
     },
     {
       "name": "hyOas",
       "status": "ok",
-      "detail": "FRED BAMLH0A0HYM2: 2023-12-19 to 2026-12-17"
+      "detail": "FRED BAMLH0A0HYM2: 2025-10-14 to 2026-12-21"
     },
     {
       "name": "igOas",
       "status": "ok",
-      "detail": "FRED BAMLC0A0CM: 2023-12-19 to 2026-12-17"
+      "detail": "FRED BAMLC0A0CM: 2025-10-14 to 2026-12-21"
     },
     {
       "name": "tenYYield",
       "status": "ok",
-      "detail": "FRED DGS10: 2020-10-19 to 2026-12-17"
+      "detail": "FRED DGS10: 2025-10-14 to 2026-12-21"
     },
     {
       "name": "realTenY",
       "status": "ok",
-      "detail": "FRED DFII10: 2020-10-19 to 2026-12-17"
+      "detail": "FRED DFII10: 2025-10-14 to 2026-12-21"
     },
     {
       "name": "nfci",
-      "status": "missing",
-      "detail": "FRED NFCI unavailable. Fetch failed for https://fred.stlouisfed.org/graph/fredgraph.csv?id=NFCI&cosd=2020-10-17&coed=2026-12-20: HTTP Error 403: Forbidden"
+      "status": "ok",
+      "detail": "FRED NFCI: 2025-10-17 to 2026-12-11"
     },
     {
       "name": "aaiiBearish",
@@ -94,9 +94,9 @@
     "fearGreed": 0.0,
     "aaiiBearish": 0.0,
     "putCall": 1.0,
-    "hyOas": 0.3995,
-    "igOas": 0.3995,
-    "nfci": 1.0
+    "hyOas": 0.3989,
+    "igOas": 0.3989,
+    "nfci": 0.9976
   },
   "correlations": {
     "volatilityScore": {
@@ -144,7 +144,7 @@
       "avgMaxDrawdown20dFwd": -2.3354
     },
     "1-2": {
-      "rows": 462,
+      "rows": 464,
       "rowsWith20dForward": 454,
       "avgSpyRet20dFwd": 0.7632,
       "medianSpyRet20dFwd": 1.6292,
@@ -196,7 +196,7 @@
       "avgMaxDrawdown20dFwd": -2.7246
     },
     "normal": {
-      "rows": 1183,
+      "rows": 1185,
       "rowsWith20dForward": 1164,
       "avgSpyRet20dFwd": 0.6847,
       "medianSpyRet20dFwd": 1.2752,
@@ -228,7 +228,7 @@
       "avgMaxDrawdown20dFwd": -2.6099
     },
     "1": {
-      "rows": 154,
+      "rows": 155,
       "rowsWith20dForward": 147,
       "avgSpyRet20dFwd": 1.3958,
       "medianSpyRet20dFwd": 2.2331,
@@ -238,7 +238,7 @@
       "avgMaxDrawdown20dFwd": -2.7388
     },
     "2": {
-      "rows": 55,
+      "rows": 56,
       "rowsWith20dForward": 54,
       "avgSpyRet20dFwd": 0.9616,
       "medianSpyRet20dFwd": 1.8658,
