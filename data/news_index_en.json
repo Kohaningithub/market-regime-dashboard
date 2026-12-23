@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-22T22:16:41Z",
+  "generatedAt": "2026-12-23T14:25:52Z",
   "entries": [
+    {
+      "id": "2026-12-23_morning",
+      "date": "2026-12-23",
+      "edition": "morning",
+      "title": "December 23, 2026 Morning Investment Brief",
+      "summary": "Monthly PCE cooled while core year-over-year inflation rose; chip-export uncertainty and a sharp oil decline frame holiday-thinned price discovery.",
+      "generatedAt": "2026-12-23T08:40:16-05:00",
+      "path": "data/news-en/2026-12-23_morning.md",
+      "wordCount": 7552,
+      "sourceCount": 30
+    },
     {
       "id": "2026-12-22_close",
       "date": "2026-12-22",
@@ -1918,8 +1929,8 @@
   ],
   "coverage": {
     "start": "2026-07-23",
-    "end": "2026-12-22",
-    "dates": 100,
-    "reports": 174
+    "end": "2026-12-23",
+    "dates": 101,
+    "reports": 175
   }
 }
