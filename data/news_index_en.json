@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-23T14:25:52Z",
+  "generatedAt": "2026-12-23T23:37:34Z",
   "entries": [
+    {
+      "id": "2026-12-23_close",
+      "date": "2026-12-23",
+      "edition": "close",
+      "title": "Close Brief | Chip rebound and cheaper oil offset PCE caution",
+      "summary": "December 23 U.S. close: a semiconductor rebound lifted the major indexes; PCE remained above target, but lower oil and stable yields prevented a full risk-off response.",
+      "generatedAt": "2026-12-23T16:28:30-05:00",
+      "path": "data/news-en/2026-12-23_close.md",
+      "wordCount": 8343,
+      "sourceCount": 30
+    },
     {
       "id": "2026-12-23_morning",
       "date": "2026-12-23",
@@ -1931,6 +1942,6 @@
     "start": "2026-07-23",
     "end": "2026-12-23",
     "dates": 101,
-    "reports": 175
+    "reports": 176
   }
 }
