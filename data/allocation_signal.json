@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T00:46:15Z",
+  "generatedAt": "2026-12-24T19:39:46Z",
   "model": "allocation_signal",
   "method": {
     "summary": "Separate opportunity and risk, then map the market state to ADD / ADD_SMALL / HOLD / REDUCE.",
@@ -86,8 +86,8 @@
     }
   },
   "currentSignal": {
-    "opportunityScore": 29.72,
-    "riskScore": 36.37,
+    "opportunityScore": 24.87,
+    "riskScore": 37.2,
     "action": "REDUCE",
     "stance": "减仓",
     "reason": "信用压力与高波动同步出现，且市场尚未充分出清，历史上后续 20-60 日风险收益较差。",
@@ -97,39 +97,39 @@
       "watch": "等待信用、流动性和波动压力缓和后再恢复风险预算。"
     },
     "components": {
-      "drawdownOpportunity": 15.67,
-      "sentimentOpportunity": 3.06,
+      "drawdownOpportunity": 13.87,
+      "sentimentOpportunity": 0.0,
       "volatilityOpportunity": 0.0,
       "creditStabilityBonus": 11.0,
-      "creditRisk": 18.03,
+      "creditRisk": 18.43,
       "volatilityRisk": 18.18,
       "trendRisk": 0.0,
-      "overheatRisk": 0.16,
+      "overheatRisk": 0.59,
       "dataPenalty": 0
     },
-    "asOf": "2026-12-23",
-    "generatedAt": "2026-12-24T00:46:08Z",
+    "asOf": "2026-12-24",
+    "generatedAt": "2026-12-24T19:39:46Z",
     "pressureScores": {
       "volatility": 0,
       "credit": 1,
-      "sentiment": 1
+      "sentiment": 0
     },
     "marketState": "normal",
     "keyInputs": {
-      "vix": 15.68,
-      "vixChange5d": -8.09,
-      "move": 85.05,
-      "spyDrawdown": -5.42,
-      "qqqDrawdown": -10.69,
-      "fearGreed": 49.0,
-      "aaiiBearish": 40.2,
-      "putCall": 0.57,
+      "vix": 14.82,
+      "vixChange5d": -5.56,
+      "move": 82.73,
+      "spyDrawdown": -4.68,
+      "qqqDrawdown": -10.22,
+      "fearGreed": 54.0,
+      "aaiiBearish": 33.2,
+      "putCall": 0.53,
       "creditScore": 1,
-      "hyOas": 3.58,
-      "igOas": 0.97,
+      "hyOas": 3.55,
+      "igOas": 0.96,
       "nfci": -0.44,
-      "dxyChange20d": 2.45,
-      "kreRel20d": -14.02,
+      "dxyChange20d": 2.31,
+      "kreRel20d": -14.29,
       "spyRealizedVol20dTrailing": 30.5255
     }
   },
