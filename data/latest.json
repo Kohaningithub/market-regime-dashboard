@@ -1,30 +1,30 @@
 {
-  "generatedAt": "2026-12-23T19:42:08Z",
+  "generatedAt": "2026-12-24T00:46:08Z",
   "asOf": "2026-12-23",
   "mode": "live",
   "values": {
-    "vix": 15.85,
-    "vixChange5d": -9.55,
-    "move": 85.09,
-    "spyDrawdown": -5.62,
-    "qqqDrawdown": -10.99,
-    "rspSpyRel60d": 7.41,
-    "hygRet20d": 0.6,
-    "jnkRet20d": -0.05,
+    "vix": 15.68,
+    "vixChange5d": -8.09,
+    "move": 85.05,
+    "spyDrawdown": -5.42,
+    "qqqDrawdown": -10.69,
+    "rspSpyRel60d": 7.36,
+    "hygRet20d": 0.77,
+    "jnkRet20d": 0.76,
     "hyOas": 3.58,
     "hyOasChange20d": -14.0,
     "igOas": 0.97,
     "igOasChange20d": -1.0,
-    "dxyChange20d": 1.96,
+    "dxyChange20d": 2.45,
     "tenYYield": 5.02,
     "tenYChange20d": 10.0,
-    "realTenY": 2.87,
-    "realTenYChange20d": 10.0,
+    "realTenY": 2.86,
+    "realTenYChange20d": 7.0,
     "nfci": -0.44,
-    "kreRel20d": -13.35,
+    "kreRel20d": -14.02,
     "aaiiBearish": 40.2,
     "putCall": 0.57,
-    "fearGreed": 50.0
+    "fearGreed": 49.0
   },
   "scores": {
     "volatility": 0,
@@ -105,22 +105,22 @@
       "status": "ok"
     },
     "tenYYield": {
-      "asOf": "2026-12-21",
+      "asOf": "2026-12-22",
       "source": "FRED DGS10",
       "status": "ok"
     },
     "tenYChange20d": {
-      "asOf": "2026-12-21",
+      "asOf": "2026-12-22",
       "source": "FRED DGS10",
       "status": "ok"
     },
     "realTenY": {
-      "asOf": "2026-12-21",
+      "asOf": "2026-12-22",
       "source": "FRED DFII10",
       "status": "ok"
     },
     "realTenYChange20d": {
-      "asOf": "2026-12-21",
+      "asOf": "2026-12-22",
       "source": "FRED DFII10",
       "status": "ok"
     },
@@ -140,13 +140,13 @@
       "status": "ok"
     },
     "putCall": {
-      "asOf": "2026-12-23",
+      "asOf": "2026-12-24",
       "source": "Cboe Daily Market Statistics",
       "status": "ok",
       "note": "Current daily equity put/call ratio; public Cboe history endpoint currently stops at 2019."
     },
     "fearGreed": {
-      "asOf": "2026-12-23T19:38:38+00:00",
+      "asOf": "2026-12-23T23:59:41+00:00",
       "source": "CNN Fear & Greed Index",
       "status": "ok"
     }
