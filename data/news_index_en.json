@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-23T23:37:34Z",
+  "generatedAt": "2026-12-24T14:23:57Z",
   "entries": [
+    {
+      "id": "2026-12-24_morning",
+      "date": "2026-12-24",
+      "edition": "morning",
+      "title": "December 24, 2026 Morning Investment Brief",
+      "summary": "A six-month U.S.–China truce extension and lower oil support a modest premarket bid, but semiconductor-policy uncertainty and a 1 p.m. ET close make price signals fragile.",
+      "generatedAt": "2026-12-24T08:42:00-05:00",
+      "path": "data/news-en/2026-12-24_morning.md",
+      "wordCount": 7717,
+      "sourceCount": 27
+    },
     {
       "id": "2026-12-23_close",
       "date": "2026-12-23",
@@ -1940,8 +1951,8 @@
   ],
   "coverage": {
     "start": "2026-07-23",
-    "end": "2026-12-23",
-    "dates": 101,
-    "reports": 176
+    "end": "2026-12-24",
+    "dates": 102,
+    "reports": 177
   }
 }
