@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T00:41:36Z",
+  "generatedAt": "2026-12-25T19:27:28Z",
   "asOf": "2026-12-24",
   "mode": "live",
   "values": {
@@ -23,7 +23,7 @@
     "nfci": -0.44,
     "kreRel20d": -14.29,
     "aaiiBearish": 33.2,
-    "putCall": 0.53,
+    "putCall": 0.44,
     "fearGreed": 54.0
   },
   "scores": {
