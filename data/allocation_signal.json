@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T19:39:46Z",
+  "generatedAt": "2026-12-25T00:41:44Z",
   "model": "allocation_signal",
   "method": {
     "summary": "Separate opportunity and risk, then map the market state to ADD / ADD_SMALL / HOLD / REDUCE.",
@@ -108,7 +108,7 @@
       "dataPenalty": 0
     },
     "asOf": "2026-12-24",
-    "generatedAt": "2026-12-24T19:39:46Z",
+    "generatedAt": "2026-12-25T00:41:36Z",
     "pressureScores": {
       "volatility": 0,
       "credit": 1,
@@ -157,10 +157,10 @@
       "avgMaxDrawdown20dFwd": -3.9756
     },
     "HOLD": {
-      "rows": 1063,
+      "rows": 1064,
       "usableRows": 1013,
       "avgOpportunityScore": 28.97,
-      "avgRiskScore": 11.39,
+      "avgRiskScore": 11.4,
       "avgSpyRet20dFwd": 0.8453,
       "winRate20d": 0.6584,
       "avgSpyRet60dFwd": 3.0292,

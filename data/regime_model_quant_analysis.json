@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-24T00:46:12Z",
+  "generatedAt": "2026-12-25T00:41:40Z",
   "method": {
     "selected": "Score-bucket event study with bootstrap confidence bands, Spearman rank correlation, and 252-trading-day rolling stability checks",
     "reason": "The regime model is ordinal and threshold-based; this keeps the analysis interpretable and avoids overfitting a small, overlapping forward-return sample.",
     "primaryTarget": "SPY forward return, realized volatility, and max drawdown over 5/10/20/60 trading days"
   },
   "meta": {
-    "rows": 1257,
+    "rows": 1258,
     "startDate": "2021-12-21",
-    "endDate": "2026-12-23",
+    "endDate": "2026-12-24",
     "latestScore": 1,
     "latestRegime": "normal",
     "latestCompleteness": 0.9333,
-    "avgCompleteness": 0.7585,
+    "avgCompleteness": 0.7586,
     "putCallMissingShare": 1.0,
-    "oasMissingShare": 0.3986
+    "oasMissingShare": 0.3983
   },
   "headline": {
     "scoreTotalReturn20Spearman": 0.1354,
@@ -86,12 +86,12 @@
       }
     },
     "1-2": {
-      "rows": 465,
-      "avgScore": 1.3376,
-      "avgCompleteness": 0.7904,
+      "rows": 466,
+      "avgScore": 1.3369,
+      "avgCompleteness": 0.7907,
       "horizons": {
         "5": {
-          "rows": 465,
+          "rows": 466,
           "usableRows": 461,
           "avgReturn": 0.2271,
           "medianReturn": 0.4478,
@@ -104,7 +104,7 @@
           "tailDrawdownP10": -6.6791
         },
         "10": {
-          "rows": 465,
+          "rows": 466,
           "usableRows": 458,
           "avgReturn": 0.3961,
           "medianReturn": 0.7682,
@@ -117,7 +117,7 @@
           "tailDrawdownP10": -6.6791
         },
         "20": {
-          "rows": 465,
+          "rows": 466,
           "usableRows": 454,
           "avgReturn": 0.7632,
           "medianReturn": 1.6292,
@@ -130,7 +130,7 @@
           "tailDrawdownP10": -6.6791
         },
         "60": {
-          "rows": 465,
+          "rows": 466,
           "usableRows": 423,
           "avgReturn": 2.8418,
           "medianReturn": 3.8366,
@@ -266,12 +266,12 @@
   "regimeAnalysis": {
     "normal": {
       "label": "Normal",
-      "rows": 1186,
-      "avgScore": 1.753,
-      "avgCompleteness": 0.7653,
+      "rows": 1187,
+      "avgScore": 1.7523,
+      "avgCompleteness": 0.7654,
       "horizons": {
         "5": {
-          "rows": 1186,
+          "rows": 1187,
           "usableRows": 1178,
           "avgReturn": 0.1699,
           "medianReturn": 0.3448,
@@ -284,7 +284,7 @@
           "tailDrawdownP10": -7.6211
         },
         "10": {
-          "rows": 1186,
+          "rows": 1187,
           "usableRows": 1173,
           "avgReturn": 0.3497,
           "medianReturn": 0.6498,
@@ -297,7 +297,7 @@
           "tailDrawdownP10": -7.6211
         },
         "20": {
-          "rows": 1186,
+          "rows": 1187,
           "usableRows": 1164,
           "avgReturn": 0.6847,
           "medianReturn": 1.2752,
@@ -310,7 +310,7 @@
           "tailDrawdownP10": -7.6211
         },
         "60": {
-          "rows": 1186,
+          "rows": 1187,
           "usableRows": 1124,
           "avgReturn": 3.041,
           "medianReturn": 3.7769,
@@ -517,7 +517,7 @@
     },
     {
       "score": 1,
-      "rows": 308,
+      "rows": 309,
       "avgReturn20": 0.9172,
       "medianReturn20": 1.6165,
       "winRate20": 0.6832,
@@ -6779,6 +6779,12 @@
       "return20": 0.1413,
       "vol20": 0.3878,
       "completeness": 0.8678
+    },
+    {
+      "date": "2026-12-24",
+      "return20": 0.1422,
+      "vol20": 0.3858,
+      "completeness": 0.868
     }
   ],
   "timeSeries": [
@@ -23113,6 +23119,19 @@
     {
       "date": "2026-12-23",
       "spyClose": 734.44,
+      "scoreTotal": 1,
+      "volatilityScore": 0,
+      "creditScore": 1,
+      "sentimentScore": 0,
+      "regime": "normal",
+      "scoreInputCompleteness": 0.9333,
+      "spyRet20dFwd": null,
+      "spyRealizedVol20dFwd": null,
+      "spyMaxDrawdown20dFwd": null
+    },
+    {
+      "date": "2026-12-24",
+      "spyClose": 740.23,
       "scoreTotal": 1,
       "volatilityScore": 0,
       "creditScore": 1,

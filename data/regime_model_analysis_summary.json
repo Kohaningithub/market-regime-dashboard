@@ -1,63 +1,63 @@
 {
-  "generatedAt": "2026-12-24T00:46:12Z",
+  "generatedAt": "2026-12-25T00:41:39Z",
   "startDate": "2021-12-21",
-  "endDate": "2026-12-24",
-  "rows": 1257,
+  "endDate": "2026-12-25",
+  "rows": 1258,
   "sourceStatus": [
     {
       "name": "vix",
       "status": "ok",
-      "detail": "Yahoo Finance ^VIX: 2025-10-20 to 2026-12-23"
+      "detail": "Yahoo Finance ^VIX: 2025-10-20 to 2026-12-24"
     },
     {
       "name": "move",
       "status": "ok",
-      "detail": "Yahoo Finance ^MOVE: 2025-10-20 to 2026-12-23"
+      "detail": "Yahoo Finance ^MOVE: 2025-10-20 to 2026-12-24"
     },
     {
       "name": "spy",
       "status": "ok",
-      "detail": "Yahoo Finance SPY: 2025-10-20 to 2026-12-23"
+      "detail": "Yahoo Finance SPY: 2025-10-20 to 2026-12-24"
     },
     {
       "name": "qqq",
       "status": "ok",
-      "detail": "Yahoo Finance QQQ: 2025-10-20 to 2026-12-23"
+      "detail": "Yahoo Finance QQQ: 2025-10-20 to 2026-12-24"
     },
     {
       "name": "hyg",
       "status": "ok",
-      "detail": "Yahoo Finance HYG: 2025-10-20 to 2026-12-23"
+      "detail": "Yahoo Finance HYG: 2025-10-20 to 2026-12-24"
     },
     {
       "name": "jnk",
       "status": "ok",
-      "detail": "Yahoo Finance JNK: 2025-10-20 to 2026-12-23"
+      "detail": "Yahoo Finance JNK: 2025-10-20 to 2026-12-24"
     },
     {
       "name": "kre",
       "status": "ok",
-      "detail": "Yahoo Finance KRE: 2025-10-20 to 2026-12-23"
+      "detail": "Yahoo Finance KRE: 2025-10-20 to 2026-12-24"
     },
     {
       "name": "rsp",
       "status": "ok",
-      "detail": "Yahoo Finance RSP: 2025-10-20 to 2026-12-23"
+      "detail": "Yahoo Finance RSP: 2025-10-20 to 2026-12-24"
     },
     {
       "name": "dxy",
       "status": "ok",
-      "detail": "Yahoo Finance DX-Y.NYB: 2025-10-20 to 2026-12-23"
+      "detail": "Yahoo Finance DX-Y.NYB: 2025-10-20 to 2026-12-24"
     },
     {
       "name": "hyOas",
       "status": "ok",
-      "detail": "FRED BAMLH0A0HYM2: 2025-10-20 to 2026-12-22"
+      "detail": "FRED BAMLH0A0HYM2: 2025-10-20 to 2026-12-23"
     },
     {
       "name": "igOas",
       "status": "ok",
-      "detail": "FRED BAMLC0A0CM: 2025-10-20 to 2026-12-22"
+      "detail": "FRED BAMLC0A0CM: 2025-10-20 to 2026-12-23"
     },
     {
       "name": "tenYYield",
@@ -94,9 +94,9 @@
     "fearGreed": 0.0,
     "aaiiBearish": 0.0,
     "putCall": 1.0,
-    "hyOas": 0.3986,
-    "igOas": 0.3986,
-    "nfci": 0.9968
+    "hyOas": 0.3983,
+    "igOas": 0.3983,
+    "nfci": 0.996
   },
   "correlations": {
     "volatilityScore": {
@@ -144,7 +144,7 @@
       "avgMaxDrawdown20dFwd": -2.3354
     },
     "1-2": {
-      "rows": 465,
+      "rows": 466,
       "rowsWith20dForward": 454,
       "avgSpyRet20dFwd": 0.7632,
       "medianSpyRet20dFwd": 1.6292,
@@ -196,7 +196,7 @@
       "avgMaxDrawdown20dFwd": -2.7246
     },
     "normal": {
-      "rows": 1186,
+      "rows": 1187,
       "rowsWith20dForward": 1164,
       "avgSpyRet20dFwd": 0.6847,
       "medianSpyRet20dFwd": 1.2752,
@@ -228,7 +228,7 @@
       "avgMaxDrawdown20dFwd": -2.6099
     },
     "1": {
-      "rows": 156,
+      "rows": 157,
       "rowsWith20dForward": 147,
       "avgSpyRet20dFwd": 1.3958,
       "medianSpyRet20dFwd": 2.2331,
