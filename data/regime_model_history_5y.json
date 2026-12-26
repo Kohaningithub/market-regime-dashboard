@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-25T00:41:39Z",
+  "generatedAt": "2026-12-26T00:32:52Z",
   "startDate": "2021-12-21",
-  "endDate": "2026-12-25",
+  "endDate": "2026-12-26",
   "rows": 1258,
   "records": [
     {
@@ -70398,11 +70398,11 @@
     },
     {
       "date": "2026-12-24",
-      "move": 82.7331,
+      "move": 82.73,
       "qqqClose": 680.84,
       "vix": 14.82,
       "spyClose": 740.23,
-      "dxyClose": 106.064,
+      "dxyClose": 106.06,
       "jnkClose": 91.46,
       "hygClose": 76.37,
       "kreClose": 61.54,
@@ -70422,7 +70422,7 @@
       "jnkRet20d": 0.9261,
       "hyOasChange20d": -22.0,
       "igOasChange20d": -3.0,
-      "dxyChange20d": 2.3093,
+      "dxyChange20d": 2.3054,
       "tenYChange20d": 17.0,
       "realTenYChange20d": 13.0,
       "kreRel20d": -14.2892,

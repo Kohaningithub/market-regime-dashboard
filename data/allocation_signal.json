@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T19:27:28Z",
+  "generatedAt": "2026-12-26T00:32:55Z",
   "model": "allocation_signal",
   "method": {
     "summary": "Separate opportunity and risk, then map the market state to ADD / ADD_SMALL / HOLD / REDUCE.",
@@ -108,7 +108,7 @@
       "dataPenalty": 0
     },
     "asOf": "2026-12-24",
-    "generatedAt": "2026-12-25T19:27:28Z",
+    "generatedAt": "2026-12-26T00:32:49Z",
     "pressureScores": {
       "volatility": 0,
       "credit": 1,
