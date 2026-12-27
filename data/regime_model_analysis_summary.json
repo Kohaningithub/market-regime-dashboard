@@ -1,78 +1,78 @@
 {
-  "generatedAt": "2026-12-26T00:32:53Z",
-  "startDate": "2021-12-21",
-  "endDate": "2026-12-26",
-  "rows": 1258,
+  "generatedAt": "2026-12-27T16:58:02Z",
+  "startDate": "2021-12-28",
+  "endDate": "2026-12-27",
+  "rows": 1254,
   "sourceStatus": [
     {
       "name": "vix",
       "status": "ok",
-      "detail": "Yahoo Finance ^VIX: 2025-10-20 to 2026-12-24"
+      "detail": "Yahoo Finance ^VIX: 2020-10-26 to 2026-12-24"
     },
     {
       "name": "move",
       "status": "ok",
-      "detail": "Yahoo Finance ^MOVE: 2025-10-20 to 2026-12-24"
+      "detail": "Yahoo Finance ^MOVE: 2020-10-26 to 2026-12-24"
     },
     {
       "name": "spy",
       "status": "ok",
-      "detail": "Yahoo Finance SPY: 2025-10-20 to 2026-12-24"
+      "detail": "Yahoo Finance SPY: 2020-10-26 to 2026-12-24"
     },
     {
       "name": "qqq",
       "status": "ok",
-      "detail": "Yahoo Finance QQQ: 2025-10-20 to 2026-12-24"
+      "detail": "Yahoo Finance QQQ: 2020-10-26 to 2026-12-24"
     },
     {
       "name": "hyg",
       "status": "ok",
-      "detail": "Yahoo Finance HYG: 2025-10-20 to 2026-12-24"
+      "detail": "Yahoo Finance HYG: 2020-10-26 to 2026-12-24"
     },
     {
       "name": "jnk",
       "status": "ok",
-      "detail": "Yahoo Finance JNK: 2025-10-20 to 2026-12-24"
+      "detail": "Yahoo Finance JNK: 2020-10-26 to 2026-12-24"
     },
     {
       "name": "kre",
       "status": "ok",
-      "detail": "Yahoo Finance KRE: 2025-10-20 to 2026-12-24"
+      "detail": "Yahoo Finance KRE: 2020-10-26 to 2026-12-24"
     },
     {
       "name": "rsp",
       "status": "ok",
-      "detail": "Yahoo Finance RSP: 2025-10-20 to 2026-12-24"
+      "detail": "Yahoo Finance RSP: 2020-10-26 to 2026-12-24"
     },
     {
       "name": "dxy",
       "status": "ok",
-      "detail": "Yahoo Finance DX-Y.NYB: 2025-10-20 to 2026-12-24"
+      "detail": "Yahoo Finance DX-Y.NYB: 2020-10-26 to 2026-12-24"
     },
     {
       "name": "hyOas",
       "status": "ok",
-      "detail": "FRED BAMLH0A0HYM2: 2025-10-20 to 2026-12-23"
+      "detail": "FRED BAMLH0A0HYM2: 2023-12-26 to 2026-12-23"
     },
     {
       "name": "igOas",
       "status": "ok",
-      "detail": "FRED BAMLC0A0CM: 2025-10-20 to 2026-12-23"
+      "detail": "FRED BAMLC0A0CM: 2023-12-26 to 2026-12-23"
     },
     {
       "name": "tenYYield",
       "status": "ok",
-      "detail": "FRED DGS10: 2025-10-20 to 2026-12-22"
+      "detail": "FRED DGS10: 2020-10-26 to 2026-12-22"
     },
     {
       "name": "realTenY",
       "status": "ok",
-      "detail": "FRED DFII10: 2025-10-20 to 2026-12-22"
+      "detail": "FRED DFII10: 2020-10-26 to 2026-12-22"
     },
     {
       "name": "nfci",
       "status": "ok",
-      "detail": "FRED NFCI: 2025-10-24 to 2026-12-18"
+      "detail": "FRED NFCI: 2020-10-30 to 2026-12-18"
     },
     {
       "name": "aaiiBearish",
@@ -94,84 +94,84 @@
     "fearGreed": 0.0,
     "aaiiBearish": 0.0,
     "putCall": 1.0,
-    "hyOas": 0.3983,
-    "igOas": 0.3983,
-    "nfci": 0.996
+    "hyOas": 0.3995,
+    "igOas": 0.3995,
+    "nfci": 0.0
   },
   "correlations": {
     "volatilityScore": {
-      "spyRet5dFwd": 0.1228,
-      "spyRet10dFwd": 0.1382,
-      "spyRet20dFwd": 0.1628,
-      "spyRet60dFwd": 0.1109,
-      "spyRealizedVol20dFwd": 0.5092,
-      "spyMaxDrawdown20dFwd": -0.0887
+      "spyRet5dFwd": 0.1253,
+      "spyRet10dFwd": 0.1397,
+      "spyRet20dFwd": 0.1641,
+      "spyRet60dFwd": 0.1114,
+      "spyRealizedVol20dFwd": 0.511,
+      "spyMaxDrawdown20dFwd": -0.0898
     },
     "creditScore": {
-      "spyRet5dFwd": 0.0063,
-      "spyRet10dFwd": 0.0062,
-      "spyRet20dFwd": 0.0566,
-      "spyRet60dFwd": 0.0433,
-      "spyRealizedVol20dFwd": 0.2782,
-      "spyMaxDrawdown20dFwd": -0.0493
+      "spyRet5dFwd": 0.0149,
+      "spyRet10dFwd": 0.0051,
+      "spyRet20dFwd": 0.0539,
+      "spyRet60dFwd": 0.0432,
+      "spyRealizedVol20dFwd": 0.2765,
+      "spyMaxDrawdown20dFwd": -0.0507
     },
     "sentimentScore": {
-      "spyRet5dFwd": 0.0816,
+      "spyRet5dFwd": 0.0825,
       "spyRet10dFwd": 0.0881,
-      "spyRet20dFwd": 0.1603,
-      "spyRet60dFwd": 0.1743,
-      "spyRealizedVol20dFwd": 0.5327,
-      "spyMaxDrawdown20dFwd": -0.1494
+      "spyRet20dFwd": 0.1597,
+      "spyRet60dFwd": 0.1729,
+      "spyRealizedVol20dFwd": 0.5336,
+      "spyMaxDrawdown20dFwd": -0.1527
     },
     "scoreTotal": {
-      "spyRet5dFwd": 0.094,
-      "spyRet10dFwd": 0.1036,
-      "spyRet20dFwd": 0.1642,
-      "spyRet60dFwd": 0.1451,
-      "spyRealizedVol20dFwd": 0.5587,
-      "spyMaxDrawdown20dFwd": -0.1256
+      "spyRet5dFwd": 0.098,
+      "spyRet10dFwd": 0.104,
+      "spyRet20dFwd": 0.1639,
+      "spyRet60dFwd": 0.1445,
+      "spyRealizedVol20dFwd": 0.5602,
+      "spyMaxDrawdown20dFwd": -0.1283
     }
   },
   "byScoreBucket": {
     "0": {
-      "rows": 412,
-      "rowsWith20dForward": 411,
-      "avgSpyRet20dFwd": 0.4113,
-      "medianSpyRet20dFwd": 0.969,
-      "winRate20dFwd": 0.5937,
-      "avgSpyRet60dFwd": 2.4475,
-      "avgRealizedVol20dFwd": 12.3596,
-      "avgMaxDrawdown20dFwd": -2.3354
+      "rows": 410,
+      "rowsWith20dForward": 409,
+      "avgSpyRet20dFwd": 0.4512,
+      "medianSpyRet20dFwd": 0.9696,
+      "winRate20dFwd": 0.5966,
+      "avgSpyRet60dFwd": 2.4862,
+      "avgRealizedVol20dFwd": 12.3505,
+      "avgMaxDrawdown20dFwd": -2.3079
     },
     "1-2": {
-      "rows": 466,
-      "rowsWith20dForward": 454,
-      "avgSpyRet20dFwd": 0.7632,
-      "medianSpyRet20dFwd": 1.6292,
-      "winRate20dFwd": 0.674,
-      "avgSpyRet60dFwd": 2.8418,
-      "avgRealizedVol20dFwd": 13.8402,
-      "avgMaxDrawdown20dFwd": -2.2995
+      "rows": 464,
+      "rowsWith20dForward": 452,
+      "avgSpyRet20dFwd": 0.7885,
+      "medianSpyRet20dFwd": 1.6385,
+      "winRate20dFwd": 0.677,
+      "avgSpyRet60dFwd": 2.8116,
+      "avgRealizedVol20dFwd": 13.8366,
+      "avgMaxDrawdown20dFwd": -2.2878
     },
     "3-4": {
       "rows": 171,
-      "rowsWith20dForward": 165,
-      "avgSpyRet20dFwd": 0.6436,
-      "medianSpyRet20dFwd": 0.8407,
-      "winRate20dFwd": 0.5818,
+      "rowsWith20dForward": 166,
+      "avgSpyRet20dFwd": 0.6615,
+      "medianSpyRet20dFwd": 0.8953,
+      "winRate20dFwd": 0.5843,
       "avgSpyRet60dFwd": 3.4071,
-      "avgRealizedVol20dFwd": 20.159,
-      "avgMaxDrawdown20dFwd": -3.5091
+      "avgRealizedVol20dFwd": 20.1652,
+      "avgMaxDrawdown20dFwd": -3.5116
     },
     "5+": {
       "rows": 209,
-      "rowsWith20dForward": 204,
-      "avgSpyRet20dFwd": 2.332,
-      "medianSpyRet20dFwd": 3.8183,
-      "winRate20dFwd": 0.6471,
+      "rowsWith20dForward": 207,
+      "avgSpyRet20dFwd": 2.347,
+      "medianSpyRet20dFwd": 3.8179,
+      "winRate20dFwd": 0.6522,
       "avgSpyRet60dFwd": 5.032,
-      "avgRealizedVol20dFwd": 23.9117,
-      "avgMaxDrawdown20dFwd": -3.5221
+      "avgRealizedVol20dFwd": 23.8967,
+      "avgMaxDrawdown20dFwd": -3.5148
     }
   },
   "byRegime": {
@@ -179,7 +179,7 @@
       "rows": 9,
       "rowsWith20dForward": 9,
       "avgSpyRet20dFwd": 4.2274,
-      "medianSpyRet20dFwd": 5.9276,
+      "medianSpyRet20dFwd": 5.9277,
       "winRate20dFwd": 0.8889,
       "avgSpyRet60dFwd": 0.784,
       "avgRealizedVol20dFwd": 23.9128,
@@ -187,23 +187,23 @@
     },
     "extreme": {
       "rows": 29,
-      "rowsWith20dForward": 28,
-      "avgSpyRet20dFwd": 4.656,
-      "medianSpyRet20dFwd": 5.137,
-      "winRate20dFwd": 0.7857,
+      "rowsWith20dForward": 29,
+      "avgSpyRet20dFwd": 4.7156,
+      "medianSpyRet20dFwd": 5.3463,
+      "winRate20dFwd": 0.7931,
       "avgSpyRet60dFwd": 8.1627,
-      "avgRealizedVol20dFwd": 26.5986,
-      "avgMaxDrawdown20dFwd": -2.7246
+      "avgRealizedVol20dFwd": 26.593,
+      "avgMaxDrawdown20dFwd": -2.6368
     },
     "normal": {
-      "rows": 1187,
-      "rowsWith20dForward": 1164,
-      "avgSpyRet20dFwd": 0.6847,
-      "medianSpyRet20dFwd": 1.2752,
-      "winRate20dFwd": 0.6211,
-      "avgSpyRet60dFwd": 3.041,
-      "avgRealizedVol20dFwd": 15.2891,
-      "avgMaxDrawdown20dFwd": -2.6848
+      "rows": 1183,
+      "rowsWith20dForward": 1163,
+      "avgSpyRet20dFwd": 0.7134,
+      "medianSpyRet20dFwd": 1.2887,
+      "winRate20dFwd": 0.6242,
+      "avgSpyRet60dFwd": 3.0443,
+      "avgRealizedVol20dFwd": 15.3071,
+      "avgMaxDrawdown20dFwd": -2.676
     },
     "panic": {
       "rows": 33,
@@ -218,14 +218,14 @@
   },
   "byCreditScore": {
     "0": {
-      "rows": 1005,
+      "rows": 1001,
       "rowsWith20dForward": 993,
-      "avgSpyRet20dFwd": 0.7855,
-      "medianSpyRet20dFwd": 1.2669,
-      "winRate20dFwd": 0.6213,
-      "avgSpyRet60dFwd": 2.9852,
-      "avgRealizedVol20dFwd": 15.1188,
-      "avgMaxDrawdown20dFwd": -2.6099
+      "avgSpyRet20dFwd": 0.8249,
+      "medianSpyRet20dFwd": 1.2855,
+      "winRate20dFwd": 0.6254,
+      "avgSpyRet60dFwd": 2.989,
+      "avgRealizedVol20dFwd": 15.1511,
+      "avgMaxDrawdown20dFwd": -2.597
     },
     "1": {
       "rows": 157,
@@ -234,7 +234,7 @@
       "medianSpyRet20dFwd": 2.2331,
       "winRate20dFwd": 0.6939,
       "avgSpyRet60dFwd": 3.2879,
-      "avgRealizedVol20dFwd": 16.306,
+      "avgRealizedVol20dFwd": 16.3059,
       "avgMaxDrawdown20dFwd": -2.7388
     },
     "2": {
@@ -243,7 +243,7 @@
       "avgSpyRet20dFwd": 0.9616,
       "medianSpyRet20dFwd": 1.8658,
       "winRate20dFwd": 0.6296,
-      "avgSpyRet60dFwd": 6.0785,
+      "avgSpyRet60dFwd": 6.0786,
       "avgRealizedVol20dFwd": 20.0147,
       "avgMaxDrawdown20dFwd": -2.9518
     },
@@ -255,7 +255,7 @@
       "winRate20dFwd": 0.5455,
       "avgSpyRet60dFwd": 2.5124,
       "avgRealizedVol20dFwd": 26.9024,
-      "avgMaxDrawdown20dFwd": -4.6766
+      "avgMaxDrawdown20dFwd": -4.6767
     },
     "4": {
       "rows": 8,
@@ -273,7 +273,7 @@
       "avgSpyRet20dFwd": 4.8836,
       "medianSpyRet20dFwd": 6.3463,
       "winRate20dFwd": 0.9,
-      "avgSpyRet60dFwd": 3.1404,
+      "avgSpyRet60dFwd": 3.1405,
       "avgRealizedVol20dFwd": 25.9816,
       "avgMaxDrawdown20dFwd": -2.2531
     }
