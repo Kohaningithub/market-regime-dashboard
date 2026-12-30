@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-24T14:23:54Z",
+  "generatedAt": "2026-12-30T15:17:43Z",
   "entries": [
+    {
+      "id": "2026-12-29_morning",
+      "date": "2026-12-29",
+      "edition": "morning",
+      "title": "2026年12月29日投资动态早盘简报（回顾）",
+      "summary": "盘前科技股偏弱、收益率上行与住房降温并存，需区分地缘事件和指数调整带来的个股反应。",
+      "generatedAt": "2026-12-30T03:08:40-05:00",
+      "path": "data/news/2026-12-29_morning.md",
+      "wordCount": 2575,
+      "sourceCount": 11
+    },
     {
       "id": "2026-12-24_morning",
       "date": "2026-12-24",
@@ -1951,8 +1962,8 @@
   ],
   "coverage": {
     "start": "2026-07-23",
-    "end": "2026-12-24",
-    "dates": 102,
-    "reports": 177
+    "end": "2026-12-29",
+    "dates": 103,
+    "reports": 178
   }
 }

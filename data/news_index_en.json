@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-24T14:23:57Z",
+  "generatedAt": "2026-12-30T15:17:46Z",
   "entries": [
+    {
+      "id": "2026-12-29_morning",
+      "date": "2026-12-29",
+      "edition": "morning",
+      "title": "December 29, 2026 Morning Investment Brief (Retrospective)",
+      "summary": "A weaker technology premarket, higher yields and softer housing data frame a cautious morning; distinguish index effects from fundamentals.",
+      "generatedAt": "2026-12-30T03:08:40-05:00",
+      "path": "data/news-en/2026-12-29_morning.md",
+      "wordCount": 7469,
+      "sourceCount": 11
+    },
     {
       "id": "2026-12-24_morning",
       "date": "2026-12-24",
@@ -1951,8 +1962,8 @@
   ],
   "coverage": {
     "start": "2026-07-23",
-    "end": "2026-12-24",
-    "dates": 102,
-    "reports": 177
+    "end": "2026-12-29",
+    "dates": 103,
+    "reports": 178
   }
 }
