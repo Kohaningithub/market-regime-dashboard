@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T20:25:57Z",
+  "generatedAt": "2026-12-31T01:17:46Z",
   "model": "allocation_signal",
   "method": {
     "summary": "Separate opportunity and risk, then map the market state to ADD / ADD_SMALL / HOLD / REDUCE.",
@@ -86,8 +86,8 @@
     }
   },
   "currentSignal": {
-    "opportunityScore": 28.63,
-    "riskScore": 21.36,
+    "opportunityScore": 26.28,
+    "riskScore": 22.68,
     "action": "HOLD",
     "stance": "维持",
     "reason": "缺少高胜率加仓窗口，也没有足够强的减仓信号。",
@@ -97,18 +97,18 @@
       "watch": "观察回撤是否加深、恐慌是否升温，以及信用压力是否扩散。"
     },
     "components": {
-      "drawdownOpportunity": 17.58,
+      "drawdownOpportunity": 15.28,
       "sentimentOpportunity": 0.0,
-      "volatilityOpportunity": 0.05,
+      "volatilityOpportunity": 0.0,
       "creditStabilityBonus": 11.0,
-      "creditRisk": 13.5,
+      "creditRisk": 14.82,
       "volatilityRisk": 7.86,
       "trendRisk": 0.0,
       "overheatRisk": 0.0,
       "dataPenalty": 0
     },
-    "asOf": "2026-12-30",
-    "generatedAt": "2026-12-30T20:25:56Z",
+    "asOf": "2026-12-29",
+    "generatedAt": "2026-12-31T01:17:39Z",
     "pressureScores": {
       "volatility": 0,
       "credit": 1,
@@ -116,20 +116,20 @@
     },
     "marketState": "normal",
     "keyInputs": {
-      "vix": 17.43,
-      "vixChange5d": 0.08,
-      "move": 89.71,
-      "spyDrawdown": -6.11,
-      "qqqDrawdown": -11.83,
-      "fearGreed": 43.0,
+      "vix": 16.82,
+      "vixChange5d": -0.53,
+      "move": 88.64,
+      "spyDrawdown": -5.19,
+      "qqqDrawdown": -11.03,
+      "fearGreed": 44.0,
       "aaiiBearish": 33.2,
       "putCall": 0.6,
       "creditScore": 1,
       "hyOas": 3.51,
       "igOas": 0.96,
       "nfci": -0.46,
-      "dxyChange20d": 2.14,
-      "kreRel20d": -11.0,
+      "dxyChange20d": 2.16,
+      "kreRel20d": -11.88,
       "spyRealizedVol20dTrailing": 21.1497
     }
   },
@@ -157,10 +157,10 @@
       "avgMaxDrawdown20dFwd": -4.0332
     },
     "HOLD": {
-      "rows": 1059,
+      "rows": 1060,
       "usableRows": 1013,
-      "avgOpportunityScore": 28.98,
-      "avgRiskScore": 10.75,
+      "avgOpportunityScore": 28.97,
+      "avgRiskScore": 10.76,
       "avgSpyRet20dFwd": 0.8667,
       "winRate20d": 0.6604,
       "avgSpyRet60dFwd": 3.0187,
