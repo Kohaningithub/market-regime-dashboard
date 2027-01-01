@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-30T15:17:46Z",
+  "generatedAt": "2026-12-31T15:13:18Z",
   "entries": [
+    {
+      "id": "2026-12-30_morning",
+      "date": "2026-12-30",
+      "edition": "morning",
+      "title": "December 30, 2026 Morning Investment Brief — retrospective",
+      "summary": "High yields, AI security concerns and falling oil compete as investors await inventories and Fed minutes.",
+      "generatedAt": "2026-12-30T21:17:08-05:00",
+      "path": "data/news-en/2026-12-30_morning.md",
+      "wordCount": 7341,
+      "sourceCount": 14
+    },
     {
       "id": "2026-12-29_morning",
       "date": "2026-12-29",
@@ -1962,8 +1973,8 @@
   ],
   "coverage": {
     "start": "2026-07-23",
-    "end": "2026-12-29",
-    "dates": 103,
-    "reports": 178
+    "end": "2026-12-30",
+    "dates": 104,
+    "reports": 179
   }
 }
