@@ -1,29 +1,29 @@
 {
-  "generatedAt": "2027-01-01T01:38:21Z",
-  "asOf": "2026-12-30",
+  "generatedAt": "2027-01-01T20:59:54Z",
+  "asOf": "2026-12-31",
   "mode": "live",
   "values": {
     "vix": 17.69,
     "vixChange5d": 2.01,
     "move": 100.29,
-    "spyDrawdown": -6.05,
-    "qqqDrawdown": -11.7,
-    "rspSpyRel60d": 8.4,
-    "hygRet20d": 0.34,
-    "jnkRet20d": 0.26,
+    "spyDrawdown": -6.84,
+    "qqqDrawdown": -12.64,
+    "rspSpyRel60d": 8.25,
+    "hygRet20d": -0.43,
+    "jnkRet20d": -0.48,
     "hyOas": 3.56,
     "hyOasChange20d": 5.0,
     "igOas": 0.96,
     "igOasChange20d": 1.0,
-    "dxyChange20d": 2.49,
+    "dxyChange20d": 2.48,
     "tenYYield": 5.06,
     "tenYChange20d": 0.0,
     "realTenY": 2.9,
     "realTenYChange20d": 2.0,
     "nfci": -0.46,
-    "kreRel20d": -11.23,
+    "kreRel20d": -10.28,
     "aaiiBearish": 32.8,
-    "putCall": 0.63,
+    "putCall": 0.55,
     "fearGreed": 41.0
   },
   "scores": {
@@ -55,27 +55,27 @@
       "status": "ok"
     },
     "spyDrawdown": {
-      "asOf": "2026-12-30",
+      "asOf": "2026-12-31",
       "source": "Yahoo Finance SPY",
       "status": "ok"
     },
     "qqqDrawdown": {
-      "asOf": "2026-12-30",
+      "asOf": "2026-12-31",
       "source": "Yahoo Finance QQQ",
       "status": "ok"
     },
     "rspSpyRel60d": {
-      "asOf": "2026-12-30",
+      "asOf": "2026-12-31",
       "source": "Yahoo Finance RSP/SPY",
       "status": "ok"
     },
     "hygRet20d": {
-      "asOf": "2026-12-30",
+      "asOf": "2026-12-31",
       "source": "Yahoo Finance HYG",
       "status": "ok"
     },
     "jnkRet20d": {
-      "asOf": "2026-12-30",
+      "asOf": "2026-12-31",
       "source": "Yahoo Finance JNK",
       "status": "ok"
     },
@@ -130,7 +130,7 @@
       "status": "ok"
     },
     "kreRel20d": {
-      "asOf": "2026-12-30",
+      "asOf": "2026-12-31",
       "source": "Yahoo Finance KRE/SPY",
       "status": "ok"
     },
@@ -146,7 +146,7 @@
       "note": "Current daily equity put/call ratio; public Cboe history endpoint currently stops at 2019."
     },
     "fearGreed": {
-      "asOf": "2026-12-31T23:59:57+00:00",
+      "asOf": "2027-01-01T01:00:00+00:00",
       "source": "CNN Fear & Greed Index",
       "status": "ok"
     }
