@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T20:59:55Z",
+  "generatedAt": "2027-01-02T01:37:16Z",
   "model": "allocation_signal",
   "method": {
     "summary": "Separate opportunity and risk, then map the market state to ADD / ADD_SMALL / HOLD / REDUCE.",
@@ -108,7 +108,7 @@
       "dataPenalty": 0
     },
     "asOf": "2026-12-31",
-    "generatedAt": "2027-01-01T20:59:54Z",
+    "generatedAt": "2027-01-02T01:37:12Z",
     "pressureScores": {
       "volatility": 0,
       "credit": 1,
@@ -157,9 +157,9 @@
       "avgMaxDrawdown20dFwd": -4.0332
     },
     "HOLD": {
-      "rows": 1061,
+      "rows": 1062,
       "usableRows": 1013,
-      "avgOpportunityScore": 28.97,
+      "avgOpportunityScore": 28.98,
       "avgRiskScore": 10.76,
       "avgSpyRet20dFwd": 0.8667,
       "winRate20d": 0.6604,
